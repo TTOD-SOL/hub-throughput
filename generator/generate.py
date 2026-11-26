@@ -66,7 +66,7 @@ CAUSE_DETAILS = {
 JAM_RELATED = {"JAM", "BELT_TRACK"}
 
 # ---- planted effects (documented in GROUND_TRUTH.md) ----
-RESPONSE_FACTOR = 7.5  # duration multiplier is (1 + RESPONSE_FACTOR / techs) / 2.5
+RESPONSE_FACTOR = 6.8  # duration multiplier: (1 + RESPONSE_FACTOR / techs), scaled to 1 at 5 techs
 L4_JAM_GROWTH = 0.80  # Line 4 jam rate multiplier rises linearly to 1 + this
 L4_MINOR_STOP_GROWTH = 2.50
 INTERVENTION_DAY = 70  # zero-based day index
@@ -199,7 +199,7 @@ def build_events(rng, dates, volume, staffing, env):
         for sort, p in SORTS.items():
             ratio = vol[(date, sort)] / p["volume"]
             techs = maint[(date, sort)]
-            staffing_mult = (1 + RESPONSE_FACTOR / techs) / 2.5
+            staffing_mult = (1 + RESPONSE_FACTOR / techs) / (1 + RESPONSE_FACTOR / 5)
             window_start = date + pd.Timedelta(hours=p["start"])
             for unit in UNITS:
                 for asset_type, cause, rate, mean_min in FAILURE_MODES:

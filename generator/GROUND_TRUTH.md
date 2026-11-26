@@ -5,7 +5,7 @@ Only `tests/test_findings.py` reads the JSON block below and compares it with wh
 
 | # | Planted effect | Mechanism in `generate.py` |
 |---|----------------|----------------------------|
-| 1 | Night sort repairs take 35-45% longer than Day | Fewer maintenance techs: duration multiplier `(1 + 7.5 / techs) / 2.5`; Night runs 3 techs, Day 5 |
+| 1 | Night sort repairs take 35-45% longer than Day | Fewer maintenance techs: duration multiplier `(1 + 6.8 / techs) / (1 + 6.8 / 5)`; Night runs 3 techs, Day 5 |
 | 2 | Line 4 gearbox is degrading | Line 4 jam rate climbs linearly to 1.8x; gearbox minor stops climb to 3.5x |
 | 3 | Photo-eye faults follow dust / low humidity | Rate multiplier rises with `dust_index` above 40 and humidity below 40%; faults are short |
 | 4 | Line 3 PM change at day 70 cuts jam-related downtime | Belt tracking weekly to twice weekly; Line 3 jam and belt-tracking rates x0.72. Lines 1-2 unchanged |

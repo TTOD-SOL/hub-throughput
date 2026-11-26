@@ -27,3 +27,13 @@
   excluded from MTBF, MTTR, availability and Pareto.
 - Sort-level availability is the average across all 42 assets.
 - Lineage screenshot is taken with headless Chromium through Playwright (`docs/screenshot.py`), run on demand.
+
+## Phase 3: statistics
+- MTTR: raw durations fail normality and Levene, so the headline test is Welch ANOVA (Kruskal-Wallis as a
+  cross-check). Tukey HSD runs on log duration, where variances are equal, and reports ratios.
+- The Night/Day confidence interval resamples whole shifts, because stops within a shift are not independent.
+- Regression unit is date x sort; planned (not inducted) volume avoids using an outcome as a predictor.
+- Difference-in-differences controls are Lines 1-2. The relative effect is measured against the treated line's
+  expected level had it moved like the controls.
+- The planted maintenance-response factor was tuned (7.5 to 6.8) so the Night/Day gap sits in the specified
+  35-45% range.
