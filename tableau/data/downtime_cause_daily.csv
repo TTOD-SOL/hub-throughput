@@ -1,0 +1,3895 @@
+Sort Date,Sort,Cause,Cause Category,Stops,Downtime Minutes
+2025-09-08,Day,BELT_TRACK,Mechanical,2,18.73
+2025-09-08,Day,JAM,Package flow,13,60.78
+2025-09-08,Day,MERGE_FAULT,Electrical / controls,1,6.08
+2025-09-08,Day,MINOR_STOP,Mechanical,1,6.33
+2025-09-08,Day,PHOTO_EYE,Sensing,24,48.0
+2025-09-08,Day,SCANNER,Sensing,4,18.12
+2025-09-08,Day,UNKNOWN,Unknown,1,3.3
+2025-09-08,Day,VFD_FAULT,Electrical / controls,3,63.0
+2025-09-08,Night,BELT_TRACK,Mechanical,5,51.92
+2025-09-08,Night,E_STOP,Safety stop,1,0.88
+2025-09-08,Night,JAM,Package flow,6,32.6
+2025-09-08,Night,MERGE_FAULT,Electrical / controls,2,12.38
+2025-09-08,Night,MINOR_STOP,Mechanical,1,1.73
+2025-09-08,Night,PHOTO_EYE,Sensing,22,60.17
+2025-09-08,Night,SCANNER,Sensing,2,8.15
+2025-09-08,Night,VFD_FAULT,Electrical / controls,2,27.67
+2025-09-08,Preload,BELT_TRACK,Mechanical,3,19.02
+2025-09-08,Preload,E_STOP,Safety stop,2,5.63
+2025-09-08,Preload,JAM,Package flow,17,81.7
+2025-09-08,Preload,MERGE_FAULT,Electrical / controls,5,33.9
+2025-09-08,Preload,MINOR_STOP,Mechanical,2,9.45
+2025-09-08,Preload,PHOTO_EYE,Sensing,28,90.1
+2025-09-08,Preload,SCANNER,Sensing,5,24.43
+2025-09-08,Preload,UNKNOWN,Unknown,1,2.85
+2025-09-08,Twilight,BELT_TRACK,Mechanical,5,25.9
+2025-09-08,Twilight,E_STOP,Safety stop,3,8.2
+2025-09-08,Twilight,GEARBOX,Mechanical,1,18.37
+2025-09-08,Twilight,JAM,Package flow,13,60.33
+2025-09-08,Twilight,MERGE_FAULT,Electrical / controls,1,6.72
+2025-09-08,Twilight,MINOR_STOP,Mechanical,4,23.08
+2025-09-08,Twilight,PHOTO_EYE,Sensing,45,127.6
+2025-09-08,Twilight,SCANNER,Sensing,3,38.12
+2025-09-09,Day,BELT_TRACK,Mechanical,5,33.33
+2025-09-09,Day,E_STOP,Safety stop,2,4.67
+2025-09-09,Day,JAM,Package flow,15,77.8
+2025-09-09,Day,MERGE_FAULT,Electrical / controls,3,14.4
+2025-09-09,Day,MINOR_STOP,Mechanical,2,4.35
+2025-09-09,Day,PHOTO_EYE,Sensing,20,44.45
+2025-09-09,Day,SCANNER,Sensing,2,6.37
+2025-09-09,Day,UNKNOWN,Unknown,2,7.77
+2025-09-09,Day,VFD_FAULT,Electrical / controls,2,25.65
+2025-09-09,Night,BELT_TRACK,Mechanical,2,24.7
+2025-09-09,Night,E_STOP,Safety stop,4,17.87
+2025-09-09,Night,JAM,Package flow,9,74.48
+2025-09-09,Night,MERGE_FAULT,Electrical / controls,1,5.08
+2025-09-09,Night,MINOR_STOP,Mechanical,2,8.88
+2025-09-09,Night,PHOTO_EYE,Sensing,24,81.87
+2025-09-09,Night,SCANNER,Sensing,2,9.78
+2025-09-09,Night,UNKNOWN,Unknown,3,22.08
+2025-09-09,Preload,BELT_TRACK,Mechanical,5,45.82
+2025-09-09,Preload,E_STOP,Safety stop,2,4.77
+2025-09-09,Preload,GEARBOX,Mechanical,1,27.18
+2025-09-09,Preload,JAM,Package flow,20,99.23
+2025-09-09,Preload,MERGE_FAULT,Electrical / controls,4,29.63
+2025-09-09,Preload,PHOTO_EYE,Sensing,35,127.57
+2025-09-09,Preload,SCANNER,Sensing,4,17.03
+2025-09-09,Preload,UNKNOWN,Unknown,2,4.9
+2025-09-09,Twilight,BELT_TRACK,Mechanical,4,34.97
+2025-09-09,Twilight,E_STOP,Safety stop,4,12.85
+2025-09-09,Twilight,GEARBOX,Mechanical,1,37.1
+2025-09-09,Twilight,JAM,Package flow,9,47.93
+2025-09-09,Twilight,MERGE_FAULT,Electrical / controls,1,5.05
+2025-09-09,Twilight,PHOTO_EYE,Sensing,31,81.9
+2025-09-09,Twilight,SCANNER,Sensing,2,5.98
+2025-09-09,Twilight,VFD_FAULT,Electrical / controls,3,84.07
+2025-09-10,Day,BELT_TRACK,Mechanical,2,13.27
+2025-09-10,Day,E_STOP,Safety stop,5,18.5
+2025-09-10,Day,JAM,Package flow,16,74.5
+2025-09-10,Day,MERGE_FAULT,Electrical / controls,4,24.37
+2025-09-10,Day,MINOR_STOP,Mechanical,2,4.77
+2025-09-10,Day,PHOTO_EYE,Sensing,30,80.8
+2025-09-10,Day,SCANNER,Sensing,3,9.0
+2025-09-10,Day,VFD_FAULT,Electrical / controls,1,9.05
+2025-09-10,Night,BELT_TRACK,Mechanical,3,32.13
+2025-09-10,Night,JAM,Package flow,26,124.93
+2025-09-10,Night,MERGE_FAULT,Electrical / controls,4,25.85
+2025-09-10,Night,MINOR_STOP,Mechanical,1,3.35
+2025-09-10,Night,PHOTO_EYE,Sensing,23,78.67
+2025-09-10,Night,SCANNER,Sensing,2,17.28
+2025-09-10,Night,UNKNOWN,Unknown,1,1.22
+2025-09-10,Night,VFD_FAULT,Electrical / controls,2,46.33
+2025-09-10,Preload,BELT_TRACK,Mechanical,2,30.53
+2025-09-10,Preload,E_STOP,Safety stop,3,18.05
+2025-09-10,Preload,JAM,Package flow,17,73.6
+2025-09-10,Preload,MERGE_FAULT,Electrical / controls,5,73.33
+2025-09-10,Preload,MINOR_STOP,Mechanical,2,6.38
+2025-09-10,Preload,PHOTO_EYE,Sensing,23,62.98
+2025-09-10,Preload,SCANNER,Sensing,2,11.47
+2025-09-10,Preload,VFD_FAULT,Electrical / controls,1,17.5
+2025-09-10,Twilight,BELT_TRACK,Mechanical,2,19.32
+2025-09-10,Twilight,E_STOP,Safety stop,2,5.17
+2025-09-10,Twilight,GEARBOX,Mechanical,1,31.1
+2025-09-10,Twilight,JAM,Package flow,17,129.78
+2025-09-10,Twilight,MERGE_FAULT,Electrical / controls,2,16.82
+2025-09-10,Twilight,MINOR_STOP,Mechanical,1,3.38
+2025-09-10,Twilight,PHOTO_EYE,Sensing,22,97.95
+2025-09-10,Twilight,SCANNER,Sensing,4,11.83
+2025-09-10,Twilight,UNKNOWN,Unknown,2,13.53
+2025-09-10,Twilight,VFD_FAULT,Electrical / controls,1,7.18
+2025-09-11,Day,BELT_TRACK,Mechanical,3,37.1
+2025-09-11,Day,E_STOP,Safety stop,1,1.75
+2025-09-11,Day,JAM,Package flow,23,106.18
+2025-09-11,Day,MERGE_FAULT,Electrical / controls,3,23.6
+2025-09-11,Day,MINOR_STOP,Mechanical,1,3.65
+2025-09-11,Day,PHOTO_EYE,Sensing,29,75.7
+2025-09-11,Day,SCANNER,Sensing,3,18.87
+2025-09-11,Day,UNKNOWN,Unknown,1,0.75
+2025-09-11,Day,VFD_FAULT,Electrical / controls,1,12.5
+2025-09-11,Night,BELT_TRACK,Mechanical,7,69.27
+2025-09-11,Night,E_STOP,Safety stop,2,4.38
+2025-09-11,Night,JAM,Package flow,22,124.1
+2025-09-11,Night,MINOR_STOP,Mechanical,3,16.38
+2025-09-11,Night,PHOTO_EYE,Sensing,38,133.43
+2025-09-11,Night,SCANNER,Sensing,1,5.05
+2025-09-11,Night,UNKNOWN,Unknown,1,2.73
+2025-09-11,Preload,BELT_TRACK,Mechanical,7,95.83
+2025-09-11,Preload,GEARBOX,Mechanical,1,29.27
+2025-09-11,Preload,JAM,Package flow,25,125.33
+2025-09-11,Preload,MERGE_FAULT,Electrical / controls,2,9.77
+2025-09-11,Preload,PHOTO_EYE,Sensing,36,103.02
+2025-09-11,Preload,SCANNER,Sensing,4,24.27
+2025-09-11,Preload,UNKNOWN,Unknown,1,2.32
+2025-09-11,Preload,VFD_FAULT,Electrical / controls,1,10.38
+2025-09-11,Twilight,BELT_TRACK,Mechanical,6,54.72
+2025-09-11,Twilight,E_STOP,Safety stop,1,4.92
+2025-09-11,Twilight,JAM,Package flow,14,80.68
+2025-09-11,Twilight,MERGE_FAULT,Electrical / controls,1,7.4
+2025-09-11,Twilight,MINOR_STOP,Mechanical,1,2.27
+2025-09-11,Twilight,PHOTO_EYE,Sensing,49,162.87
+2025-09-11,Twilight,SCANNER,Sensing,3,15.68
+2025-09-12,Day,BELT_TRACK,Mechanical,2,10.33
+2025-09-12,Day,E_STOP,Safety stop,3,6.88
+2025-09-12,Day,JAM,Package flow,22,101.88
+2025-09-12,Day,MERGE_FAULT,Electrical / controls,5,34.52
+2025-09-12,Day,MINOR_STOP,Mechanical,2,17.18
+2025-09-12,Day,PHOTO_EYE,Sensing,26,56.53
+2025-09-12,Day,SCANNER,Sensing,3,22.02
+2025-09-12,Day,VFD_FAULT,Electrical / controls,1,16.23
+2025-09-12,Night,BELT_TRACK,Mechanical,7,97.53
+2025-09-12,Night,E_STOP,Safety stop,5,22.22
+2025-09-12,Night,JAM,Package flow,11,63.32
+2025-09-12,Night,MINOR_STOP,Mechanical,2,10.92
+2025-09-12,Night,PHOTO_EYE,Sensing,36,122.58
+2025-09-12,Night,SCANNER,Sensing,6,56.95
+2025-09-12,Night,UNKNOWN,Unknown,2,8.63
+2025-09-12,Preload,BELT_TRACK,Mechanical,8,90.33
+2025-09-12,Preload,E_STOP,Safety stop,2,11.98
+2025-09-12,Preload,JAM,Package flow,29,155.43
+2025-09-12,Preload,MINOR_STOP,Mechanical,1,3.68
+2025-09-12,Preload,PHOTO_EYE,Sensing,26,63.4
+2025-09-12,Preload,SCANNER,Sensing,1,17.07
+2025-09-12,Preload,UNKNOWN,Unknown,2,8.23
+2025-09-12,Preload,VFD_FAULT,Electrical / controls,1,16.3
+2025-09-12,Twilight,BELT_TRACK,Mechanical,9,94.12
+2025-09-12,Twilight,E_STOP,Safety stop,1,6.67
+2025-09-12,Twilight,JAM,Package flow,19,98.7
+2025-09-12,Twilight,MERGE_FAULT,Electrical / controls,1,1.22
+2025-09-12,Twilight,MINOR_STOP,Mechanical,1,5.35
+2025-09-12,Twilight,PHOTO_EYE,Sensing,32,91.05
+2025-09-12,Twilight,SCANNER,Sensing,5,34.1
+2025-09-12,Twilight,VFD_FAULT,Electrical / controls,2,27.27
+2025-09-13,Day,BELT_TRACK,Mechanical,2,19.9
+2025-09-13,Day,E_STOP,Safety stop,1,2.47
+2025-09-13,Day,JAM,Package flow,21,79.33
+2025-09-13,Day,MERGE_FAULT,Electrical / controls,2,11.75
+2025-09-13,Day,PHOTO_EYE,Sensing,24,55.45
+2025-09-13,Day,SCANNER,Sensing,1,8.78
+2025-09-13,Day,VFD_FAULT,Electrical / controls,1,13.45
+2025-09-13,Night,BELT_TRACK,Mechanical,3,32.87
+2025-09-13,Night,E_STOP,Safety stop,1,4.38
+2025-09-13,Night,JAM,Package flow,14,106.77
+2025-09-13,Night,MERGE_FAULT,Electrical / controls,2,14.92
+2025-09-13,Night,PHOTO_EYE,Sensing,27,100.42
+2025-09-13,Night,SCANNER,Sensing,3,11.42
+2025-09-13,Night,UNKNOWN,Unknown,1,5.78
+2025-09-13,Preload,BELT_TRACK,Mechanical,6,68.05
+2025-09-13,Preload,E_STOP,Safety stop,1,2.75
+2025-09-13,Preload,JAM,Package flow,18,99.53
+2025-09-13,Preload,MERGE_FAULT,Electrical / controls,2,10.82
+2025-09-13,Preload,MINOR_STOP,Mechanical,2,13.82
+2025-09-13,Preload,PHOTO_EYE,Sensing,24,74.87
+2025-09-13,Preload,SCANNER,Sensing,3,13.68
+2025-09-13,Preload,VFD_FAULT,Electrical / controls,1,103.83
+2025-09-13,Twilight,BELT_TRACK,Mechanical,4,28.18
+2025-09-13,Twilight,E_STOP,Safety stop,3,10.12
+2025-09-13,Twilight,JAM,Package flow,15,117.97
+2025-09-13,Twilight,MERGE_FAULT,Electrical / controls,3,21.02
+2025-09-13,Twilight,PHOTO_EYE,Sensing,19,61.43
+2025-09-13,Twilight,SCANNER,Sensing,1,1.95
+2025-09-13,Twilight,VFD_FAULT,Electrical / controls,2,39.18
+2025-09-14,Day,BELT_TRACK,Mechanical,3,13.07
+2025-09-14,Day,E_STOP,Safety stop,4,10.57
+2025-09-14,Day,JAM,Package flow,18,106.37
+2025-09-14,Day,MERGE_FAULT,Electrical / controls,6,41.93
+2025-09-14,Day,MINOR_STOP,Mechanical,3,11.23
+2025-09-14,Day,PHOTO_EYE,Sensing,35,62.23
+2025-09-14,Day,SCANNER,Sensing,2,13.82
+2025-09-14,Day,UNKNOWN,Unknown,2,18.33
+2025-09-14,Night,BELT_TRACK,Mechanical,2,17.18
+2025-09-14,Night,E_STOP,Safety stop,1,3.23
+2025-09-14,Night,JAM,Package flow,12,82.28
+2025-09-14,Night,MINOR_STOP,Mechanical,1,3.82
+2025-09-14,Night,PHOTO_EYE,Sensing,23,86.1
+2025-09-14,Night,SCANNER,Sensing,3,18.93
+2025-09-14,Preload,BELT_TRACK,Mechanical,2,19.75
+2025-09-14,Preload,JAM,Package flow,13,67.32
+2025-09-14,Preload,MERGE_FAULT,Electrical / controls,4,18.72
+2025-09-14,Preload,MINOR_STOP,Mechanical,2,6.93
+2025-09-14,Preload,PHOTO_EYE,Sensing,29,69.08
+2025-09-14,Preload,SCANNER,Sensing,1,3.78
+2025-09-14,Preload,UNKNOWN,Unknown,2,10.45
+2025-09-14,Preload,VFD_FAULT,Electrical / controls,2,44.27
+2025-09-14,Twilight,BELT_TRACK,Mechanical,2,21.63
+2025-09-14,Twilight,E_STOP,Safety stop,2,5.65
+2025-09-14,Twilight,JAM,Package flow,14,118.1
+2025-09-14,Twilight,MERGE_FAULT,Electrical / controls,2,21.63
+2025-09-14,Twilight,MINOR_STOP,Mechanical,2,15.13
+2025-09-14,Twilight,PHOTO_EYE,Sensing,21,59.1
+2025-09-14,Twilight,SCANNER,Sensing,3,24.72
+2025-09-14,Twilight,VFD_FAULT,Electrical / controls,2,32.03
+2025-09-15,Day,BELT_TRACK,Mechanical,3,15.33
+2025-09-15,Day,E_STOP,Safety stop,3,4.37
+2025-09-15,Day,JAM,Package flow,10,49.67
+2025-09-15,Day,PHOTO_EYE,Sensing,39,86.97
+2025-09-15,Day,SCANNER,Sensing,3,9.2
+2025-09-15,Day,UNKNOWN,Unknown,2,6.52
+2025-09-15,Day,VFD_FAULT,Electrical / controls,2,18.92
+2025-09-15,Night,BELT_TRACK,Mechanical,6,71.28
+2025-09-15,Night,JAM,Package flow,18,111.82
+2025-09-15,Night,MERGE_FAULT,Electrical / controls,3,44.58
+2025-09-15,Night,MINOR_STOP,Mechanical,3,13.67
+2025-09-15,Night,PHOTO_EYE,Sensing,29,89.93
+2025-09-15,Night,SCANNER,Sensing,4,19.52
+2025-09-15,Night,UNKNOWN,Unknown,1,12.03
+2025-09-15,Night,VFD_FAULT,Electrical / controls,2,31.75
+2025-09-15,Preload,BELT_TRACK,Mechanical,1,7.52
+2025-09-15,Preload,GEARBOX,Mechanical,1,38.92
+2025-09-15,Preload,JAM,Package flow,15,71.3
+2025-09-15,Preload,MERGE_FAULT,Electrical / controls,1,5.55
+2025-09-15,Preload,MINOR_STOP,Mechanical,1,6.15
+2025-09-15,Preload,PHOTO_EYE,Sensing,29,87.82
+2025-09-15,Preload,SCANNER,Sensing,2,12.12
+2025-09-15,Preload,VFD_FAULT,Electrical / controls,1,37.73
+2025-09-15,Twilight,BELT_TRACK,Mechanical,4,46.97
+2025-09-15,Twilight,E_STOP,Safety stop,4,7.2
+2025-09-15,Twilight,JAM,Package flow,17,76.5
+2025-09-15,Twilight,MERGE_FAULT,Electrical / controls,2,16.63
+2025-09-15,Twilight,MINOR_STOP,Mechanical,2,4.4
+2025-09-15,Twilight,PHOTO_EYE,Sensing,33,93.37
+2025-09-15,Twilight,SCANNER,Sensing,7,31.17
+2025-09-15,Twilight,VFD_FAULT,Electrical / controls,1,15.92
+2025-09-16,Day,BELT_TRACK,Mechanical,4,23.92
+2025-09-16,Day,E_STOP,Safety stop,2,4.58
+2025-09-16,Day,GEARBOX,Mechanical,1,35.73
+2025-09-16,Day,JAM,Package flow,24,106.18
+2025-09-16,Day,MERGE_FAULT,Electrical / controls,1,4.9
+2025-09-16,Day,MINOR_STOP,Mechanical,2,6.5
+2025-09-16,Day,PHOTO_EYE,Sensing,21,52.55
+2025-09-16,Day,SCANNER,Sensing,4,28.88
+2025-09-16,Day,UNKNOWN,Unknown,2,16.63
+2025-09-16,Day,VFD_FAULT,Electrical / controls,1,14.13
+2025-09-16,Night,BELT_TRACK,Mechanical,1,10.42
+2025-09-16,Night,E_STOP,Safety stop,1,3.1
+2025-09-16,Night,JAM,Package flow,26,213.98
+2025-09-16,Night,MERGE_FAULT,Electrical / controls,3,37.28
+2025-09-16,Night,MINOR_STOP,Mechanical,1,3.93
+2025-09-16,Night,PHOTO_EYE,Sensing,39,130.33
+2025-09-16,Night,SCANNER,Sensing,5,39.8
+2025-09-16,Night,VFD_FAULT,Electrical / controls,2,21.6
+2025-09-16,Preload,BELT_TRACK,Mechanical,1,17.2
+2025-09-16,Preload,E_STOP,Safety stop,2,4.4
+2025-09-16,Preload,GEARBOX,Mechanical,1,10.87
+2025-09-16,Preload,JAM,Package flow,22,127.9
+2025-09-16,Preload,MERGE_FAULT,Electrical / controls,1,8.2
+2025-09-16,Preload,PHOTO_EYE,Sensing,25,73.17
+2025-09-16,Preload,SCANNER,Sensing,2,7.6
+2025-09-16,Twilight,BELT_TRACK,Mechanical,3,18.97
+2025-09-16,Twilight,E_STOP,Safety stop,3,9.97
+2025-09-16,Twilight,JAM,Package flow,17,76.2
+2025-09-16,Twilight,MERGE_FAULT,Electrical / controls,2,8.87
+2025-09-16,Twilight,PHOTO_EYE,Sensing,20,47.15
+2025-09-16,Twilight,SCANNER,Sensing,1,8.3
+2025-09-16,Twilight,VFD_FAULT,Electrical / controls,2,32.77
+2025-09-17,Day,BELT_TRACK,Mechanical,6,51.57
+2025-09-17,Day,E_STOP,Safety stop,1,3.5
+2025-09-17,Day,JAM,Package flow,20,122.2
+2025-09-17,Day,MERGE_FAULT,Electrical / controls,3,21.82
+2025-09-17,Day,MINOR_STOP,Mechanical,1,5.05
+2025-09-17,Day,PHOTO_EYE,Sensing,66,164.62
+2025-09-17,Day,SCANNER,Sensing,6,22.58
+2025-09-17,Night,BELT_TRACK,Mechanical,6,60.07
+2025-09-17,Night,E_STOP,Safety stop,3,14.3
+2025-09-17,Night,GEARBOX,Mechanical,1,22.57
+2025-09-17,Night,JAM,Package flow,16,76.55
+2025-09-17,Night,MERGE_FAULT,Electrical / controls,3,30.85
+2025-09-17,Night,MINOR_STOP,Mechanical,1,4.82
+2025-09-17,Night,PHOTO_EYE,Sensing,51,206.73
+2025-09-17,Night,SCANNER,Sensing,1,10.7
+2025-09-17,Night,VFD_FAULT,Electrical / controls,1,26.2
+2025-09-17,Preload,BELT_TRACK,Mechanical,4,26.83
+2025-09-17,Preload,E_STOP,Safety stop,3,6.28
+2025-09-17,Preload,GEARBOX,Mechanical,1,26.47
+2025-09-17,Preload,JAM,Package flow,21,109.17
+2025-09-17,Preload,MERGE_FAULT,Electrical / controls,3,39.42
+2025-09-17,Preload,MINOR_STOP,Mechanical,1,4.58
+2025-09-17,Preload,PHOTO_EYE,Sensing,65,199.53
+2025-09-17,Preload,SCANNER,Sensing,4,36.05
+2025-09-17,Preload,UNKNOWN,Unknown,3,14.18
+2025-09-17,Twilight,BELT_TRACK,Mechanical,5,50.52
+2025-09-17,Twilight,E_STOP,Safety stop,1,2.88
+2025-09-17,Twilight,JAM,Package flow,17,101.53
+2025-09-17,Twilight,MERGE_FAULT,Electrical / controls,1,9.55
+2025-09-17,Twilight,MINOR_STOP,Mechanical,2,20.97
+2025-09-17,Twilight,PHOTO_EYE,Sensing,58,148.22
+2025-09-17,Twilight,UNKNOWN,Unknown,2,10.53
+2025-09-17,Twilight,VFD_FAULT,Electrical / controls,1,19.33
+2025-09-18,Day,BELT_TRACK,Mechanical,1,6.55
+2025-09-18,Day,E_STOP,Safety stop,1,1.13
+2025-09-18,Day,JAM,Package flow,13,73.07
+2025-09-18,Day,MERGE_FAULT,Electrical / controls,4,22.68
+2025-09-18,Day,MINOR_STOP,Mechanical,1,2.4
+2025-09-18,Day,PHOTO_EYE,Sensing,34,107.57
+2025-09-18,Day,SCANNER,Sensing,4,54.02
+2025-09-18,Day,UNKNOWN,Unknown,1,3.68
+2025-09-18,Day,VFD_FAULT,Electrical / controls,2,32.67
+2025-09-18,Night,BELT_TRACK,Mechanical,5,59.1
+2025-09-18,Night,E_STOP,Safety stop,3,16.83
+2025-09-18,Night,GEARBOX,Mechanical,1,116.72
+2025-09-18,Night,JAM,Package flow,19,120.5
+2025-09-18,Night,MERGE_FAULT,Electrical / controls,4,24.6
+2025-09-18,Night,MINOR_STOP,Mechanical,2,18.77
+2025-09-18,Night,PHOTO_EYE,Sensing,34,116.05
+2025-09-18,Night,SCANNER,Sensing,8,44.0
+2025-09-18,Night,UNKNOWN,Unknown,2,27.78
+2025-09-18,Preload,BELT_TRACK,Mechanical,2,22.28
+2025-09-18,Preload,E_STOP,Safety stop,3,8.3
+2025-09-18,Preload,JAM,Package flow,16,85.23
+2025-09-18,Preload,MINOR_STOP,Mechanical,1,4.43
+2025-09-18,Preload,PHOTO_EYE,Sensing,36,78.53
+2025-09-18,Preload,SCANNER,Sensing,1,4.1
+2025-09-18,Preload,UNKNOWN,Unknown,2,4.3
+2025-09-18,Preload,VFD_FAULT,Electrical / controls,2,42.53
+2025-09-18,Twilight,BELT_TRACK,Mechanical,3,31.28
+2025-09-18,Twilight,E_STOP,Safety stop,1,1.72
+2025-09-18,Twilight,JAM,Package flow,15,92.83
+2025-09-18,Twilight,MERGE_FAULT,Electrical / controls,1,3.72
+2025-09-18,Twilight,MINOR_STOP,Mechanical,3,11.9
+2025-09-18,Twilight,PHOTO_EYE,Sensing,33,115.57
+2025-09-18,Twilight,SCANNER,Sensing,2,5.62
+2025-09-18,Twilight,UNKNOWN,Unknown,1,2.05
+2025-09-18,Twilight,VFD_FAULT,Electrical / controls,2,43.18
+2025-09-19,Day,BELT_TRACK,Mechanical,3,21.52
+2025-09-19,Day,E_STOP,Safety stop,3,7.72
+2025-09-19,Day,JAM,Package flow,19,70.37
+2025-09-19,Day,MERGE_FAULT,Electrical / controls,1,5.2
+2025-09-19,Day,MINOR_STOP,Mechanical,2,8.62
+2025-09-19,Day,PHOTO_EYE,Sensing,28,74.18
+2025-09-19,Day,SCANNER,Sensing,5,32.75
+2025-09-19,Day,VFD_FAULT,Electrical / controls,1,7.0
+2025-09-19,Night,BELT_TRACK,Mechanical,1,7.92
+2025-09-19,Night,E_STOP,Safety stop,1,3.42
+2025-09-19,Night,JAM,Package flow,14,128.0
+2025-09-19,Night,MINOR_STOP,Mechanical,3,14.48
+2025-09-19,Night,PHOTO_EYE,Sensing,32,99.3
+2025-09-19,Night,SCANNER,Sensing,3,10.02
+2025-09-19,Night,VFD_FAULT,Electrical / controls,4,53.15
+2025-09-19,Preload,BELT_TRACK,Mechanical,6,95.53
+2025-09-19,Preload,E_STOP,Safety stop,1,2.87
+2025-09-19,Preload,JAM,Package flow,18,129.43
+2025-09-19,Preload,MERGE_FAULT,Electrical / controls,1,5.75
+2025-09-19,Preload,MINOR_STOP,Mechanical,2,16.35
+2025-09-19,Preload,PHOTO_EYE,Sensing,31,98.93
+2025-09-19,Preload,SCANNER,Sensing,2,13.6
+2025-09-19,Twilight,BELT_TRACK,Mechanical,2,30.9
+2025-09-19,Twilight,E_STOP,Safety stop,6,15.07
+2025-09-19,Twilight,GEARBOX,Mechanical,1,14.78
+2025-09-19,Twilight,JAM,Package flow,12,66.98
+2025-09-19,Twilight,MERGE_FAULT,Electrical / controls,3,21.42
+2025-09-19,Twilight,MINOR_STOP,Mechanical,1,3.05
+2025-09-19,Twilight,PHOTO_EYE,Sensing,37,104.77
+2025-09-19,Twilight,SCANNER,Sensing,2,10.02
+2025-09-19,Twilight,UNKNOWN,Unknown,1,2.48
+2025-09-19,Twilight,VFD_FAULT,Electrical / controls,1,22.13
+2025-09-20,Day,BELT_TRACK,Mechanical,4,40.22
+2025-09-20,Day,E_STOP,Safety stop,1,4.47
+2025-09-20,Day,GEARBOX,Mechanical,1,47.55
+2025-09-20,Day,JAM,Package flow,9,31.55
+2025-09-20,Day,MERGE_FAULT,Electrical / controls,1,1.93
+2025-09-20,Day,MINOR_STOP,Mechanical,2,4.42
+2025-09-20,Day,PHOTO_EYE,Sensing,25,47.53
+2025-09-20,Day,SCANNER,Sensing,3,15.78
+2025-09-20,Day,VFD_FAULT,Electrical / controls,1,16.92
+2025-09-20,Night,BELT_TRACK,Mechanical,6,59.15
+2025-09-20,Night,E_STOP,Safety stop,2,2.63
+2025-09-20,Night,GEARBOX,Mechanical,1,50.52
+2025-09-20,Night,JAM,Package flow,7,46.63
+2025-09-20,Night,MERGE_FAULT,Electrical / controls,2,43.57
+2025-09-20,Night,MINOR_STOP,Mechanical,3,18.28
+2025-09-20,Night,PHOTO_EYE,Sensing,30,98.47
+2025-09-20,Night,SCANNER,Sensing,4,26.58
+2025-09-20,Night,VFD_FAULT,Electrical / controls,3,94.15
+2025-09-20,Preload,BELT_TRACK,Mechanical,3,28.32
+2025-09-20,Preload,E_STOP,Safety stop,3,6.08
+2025-09-20,Preload,GEARBOX,Mechanical,1,15.18
+2025-09-20,Preload,JAM,Package flow,13,61.15
+2025-09-20,Preload,MERGE_FAULT,Electrical / controls,2,8.97
+2025-09-20,Preload,MINOR_STOP,Mechanical,2,6.88
+2025-09-20,Preload,PHOTO_EYE,Sensing,37,98.83
+2025-09-20,Preload,SCANNER,Sensing,2,5.72
+2025-09-20,Preload,VFD_FAULT,Electrical / controls,1,48.55
+2025-09-20,Twilight,BELT_TRACK,Mechanical,8,60.27
+2025-09-20,Twilight,E_STOP,Safety stop,1,6.43
+2025-09-20,Twilight,JAM,Package flow,18,133.7
+2025-09-20,Twilight,MERGE_FAULT,Electrical / controls,3,15.67
+2025-09-20,Twilight,MINOR_STOP,Mechanical,2,7.95
+2025-09-20,Twilight,PHOTO_EYE,Sensing,34,82.22
+2025-09-20,Twilight,SCANNER,Sensing,3,10.57
+2025-09-20,Twilight,VFD_FAULT,Electrical / controls,2,26.33
+2025-09-21,Day,BELT_TRACK,Mechanical,5,23.15
+2025-09-21,Day,E_STOP,Safety stop,1,1.38
+2025-09-21,Day,JAM,Package flow,16,58.52
+2025-09-21,Day,MERGE_FAULT,Electrical / controls,1,5.2
+2025-09-21,Day,MINOR_STOP,Mechanical,4,12.12
+2025-09-21,Day,PHOTO_EYE,Sensing,27,80.58
+2025-09-21,Day,SCANNER,Sensing,3,16.1
+2025-09-21,Night,BELT_TRACK,Mechanical,5,65.35
+2025-09-21,Night,E_STOP,Safety stop,3,6.05
+2025-09-21,Night,JAM,Package flow,11,72.92
+2025-09-21,Night,MINOR_STOP,Mechanical,4,34.68
+2025-09-21,Night,PHOTO_EYE,Sensing,29,112.33
+2025-09-21,Night,SCANNER,Sensing,4,18.0
+2025-09-21,Night,UNKNOWN,Unknown,1,8.35
+2025-09-21,Night,VFD_FAULT,Electrical / controls,1,30.32
+2025-09-21,Preload,BELT_TRACK,Mechanical,5,86.77
+2025-09-21,Preload,E_STOP,Safety stop,2,14.95
+2025-09-21,Preload,JAM,Package flow,17,113.75
+2025-09-21,Preload,MERGE_FAULT,Electrical / controls,1,3.27
+2025-09-21,Preload,MINOR_STOP,Mechanical,1,7.42
+2025-09-21,Preload,PHOTO_EYE,Sensing,25,74.2
+2025-09-21,Preload,SCANNER,Sensing,5,51.17
+2025-09-21,Preload,VFD_FAULT,Electrical / controls,4,198.13
+2025-09-21,Twilight,BELT_TRACK,Mechanical,3,19.4
+2025-09-21,Twilight,E_STOP,Safety stop,1,8.32
+2025-09-21,Twilight,GEARBOX,Mechanical,1,13.32
+2025-09-21,Twilight,JAM,Package flow,13,97.15
+2025-09-21,Twilight,MERGE_FAULT,Electrical / controls,4,46.65
+2025-09-21,Twilight,MINOR_STOP,Mechanical,4,14.25
+2025-09-21,Twilight,PHOTO_EYE,Sensing,30,90.47
+2025-09-21,Twilight,SCANNER,Sensing,6,47.63
+2025-09-22,Day,BELT_TRACK,Mechanical,1,12.38
+2025-09-22,Day,E_STOP,Safety stop,7,23.27
+2025-09-22,Day,JAM,Package flow,20,81.73
+2025-09-22,Day,MERGE_FAULT,Electrical / controls,1,4.7
+2025-09-22,Day,MINOR_STOP,Mechanical,2,7.17
+2025-09-22,Day,PHOTO_EYE,Sensing,54,126.47
+2025-09-22,Day,SCANNER,Sensing,2,5.33
+2025-09-22,Day,UNKNOWN,Unknown,1,10.5
+2025-09-22,Day,VFD_FAULT,Electrical / controls,1,14.8
+2025-09-22,Night,BELT_TRACK,Mechanical,2,32.02
+2025-09-22,Night,E_STOP,Safety stop,1,3.38
+2025-09-22,Night,JAM,Package flow,23,175.57
+2025-09-22,Night,PHOTO_EYE,Sensing,52,161.07
+2025-09-22,Night,SCANNER,Sensing,2,16.05
+2025-09-22,Night,VFD_FAULT,Electrical / controls,3,72.0
+2025-09-22,Preload,BELT_TRACK,Mechanical,6,54.58
+2025-09-22,Preload,E_STOP,Safety stop,1,1.7
+2025-09-22,Preload,GEARBOX,Mechanical,1,27.82
+2025-09-22,Preload,JAM,Package flow,16,65.68
+2025-09-22,Preload,MERGE_FAULT,Electrical / controls,2,10.77
+2025-09-22,Preload,MINOR_STOP,Mechanical,2,8.93
+2025-09-22,Preload,PHOTO_EYE,Sensing,51,141.53
+2025-09-22,Preload,SCANNER,Sensing,1,4.07
+2025-09-22,Preload,VFD_FAULT,Electrical / controls,1,10.95
+2025-09-22,Twilight,BELT_TRACK,Mechanical,2,8.22
+2025-09-22,Twilight,E_STOP,Safety stop,5,12.42
+2025-09-22,Twilight,JAM,Package flow,18,102.1
+2025-09-22,Twilight,MERGE_FAULT,Electrical / controls,3,16.38
+2025-09-22,Twilight,MINOR_STOP,Mechanical,1,2.53
+2025-09-22,Twilight,PHOTO_EYE,Sensing,51,148.27
+2025-09-22,Twilight,SCANNER,Sensing,1,9.23
+2025-09-22,Twilight,UNKNOWN,Unknown,1,1.28
+2025-09-23,Day,BELT_TRACK,Mechanical,1,4.35
+2025-09-23,Day,E_STOP,Safety stop,1,1.38
+2025-09-23,Day,JAM,Package flow,19,117.37
+2025-09-23,Day,MERGE_FAULT,Electrical / controls,2,19.43
+2025-09-23,Day,MINOR_STOP,Mechanical,2,8.12
+2025-09-23,Day,PHOTO_EYE,Sensing,30,78.32
+2025-09-23,Day,UNKNOWN,Unknown,1,4.48
+2025-09-23,Night,BELT_TRACK,Mechanical,4,46.43
+2025-09-23,Night,JAM,Package flow,18,202.47
+2025-09-23,Night,MERGE_FAULT,Electrical / controls,2,21.4
+2025-09-23,Night,MINOR_STOP,Mechanical,1,11.28
+2025-09-23,Night,PHOTO_EYE,Sensing,25,103.5
+2025-09-23,Night,SCANNER,Sensing,1,8.2
+2025-09-23,Night,UNKNOWN,Unknown,1,6.65
+2025-09-23,Night,VFD_FAULT,Electrical / controls,2,43.25
+2025-09-23,Preload,BELT_TRACK,Mechanical,4,63.83
+2025-09-23,Preload,E_STOP,Safety stop,3,14.13
+2025-09-23,Preload,GEARBOX,Mechanical,1,51.87
+2025-09-23,Preload,JAM,Package flow,20,106.15
+2025-09-23,Preload,MERGE_FAULT,Electrical / controls,1,13.37
+2025-09-23,Preload,PHOTO_EYE,Sensing,30,76.72
+2025-09-23,Preload,SCANNER,Sensing,1,12.95
+2025-09-23,Preload,VFD_FAULT,Electrical / controls,1,38.95
+2025-09-23,Twilight,BELT_TRACK,Mechanical,4,34.13
+2025-09-23,Twilight,E_STOP,Safety stop,1,1.23
+2025-09-23,Twilight,JAM,Package flow,24,114.83
+2025-09-23,Twilight,MERGE_FAULT,Electrical / controls,2,15.47
+2025-09-23,Twilight,MINOR_STOP,Mechanical,2,8.18
+2025-09-23,Twilight,PHOTO_EYE,Sensing,23,59.95
+2025-09-23,Twilight,SCANNER,Sensing,4,29.93
+2025-09-24,Day,BELT_TRACK,Mechanical,3,21.05
+2025-09-24,Day,E_STOP,Safety stop,1,1.15
+2025-09-24,Day,JAM,Package flow,21,99.98
+2025-09-24,Day,MERGE_FAULT,Electrical / controls,3,37.05
+2025-09-24,Day,MINOR_STOP,Mechanical,1,1.77
+2025-09-24,Day,PHOTO_EYE,Sensing,29,79.07
+2025-09-24,Day,SCANNER,Sensing,3,15.65
+2025-09-24,Day,UNKNOWN,Unknown,1,15.38
+2025-09-24,Night,BELT_TRACK,Mechanical,5,58.77
+2025-09-24,Night,E_STOP,Safety stop,3,14.13
+2025-09-24,Night,GEARBOX,Mechanical,1,34.52
+2025-09-24,Night,JAM,Package flow,16,103.7
+2025-09-24,Night,MERGE_FAULT,Electrical / controls,1,16.32
+2025-09-24,Night,MINOR_STOP,Mechanical,1,3.47
+2025-09-24,Night,PHOTO_EYE,Sensing,25,95.97
+2025-09-24,Night,SCANNER,Sensing,3,13.38
+2025-09-24,Night,UNKNOWN,Unknown,2,10.37
+2025-09-24,Night,VFD_FAULT,Electrical / controls,1,18.12
+2025-09-24,Preload,BELT_TRACK,Mechanical,2,11.1
+2025-09-24,Preload,E_STOP,Safety stop,2,5.73
+2025-09-24,Preload,GEARBOX,Mechanical,1,13.93
+2025-09-24,Preload,JAM,Package flow,22,160.83
+2025-09-24,Preload,MERGE_FAULT,Electrical / controls,1,22.22
+2025-09-24,Preload,MINOR_STOP,Mechanical,3,9.63
+2025-09-24,Preload,PHOTO_EYE,Sensing,33,98.3
+2025-09-24,Preload,VFD_FAULT,Electrical / controls,1,16.87
+2025-09-24,Twilight,BELT_TRACK,Mechanical,2,14.6
+2025-09-24,Twilight,E_STOP,Safety stop,1,1.95
+2025-09-24,Twilight,JAM,Package flow,27,156.78
+2025-09-24,Twilight,MERGE_FAULT,Electrical / controls,1,3.22
+2025-09-24,Twilight,MINOR_STOP,Mechanical,1,2.63
+2025-09-24,Twilight,PHOTO_EYE,Sensing,26,83.85
+2025-09-24,Twilight,SCANNER,Sensing,4,19.55
+2025-09-24,Twilight,UNKNOWN,Unknown,1,4.48
+2025-09-24,Twilight,VFD_FAULT,Electrical / controls,1,20.2
+2025-09-25,Day,BELT_TRACK,Mechanical,5,21.27
+2025-09-25,Day,E_STOP,Safety stop,1,1.63
+2025-09-25,Day,JAM,Package flow,19,71.05
+2025-09-25,Day,MERGE_FAULT,Electrical / controls,5,22.7
+2025-09-25,Day,MINOR_STOP,Mechanical,2,7.4
+2025-09-25,Day,PHOTO_EYE,Sensing,13,33.25
+2025-09-25,Day,SCANNER,Sensing,2,4.38
+2025-09-25,Day,UNKNOWN,Unknown,2,21.82
+2025-09-25,Day,VFD_FAULT,Electrical / controls,2,21.85
+2025-09-25,Night,BELT_TRACK,Mechanical,7,88.82
+2025-09-25,Night,JAM,Package flow,11,97.92
+2025-09-25,Night,MERGE_FAULT,Electrical / controls,3,25.7
+2025-09-25,Night,MINOR_STOP,Mechanical,1,2.08
+2025-09-25,Night,PHOTO_EYE,Sensing,26,98.15
+2025-09-25,Night,SCANNER,Sensing,1,2.95
+2025-09-25,Night,UNKNOWN,Unknown,1,5.47
+2025-09-25,Night,VFD_FAULT,Electrical / controls,2,38.23
+2025-09-25,Preload,BELT_TRACK,Mechanical,6,39.4
+2025-09-25,Preload,E_STOP,Safety stop,5,12.88
+2025-09-25,Preload,JAM,Package flow,18,128.87
+2025-09-25,Preload,MERGE_FAULT,Electrical / controls,5,75.32
+2025-09-25,Preload,PHOTO_EYE,Sensing,28,105.52
+2025-09-25,Preload,SCANNER,Sensing,2,10.68
+2025-09-25,Preload,UNKNOWN,Unknown,1,25.08
+2025-09-25,Twilight,BELT_TRACK,Mechanical,1,11.7
+2025-09-25,Twilight,E_STOP,Safety stop,2,7.25
+2025-09-25,Twilight,JAM,Package flow,17,131.4
+2025-09-25,Twilight,MERGE_FAULT,Electrical / controls,1,4.95
+2025-09-25,Twilight,PHOTO_EYE,Sensing,31,108.9
+2025-09-25,Twilight,SCANNER,Sensing,4,23.53
+2025-09-25,Twilight,UNKNOWN,Unknown,3,18.27
+2025-09-26,Day,BELT_TRACK,Mechanical,1,2.42
+2025-09-26,Day,JAM,Package flow,17,78.75
+2025-09-26,Day,MERGE_FAULT,Electrical / controls,1,3.75
+2025-09-26,Day,MINOR_STOP,Mechanical,1,6.05
+2025-09-26,Day,PHOTO_EYE,Sensing,24,66.27
+2025-09-26,Day,SCANNER,Sensing,2,5.72
+2025-09-26,Day,UNKNOWN,Unknown,3,4.83
+2025-09-26,Night,BELT_TRACK,Mechanical,2,68.05
+2025-09-26,Night,E_STOP,Safety stop,2,5.1
+2025-09-26,Night,JAM,Package flow,21,145.77
+2025-09-26,Night,MERGE_FAULT,Electrical / controls,2,14.9
+2025-09-26,Night,PHOTO_EYE,Sensing,25,99.67
+2025-09-26,Night,SCANNER,Sensing,1,9.33
+2025-09-26,Night,VFD_FAULT,Electrical / controls,1,38.12
+2025-09-26,Preload,BELT_TRACK,Mechanical,2,29.02
+2025-09-26,Preload,E_STOP,Safety stop,3,11.48
+2025-09-26,Preload,JAM,Package flow,23,125.95
+2025-09-26,Preload,MERGE_FAULT,Electrical / controls,3,31.27
+2025-09-26,Preload,MINOR_STOP,Mechanical,4,18.87
+2025-09-26,Preload,PHOTO_EYE,Sensing,38,114.13
+2025-09-26,Preload,SCANNER,Sensing,3,13.53
+2025-09-26,Preload,UNKNOWN,Unknown,2,4.9
+2025-09-26,Preload,VFD_FAULT,Electrical / controls,1,44.67
+2025-09-26,Twilight,BELT_TRACK,Mechanical,7,76.03
+2025-09-26,Twilight,E_STOP,Safety stop,2,9.13
+2025-09-26,Twilight,JAM,Package flow,15,82.22
+2025-09-26,Twilight,MERGE_FAULT,Electrical / controls,3,14.63
+2025-09-26,Twilight,MINOR_STOP,Mechanical,2,8.9
+2025-09-26,Twilight,PHOTO_EYE,Sensing,29,107.77
+2025-09-26,Twilight,SCANNER,Sensing,1,4.7
+2025-09-26,Twilight,VFD_FAULT,Electrical / controls,1,16.58
+2025-09-27,Day,BELT_TRACK,Mechanical,4,23.87
+2025-09-27,Day,E_STOP,Safety stop,1,4.48
+2025-09-27,Day,JAM,Package flow,11,50.7
+2025-09-27,Day,MERGE_FAULT,Electrical / controls,1,5.2
+2025-09-27,Day,PHOTO_EYE,Sensing,31,101.23
+2025-09-27,Day,SCANNER,Sensing,6,34.35
+2025-09-27,Day,UNKNOWN,Unknown,1,4.15
+2025-09-27,Day,VFD_FAULT,Electrical / controls,2,30.02
+2025-09-27,Night,BELT_TRACK,Mechanical,2,15.45
+2025-09-27,Night,E_STOP,Safety stop,4,17.82
+2025-09-27,Night,JAM,Package flow,16,121.38
+2025-09-27,Night,MERGE_FAULT,Electrical / controls,4,60.52
+2025-09-27,Night,MINOR_STOP,Mechanical,1,10.15
+2025-09-27,Night,PHOTO_EYE,Sensing,33,154.32
+2025-09-27,Night,SCANNER,Sensing,5,50.58
+2025-09-27,Preload,BELT_TRACK,Mechanical,2,21.72
+2025-09-27,Preload,E_STOP,Safety stop,2,4.4
+2025-09-27,Preload,GEARBOX,Mechanical,1,30.48
+2025-09-27,Preload,JAM,Package flow,18,97.4
+2025-09-27,Preload,MERGE_FAULT,Electrical / controls,4,29.92
+2025-09-27,Preload,MINOR_STOP,Mechanical,1,5.0
+2025-09-27,Preload,PHOTO_EYE,Sensing,34,104.65
+2025-09-27,Preload,SCANNER,Sensing,3,19.03
+2025-09-27,Twilight,BELT_TRACK,Mechanical,5,53.2
+2025-09-27,Twilight,E_STOP,Safety stop,3,9.88
+2025-09-27,Twilight,GEARBOX,Mechanical,1,47.28
+2025-09-27,Twilight,JAM,Package flow,13,73.3
+2025-09-27,Twilight,MERGE_FAULT,Electrical / controls,5,21.63
+2025-09-27,Twilight,MINOR_STOP,Mechanical,3,26.2
+2025-09-27,Twilight,PHOTO_EYE,Sensing,36,118.23
+2025-09-27,Twilight,SCANNER,Sensing,4,26.08
+2025-09-27,Twilight,VFD_FAULT,Electrical / controls,1,48.45
+2025-09-28,Day,BELT_TRACK,Mechanical,9,52.77
+2025-09-28,Day,E_STOP,Safety stop,2,7.15
+2025-09-28,Day,JAM,Package flow,16,83.0
+2025-09-28,Day,MERGE_FAULT,Electrical / controls,2,11.93
+2025-09-28,Day,PHOTO_EYE,Sensing,26,57.4
+2025-09-28,Day,VFD_FAULT,Electrical / controls,2,37.0
+2025-09-28,Night,BELT_TRACK,Mechanical,3,87.35
+2025-09-28,Night,JAM,Package flow,12,131.2
+2025-09-28,Night,MERGE_FAULT,Electrical / controls,3,24.13
+2025-09-28,Night,MINOR_STOP,Mechanical,3,25.15
+2025-09-28,Night,PHOTO_EYE,Sensing,19,98.52
+2025-09-28,Night,SCANNER,Sensing,3,39.33
+2025-09-28,Night,UNKNOWN,Unknown,2,10.93
+2025-09-28,Night,VFD_FAULT,Electrical / controls,4,95.68
+2025-09-28,Preload,BELT_TRACK,Mechanical,3,24.38
+2025-09-28,Preload,E_STOP,Safety stop,1,6.62
+2025-09-28,Preload,JAM,Package flow,11,68.68
+2025-09-28,Preload,MERGE_FAULT,Electrical / controls,1,9.47
+2025-09-28,Preload,PHOTO_EYE,Sensing,26,94.8
+2025-09-28,Preload,SCANNER,Sensing,4,42.95
+2025-09-28,Twilight,E_STOP,Safety stop,2,8.72
+2025-09-28,Twilight,JAM,Package flow,15,65.68
+2025-09-28,Twilight,MERGE_FAULT,Electrical / controls,1,4.6
+2025-09-28,Twilight,MINOR_STOP,Mechanical,2,5.27
+2025-09-28,Twilight,PHOTO_EYE,Sensing,29,77.22
+2025-09-28,Twilight,SCANNER,Sensing,1,3.77
+2025-09-28,Twilight,UNKNOWN,Unknown,1,13.25
+2025-09-28,Twilight,VFD_FAULT,Electrical / controls,3,102.22
+2025-09-29,Day,BELT_TRACK,Mechanical,4,41.52
+2025-09-29,Day,E_STOP,Safety stop,1,3.98
+2025-09-29,Day,JAM,Package flow,11,45.82
+2025-09-29,Day,MERGE_FAULT,Electrical / controls,3,18.05
+2025-09-29,Day,MINOR_STOP,Mechanical,1,3.33
+2025-09-29,Day,PHOTO_EYE,Sensing,34,74.2
+2025-09-29,Day,SCANNER,Sensing,5,31.62
+2025-09-29,Day,VFD_FAULT,Electrical / controls,1,44.62
+2025-09-29,Night,BELT_TRACK,Mechanical,2,17.25
+2025-09-29,Night,E_STOP,Safety stop,3,10.8
+2025-09-29,Night,JAM,Package flow,12,104.45
+2025-09-29,Night,MERGE_FAULT,Electrical / controls,3,31.48
+2025-09-29,Night,PHOTO_EYE,Sensing,34,128.67
+2025-09-29,Night,SCANNER,Sensing,1,9.98
+2025-09-29,Night,UNKNOWN,Unknown,3,32.52
+2025-09-29,Preload,BELT_TRACK,Mechanical,2,11.1
+2025-09-29,Preload,E_STOP,Safety stop,5,17.97
+2025-09-29,Preload,JAM,Package flow,12,84.7
+2025-09-29,Preload,MINOR_STOP,Mechanical,1,2.33
+2025-09-29,Preload,PHOTO_EYE,Sensing,35,119.87
+2025-09-29,Preload,SCANNER,Sensing,1,3.42
+2025-09-29,Twilight,BELT_TRACK,Mechanical,4,35.78
+2025-09-29,Twilight,E_STOP,Safety stop,1,4.32
+2025-09-29,Twilight,JAM,Package flow,12,66.62
+2025-09-29,Twilight,PHOTO_EYE,Sensing,29,98.58
+2025-09-29,Twilight,SCANNER,Sensing,2,9.87
+2025-09-29,Twilight,VFD_FAULT,Electrical / controls,3,83.13
+2025-09-30,Day,BELT_TRACK,Mechanical,2,21.67
+2025-09-30,Day,E_STOP,Safety stop,1,1.03
+2025-09-30,Day,JAM,Package flow,18,59.43
+2025-09-30,Day,MERGE_FAULT,Electrical / controls,1,5.05
+2025-09-30,Day,MINOR_STOP,Mechanical,2,15.48
+2025-09-30,Day,PHOTO_EYE,Sensing,30,70.33
+2025-09-30,Day,SCANNER,Sensing,2,2.98
+2025-09-30,Day,VFD_FAULT,Electrical / controls,2,41.03
+2025-09-30,Night,BELT_TRACK,Mechanical,6,77.5
+2025-09-30,Night,E_STOP,Safety stop,1,2.42
+2025-09-30,Night,JAM,Package flow,27,152.87
+2025-09-30,Night,MERGE_FAULT,Electrical / controls,1,6.42
+2025-09-30,Night,MINOR_STOP,Mechanical,1,5.47
+2025-09-30,Night,PHOTO_EYE,Sensing,22,47.17
+2025-09-30,Night,SCANNER,Sensing,4,12.25
+2025-09-30,Night,VFD_FAULT,Electrical / controls,1,10.12
+2025-09-30,Preload,BELT_TRACK,Mechanical,3,22.62
+2025-09-30,Preload,E_STOP,Safety stop,1,2.02
+2025-09-30,Preload,JAM,Package flow,15,71.78
+2025-09-30,Preload,MINOR_STOP,Mechanical,1,2.02
+2025-09-30,Preload,PHOTO_EYE,Sensing,38,120.05
+2025-09-30,Preload,SCANNER,Sensing,3,20.23
+2025-09-30,Preload,UNKNOWN,Unknown,1,8.18
+2025-09-30,Preload,VFD_FAULT,Electrical / controls,1,26.85
+2025-09-30,Twilight,BELT_TRACK,Mechanical,6,50.93
+2025-09-30,Twilight,E_STOP,Safety stop,1,6.2
+2025-09-30,Twilight,GEARBOX,Mechanical,2,43.1
+2025-09-30,Twilight,JAM,Package flow,10,80.18
+2025-09-30,Twilight,MERGE_FAULT,Electrical / controls,3,18.33
+2025-09-30,Twilight,PHOTO_EYE,Sensing,17,38.28
+2025-09-30,Twilight,SCANNER,Sensing,3,11.33
+2025-09-30,Twilight,UNKNOWN,Unknown,1,2.12
+2025-09-30,Twilight,VFD_FAULT,Electrical / controls,1,28.52
+2025-10-01,Day,BELT_TRACK,Mechanical,4,26.53
+2025-10-01,Day,E_STOP,Safety stop,4,11.58
+2025-10-01,Day,JAM,Package flow,19,107.88
+2025-10-01,Day,MERGE_FAULT,Electrical / controls,3,11.6
+2025-10-01,Day,PHOTO_EYE,Sensing,29,83.37
+2025-10-01,Day,SCANNER,Sensing,3,10.1
+2025-10-01,Day,UNKNOWN,Unknown,1,1.15
+2025-10-01,Day,VFD_FAULT,Electrical / controls,3,58.38
+2025-10-01,Night,BELT_TRACK,Mechanical,4,51.47
+2025-10-01,Night,E_STOP,Safety stop,4,14.33
+2025-10-01,Night,GEARBOX,Mechanical,1,25.5
+2025-10-01,Night,JAM,Package flow,12,107.57
+2025-10-01,Night,MERGE_FAULT,Electrical / controls,1,5.35
+2025-10-01,Night,MINOR_STOP,Mechanical,2,19.03
+2025-10-01,Night,PHOTO_EYE,Sensing,28,159.47
+2025-10-01,Night,SCANNER,Sensing,5,67.4
+2025-10-01,Night,UNKNOWN,Unknown,1,14.73
+2025-10-01,Preload,BELT_TRACK,Mechanical,5,44.85
+2025-10-01,Preload,E_STOP,Safety stop,4,10.63
+2025-10-01,Preload,GEARBOX,Mechanical,1,32.95
+2025-10-01,Preload,JAM,Package flow,17,72.3
+2025-10-01,Preload,MINOR_STOP,Mechanical,2,14.95
+2025-10-01,Preload,PHOTO_EYE,Sensing,32,76.87
+2025-10-01,Preload,SCANNER,Sensing,3,11.67
+2025-10-01,Preload,UNKNOWN,Unknown,1,5.03
+2025-10-01,Preload,VFD_FAULT,Electrical / controls,1,14.1
+2025-10-01,Twilight,BELT_TRACK,Mechanical,2,14.97
+2025-10-01,Twilight,JAM,Package flow,15,90.0
+2025-10-01,Twilight,MERGE_FAULT,Electrical / controls,3,20.08
+2025-10-01,Twilight,MINOR_STOP,Mechanical,3,8.7
+2025-10-01,Twilight,PHOTO_EYE,Sensing,29,86.77
+2025-10-01,Twilight,SCANNER,Sensing,2,11.77
+2025-10-01,Twilight,UNKNOWN,Unknown,2,6.43
+2025-10-01,Twilight,VFD_FAULT,Electrical / controls,2,48.38
+2025-10-02,Day,BELT_TRACK,Mechanical,6,27.88
+2025-10-02,Day,E_STOP,Safety stop,1,1.23
+2025-10-02,Day,JAM,Package flow,17,75.5
+2025-10-02,Day,MINOR_STOP,Mechanical,1,1.38
+2025-10-02,Day,PHOTO_EYE,Sensing,23,59.97
+2025-10-02,Day,SCANNER,Sensing,2,13.58
+2025-10-02,Day,VFD_FAULT,Electrical / controls,2,23.33
+2025-10-02,Night,BELT_TRACK,Mechanical,3,15.83
+2025-10-02,Night,E_STOP,Safety stop,3,11.62
+2025-10-02,Night,JAM,Package flow,15,161.77
+2025-10-02,Night,MERGE_FAULT,Electrical / controls,2,43.68
+2025-10-02,Night,MINOR_STOP,Mechanical,1,5.73
+2025-10-02,Night,PHOTO_EYE,Sensing,16,49.13
+2025-10-02,Night,SCANNER,Sensing,3,10.48
+2025-10-02,Night,UNKNOWN,Unknown,1,4.13
+2025-10-02,Preload,BELT_TRACK,Mechanical,5,73.88
+2025-10-02,Preload,E_STOP,Safety stop,1,3.02
+2025-10-02,Preload,JAM,Package flow,15,84.77
+2025-10-02,Preload,MERGE_FAULT,Electrical / controls,4,55.02
+2025-10-02,Preload,MINOR_STOP,Mechanical,2,12.78
+2025-10-02,Preload,PHOTO_EYE,Sensing,20,64.82
+2025-10-02,Preload,SCANNER,Sensing,2,9.4
+2025-10-02,Twilight,BELT_TRACK,Mechanical,6,69.87
+2025-10-02,Twilight,E_STOP,Safety stop,5,14.42
+2025-10-02,Twilight,GEARBOX,Mechanical,1,31.68
+2025-10-02,Twilight,JAM,Package flow,16,97.78
+2025-10-02,Twilight,MERGE_FAULT,Electrical / controls,3,21.83
+2025-10-02,Twilight,MINOR_STOP,Mechanical,1,3.93
+2025-10-02,Twilight,PHOTO_EYE,Sensing,29,79.07
+2025-10-02,Twilight,SCANNER,Sensing,3,24.98
+2025-10-02,Twilight,VFD_FAULT,Electrical / controls,3,49.27
+2025-10-03,Day,BELT_TRACK,Mechanical,3,21.85
+2025-10-03,Day,E_STOP,Safety stop,1,7.35
+2025-10-03,Day,GEARBOX,Mechanical,2,33.67
+2025-10-03,Day,JAM,Package flow,17,74.58
+2025-10-03,Day,MERGE_FAULT,Electrical / controls,1,6.9
+2025-10-03,Day,MINOR_STOP,Mechanical,1,1.63
+2025-10-03,Day,PHOTO_EYE,Sensing,24,62.65
+2025-10-03,Day,SCANNER,Sensing,2,7.6
+2025-10-03,Night,BELT_TRACK,Mechanical,3,47.88
+2025-10-03,Night,E_STOP,Safety stop,2,11.08
+2025-10-03,Night,JAM,Package flow,21,122.67
+2025-10-03,Night,MINOR_STOP,Mechanical,1,8.62
+2025-10-03,Night,PHOTO_EYE,Sensing,36,99.02
+2025-10-03,Night,SCANNER,Sensing,3,17.15
+2025-10-03,Night,UNKNOWN,Unknown,1,3.12
+2025-10-03,Night,VFD_FAULT,Electrical / controls,1,12.3
+2025-10-03,Preload,BELT_TRACK,Mechanical,5,35.25
+2025-10-03,Preload,E_STOP,Safety stop,1,5.55
+2025-10-03,Preload,JAM,Package flow,20,117.38
+2025-10-03,Preload,MERGE_FAULT,Electrical / controls,2,21.47
+2025-10-03,Preload,MINOR_STOP,Mechanical,2,6.67
+2025-10-03,Preload,PHOTO_EYE,Sensing,34,107.52
+2025-10-03,Preload,SCANNER,Sensing,2,10.97
+2025-10-03,Preload,VFD_FAULT,Electrical / controls,1,14.62
+2025-10-03,Twilight,BELT_TRACK,Mechanical,3,16.48
+2025-10-03,Twilight,E_STOP,Safety stop,4,12.73
+2025-10-03,Twilight,JAM,Package flow,17,91.87
+2025-10-03,Twilight,MERGE_FAULT,Electrical / controls,4,27.5
+2025-10-03,Twilight,MINOR_STOP,Mechanical,3,11.58
+2025-10-03,Twilight,PHOTO_EYE,Sensing,38,108.17
+2025-10-03,Twilight,SCANNER,Sensing,3,15.72
+2025-10-03,Twilight,VFD_FAULT,Electrical / controls,1,21.07
+2025-10-04,Day,BELT_TRACK,Mechanical,3,15.4
+2025-10-04,Day,E_STOP,Safety stop,2,4.68
+2025-10-04,Day,GEARBOX,Mechanical,1,23.52
+2025-10-04,Day,JAM,Package flow,16,93.93
+2025-10-04,Day,MERGE_FAULT,Electrical / controls,1,7.2
+2025-10-04,Day,MINOR_STOP,Mechanical,4,13.43
+2025-10-04,Day,PHOTO_EYE,Sensing,27,67.4
+2025-10-04,Day,SCANNER,Sensing,5,24.63
+2025-10-04,Day,VFD_FAULT,Electrical / controls,2,31.72
+2025-10-04,Night,BELT_TRACK,Mechanical,9,105.97
+2025-10-04,Night,E_STOP,Safety stop,4,14.65
+2025-10-04,Night,JAM,Package flow,16,124.4
+2025-10-04,Night,MERGE_FAULT,Electrical / controls,3,27.1
+2025-10-04,Night,MINOR_STOP,Mechanical,3,19.17
+2025-10-04,Night,PHOTO_EYE,Sensing,29,126.43
+2025-10-04,Night,SCANNER,Sensing,3,18.08
+2025-10-04,Night,UNKNOWN,Unknown,1,1.77
+2025-10-04,Night,VFD_FAULT,Electrical / controls,2,44.83
+2025-10-04,Preload,BELT_TRACK,Mechanical,4,58.13
+2025-10-04,Preload,E_STOP,Safety stop,3,8.72
+2025-10-04,Preload,GEARBOX,Mechanical,1,77.82
+2025-10-04,Preload,JAM,Package flow,18,83.77
+2025-10-04,Preload,MERGE_FAULT,Electrical / controls,3,14.18
+2025-10-04,Preload,PHOTO_EYE,Sensing,28,84.95
+2025-10-04,Preload,SCANNER,Sensing,3,13.53
+2025-10-04,Preload,UNKNOWN,Unknown,1,3.03
+2025-10-04,Preload,VFD_FAULT,Electrical / controls,2,31.3
+2025-10-04,Twilight,BELT_TRACK,Mechanical,4,28.28
+2025-10-04,Twilight,E_STOP,Safety stop,1,0.97
+2025-10-04,Twilight,JAM,Package flow,13,68.1
+2025-10-04,Twilight,MERGE_FAULT,Electrical / controls,3,16.45
+2025-10-04,Twilight,MINOR_STOP,Mechanical,2,4.68
+2025-10-04,Twilight,PHOTO_EYE,Sensing,31,87.53
+2025-10-04,Twilight,SCANNER,Sensing,1,4.7
+2025-10-04,Twilight,UNKNOWN,Unknown,1,2.3
+2025-10-05,Day,BELT_TRACK,Mechanical,2,11.82
+2025-10-05,Day,E_STOP,Safety stop,4,21.2
+2025-10-05,Day,JAM,Package flow,12,39.98
+2025-10-05,Day,MERGE_FAULT,Electrical / controls,1,5.83
+2025-10-05,Day,MINOR_STOP,Mechanical,3,10.83
+2025-10-05,Day,PHOTO_EYE,Sensing,38,83.45
+2025-10-05,Day,SCANNER,Sensing,3,11.37
+2025-10-05,Day,VFD_FAULT,Electrical / controls,1,14.43
+2025-10-05,Night,BELT_TRACK,Mechanical,2,21.52
+2025-10-05,Night,E_STOP,Safety stop,1,8.63
+2025-10-05,Night,JAM,Package flow,14,106.0
+2025-10-05,Night,MERGE_FAULT,Electrical / controls,2,9.5
+2025-10-05,Night,MINOR_STOP,Mechanical,2,9.77
+2025-10-05,Night,PHOTO_EYE,Sensing,33,112.25
+2025-10-05,Night,UNKNOWN,Unknown,1,2.17
+2025-10-05,Night,VFD_FAULT,Electrical / controls,2,48.88
+2025-10-05,Preload,BELT_TRACK,Mechanical,4,30.5
+2025-10-05,Preload,E_STOP,Safety stop,2,8.72
+2025-10-05,Preload,JAM,Package flow,13,65.62
+2025-10-05,Preload,MERGE_FAULT,Electrical / controls,2,8.48
+2025-10-05,Preload,MINOR_STOP,Mechanical,1,2.38
+2025-10-05,Preload,PHOTO_EYE,Sensing,29,90.33
+2025-10-05,Preload,SCANNER,Sensing,5,30.32
+2025-10-05,Preload,UNKNOWN,Unknown,1,4.85
+2025-10-05,Preload,VFD_FAULT,Electrical / controls,1,14.98
+2025-10-05,Twilight,BELT_TRACK,Mechanical,5,37.32
+2025-10-05,Twilight,E_STOP,Safety stop,3,3.98
+2025-10-05,Twilight,JAM,Package flow,17,81.33
+2025-10-05,Twilight,PHOTO_EYE,Sensing,28,87.13
+2025-10-05,Twilight,SCANNER,Sensing,6,33.32
+2025-10-05,Twilight,UNKNOWN,Unknown,1,0.92
+2025-10-05,Twilight,VFD_FAULT,Electrical / controls,1,26.3
+2025-10-06,Day,BELT_TRACK,Mechanical,3,12.8
+2025-10-06,Day,E_STOP,Safety stop,2,6.45
+2025-10-06,Day,JAM,Package flow,20,107.65
+2025-10-06,Day,MERGE_FAULT,Electrical / controls,1,6.2
+2025-10-06,Day,MINOR_STOP,Mechanical,2,10.77
+2025-10-06,Day,PHOTO_EYE,Sensing,39,104.75
+2025-10-06,Day,SCANNER,Sensing,4,21.72
+2025-10-06,Day,UNKNOWN,Unknown,1,0.97
+2025-10-06,Night,BELT_TRACK,Mechanical,2,23.6
+2025-10-06,Night,E_STOP,Safety stop,4,9.63
+2025-10-06,Night,JAM,Package flow,15,96.37
+2025-10-06,Night,MERGE_FAULT,Electrical / controls,3,31.97
+2025-10-06,Night,MINOR_STOP,Mechanical,6,46.7
+2025-10-06,Night,PHOTO_EYE,Sensing,30,110.55
+2025-10-06,Night,SCANNER,Sensing,2,15.07
+2025-10-06,Night,UNKNOWN,Unknown,1,1.53
+2025-10-06,Night,VFD_FAULT,Electrical / controls,1,70.13
+2025-10-06,Preload,BELT_TRACK,Mechanical,4,33.33
+2025-10-06,Preload,E_STOP,Safety stop,2,5.42
+2025-10-06,Preload,GEARBOX,Mechanical,1,30.28
+2025-10-06,Preload,JAM,Package flow,12,64.62
+2025-10-06,Preload,MERGE_FAULT,Electrical / controls,1,9.62
+2025-10-06,Preload,PHOTO_EYE,Sensing,28,71.18
+2025-10-06,Preload,SCANNER,Sensing,5,27.33
+2025-10-06,Twilight,BELT_TRACK,Mechanical,5,109.8
+2025-10-06,Twilight,E_STOP,Safety stop,3,10.6
+2025-10-06,Twilight,JAM,Package flow,19,69.92
+2025-10-06,Twilight,MERGE_FAULT,Electrical / controls,4,26.32
+2025-10-06,Twilight,MINOR_STOP,Mechanical,2,11.98
+2025-10-06,Twilight,PHOTO_EYE,Sensing,15,41.4
+2025-10-06,Twilight,VFD_FAULT,Electrical / controls,1,17.65
+2025-10-07,Day,BELT_TRACK,Mechanical,3,23.07
+2025-10-07,Day,E_STOP,Safety stop,3,5.58
+2025-10-07,Day,JAM,Package flow,23,90.33
+2025-10-07,Day,MERGE_FAULT,Electrical / controls,6,29.1
+2025-10-07,Day,MINOR_STOP,Mechanical,3,10.07
+2025-10-07,Day,PHOTO_EYE,Sensing,24,53.75
+2025-10-07,Day,SCANNER,Sensing,2,5.12
+2025-10-07,Day,VFD_FAULT,Electrical / controls,2,36.08
+2025-10-07,Night,BELT_TRACK,Mechanical,7,65.12
+2025-10-07,Night,E_STOP,Safety stop,1,3.87
+2025-10-07,Night,JAM,Package flow,20,162.05
+2025-10-07,Night,MERGE_FAULT,Electrical / controls,2,31.23
+2025-10-07,Night,MINOR_STOP,Mechanical,1,1.95
+2025-10-07,Night,PHOTO_EYE,Sensing,25,71.92
+2025-10-07,Night,SCANNER,Sensing,4,20.28
+2025-10-07,Night,UNKNOWN,Unknown,2,11.52
+2025-10-07,Preload,BELT_TRACK,Mechanical,3,52.8
+2025-10-07,Preload,E_STOP,Safety stop,2,3.4
+2025-10-07,Preload,GEARBOX,Mechanical,1,13.75
+2025-10-07,Preload,JAM,Package flow,15,74.4
+2025-10-07,Preload,MERGE_FAULT,Electrical / controls,4,25.23
+2025-10-07,Preload,PHOTO_EYE,Sensing,27,61.85
+2025-10-07,Preload,SCANNER,Sensing,4,18.3
+2025-10-07,Preload,UNKNOWN,Unknown,1,4.15
+2025-10-07,Preload,VFD_FAULT,Electrical / controls,2,42.5
+2025-10-07,Twilight,BELT_TRACK,Mechanical,1,12.1
+2025-10-07,Twilight,E_STOP,Safety stop,4,16.9
+2025-10-07,Twilight,JAM,Package flow,19,141.18
+2025-10-07,Twilight,MERGE_FAULT,Electrical / controls,2,18.23
+2025-10-07,Twilight,MINOR_STOP,Mechanical,1,4.48
+2025-10-07,Twilight,PHOTO_EYE,Sensing,36,117.67
+2025-10-07,Twilight,SCANNER,Sensing,4,21.5
+2025-10-08,Day,E_STOP,Safety stop,5,13.88
+2025-10-08,Day,GEARBOX,Mechanical,1,5.8
+2025-10-08,Day,JAM,Package flow,20,93.67
+2025-10-08,Day,MERGE_FAULT,Electrical / controls,3,9.53
+2025-10-08,Day,MINOR_STOP,Mechanical,2,7.63
+2025-10-08,Day,PHOTO_EYE,Sensing,25,53.75
+2025-10-08,Day,SCANNER,Sensing,4,25.77
+2025-10-08,Night,BELT_TRACK,Mechanical,3,69.0
+2025-10-08,Night,E_STOP,Safety stop,4,18.95
+2025-10-08,Night,JAM,Package flow,25,163.25
+2025-10-08,Night,MERGE_FAULT,Electrical / controls,4,31.95
+2025-10-08,Night,PHOTO_EYE,Sensing,29,98.25
+2025-10-08,Night,SCANNER,Sensing,2,10.0
+2025-10-08,Night,VFD_FAULT,Electrical / controls,2,104.68
+2025-10-08,Preload,BELT_TRACK,Mechanical,2,12.13
+2025-10-08,Preload,E_STOP,Safety stop,3,11.08
+2025-10-08,Preload,JAM,Package flow,27,138.2
+2025-10-08,Preload,MERGE_FAULT,Electrical / controls,3,7.77
+2025-10-08,Preload,MINOR_STOP,Mechanical,1,7.75
+2025-10-08,Preload,PHOTO_EYE,Sensing,18,53.15
+2025-10-08,Preload,SCANNER,Sensing,4,15.37
+2025-10-08,Preload,VFD_FAULT,Electrical / controls,2,33.07
+2025-10-08,Twilight,BELT_TRACK,Mechanical,4,51.3
+2025-10-08,Twilight,E_STOP,Safety stop,3,12.87
+2025-10-08,Twilight,GEARBOX,Mechanical,1,26.7
+2025-10-08,Twilight,JAM,Package flow,12,91.4
+2025-10-08,Twilight,MERGE_FAULT,Electrical / controls,1,10.03
+2025-10-08,Twilight,MINOR_STOP,Mechanical,3,11.62
+2025-10-08,Twilight,PHOTO_EYE,Sensing,30,98.97
+2025-10-08,Twilight,SCANNER,Sensing,3,17.67
+2025-10-08,Twilight,UNKNOWN,Unknown,1,5.05
+2025-10-08,Twilight,VFD_FAULT,Electrical / controls,3,76.2
+2025-10-09,Day,BELT_TRACK,Mechanical,4,39.2
+2025-10-09,Day,E_STOP,Safety stop,1,2.2
+2025-10-09,Day,GEARBOX,Mechanical,1,26.93
+2025-10-09,Day,JAM,Package flow,15,80.85
+2025-10-09,Day,MERGE_FAULT,Electrical / controls,2,12.0
+2025-10-09,Day,MINOR_STOP,Mechanical,1,2.5
+2025-10-09,Day,PHOTO_EYE,Sensing,34,90.1
+2025-10-09,Day,SCANNER,Sensing,5,36.62
+2025-10-09,Day,UNKNOWN,Unknown,1,1.88
+2025-10-09,Day,VFD_FAULT,Electrical / controls,3,42.93
+2025-10-09,Night,BELT_TRACK,Mechanical,2,10.6
+2025-10-09,Night,E_STOP,Safety stop,1,2.07
+2025-10-09,Night,GEARBOX,Mechanical,2,60.97
+2025-10-09,Night,JAM,Package flow,21,117.8
+2025-10-09,Night,MERGE_FAULT,Electrical / controls,2,21.5
+2025-10-09,Night,PHOTO_EYE,Sensing,51,131.8
+2025-10-09,Night,SCANNER,Sensing,6,48.28
+2025-10-09,Preload,BELT_TRACK,Mechanical,2,10.6
+2025-10-09,Preload,E_STOP,Safety stop,1,5.03
+2025-10-09,Preload,GEARBOX,Mechanical,1,22.52
+2025-10-09,Preload,JAM,Package flow,22,123.92
+2025-10-09,Preload,MERGE_FAULT,Electrical / controls,2,11.9
+2025-10-09,Preload,MINOR_STOP,Mechanical,1,2.28
+2025-10-09,Preload,PHOTO_EYE,Sensing,47,121.95
+2025-10-09,Preload,UNKNOWN,Unknown,1,4.05
+2025-10-09,Preload,VFD_FAULT,Electrical / controls,2,50.4
+2025-10-09,Twilight,BELT_TRACK,Mechanical,6,48.92
+2025-10-09,Twilight,E_STOP,Safety stop,3,3.93
+2025-10-09,Twilight,GEARBOX,Mechanical,1,34.28
+2025-10-09,Twilight,JAM,Package flow,16,85.0
+2025-10-09,Twilight,MERGE_FAULT,Electrical / controls,2,14.95
+2025-10-09,Twilight,MINOR_STOP,Mechanical,2,8.68
+2025-10-09,Twilight,PHOTO_EYE,Sensing,39,78.97
+2025-10-09,Twilight,SCANNER,Sensing,2,18.78
+2025-10-09,Twilight,UNKNOWN,Unknown,1,1.13
+2025-10-09,Twilight,VFD_FAULT,Electrical / controls,2,26.65
+2025-10-10,Day,BELT_TRACK,Mechanical,6,45.68
+2025-10-10,Day,E_STOP,Safety stop,2,11.1
+2025-10-10,Day,JAM,Package flow,12,64.78
+2025-10-10,Day,MERGE_FAULT,Electrical / controls,2,18.78
+2025-10-10,Day,MINOR_STOP,Mechanical,3,6.17
+2025-10-10,Day,PHOTO_EYE,Sensing,33,83.32
+2025-10-10,Day,SCANNER,Sensing,4,26.35
+2025-10-10,Day,UNKNOWN,Unknown,1,0.72
+2025-10-10,Day,VFD_FAULT,Electrical / controls,1,21.93
+2025-10-10,Night,BELT_TRACK,Mechanical,3,16.98
+2025-10-10,Night,GEARBOX,Mechanical,1,23.45
+2025-10-10,Night,JAM,Package flow,14,91.73
+2025-10-10,Night,MERGE_FAULT,Electrical / controls,3,20.2
+2025-10-10,Night,PHOTO_EYE,Sensing,35,123.0
+2025-10-10,Night,SCANNER,Sensing,3,36.9
+2025-10-10,Night,VFD_FAULT,Electrical / controls,1,14.27
+2025-10-10,Preload,BELT_TRACK,Mechanical,4,32.97
+2025-10-10,Preload,E_STOP,Safety stop,2,4.48
+2025-10-10,Preload,JAM,Package flow,16,113.15
+2025-10-10,Preload,MERGE_FAULT,Electrical / controls,2,22.92
+2025-10-10,Preload,MINOR_STOP,Mechanical,4,13.92
+2025-10-10,Preload,PHOTO_EYE,Sensing,32,90.68
+2025-10-10,Preload,SCANNER,Sensing,1,6.63
+2025-10-10,Preload,UNKNOWN,Unknown,1,2.62
+2025-10-10,Preload,VFD_FAULT,Electrical / controls,3,68.97
+2025-10-10,Twilight,BELT_TRACK,Mechanical,4,33.17
+2025-10-10,Twilight,E_STOP,Safety stop,1,3.05
+2025-10-10,Twilight,JAM,Package flow,18,92.65
+2025-10-10,Twilight,MERGE_FAULT,Electrical / controls,4,39.75
+2025-10-10,Twilight,MINOR_STOP,Mechanical,3,22.0
+2025-10-10,Twilight,PHOTO_EYE,Sensing,30,83.25
+2025-10-10,Twilight,SCANNER,Sensing,1,10.95
+2025-10-10,Twilight,UNKNOWN,Unknown,1,2.93
+2025-10-10,Twilight,VFD_FAULT,Electrical / controls,1,14.55
+2025-10-11,Day,BELT_TRACK,Mechanical,4,14.32
+2025-10-11,Day,JAM,Package flow,22,94.37
+2025-10-11,Day,MERGE_FAULT,Electrical / controls,2,10.03
+2025-10-11,Day,MINOR_STOP,Mechanical,4,14.58
+2025-10-11,Day,PHOTO_EYE,Sensing,30,73.72
+2025-10-11,Day,SCANNER,Sensing,1,7.93
+2025-10-11,Day,UNKNOWN,Unknown,2,6.32
+2025-10-11,Night,BELT_TRACK,Mechanical,3,40.37
+2025-10-11,Night,E_STOP,Safety stop,1,8.0
+2025-10-11,Night,JAM,Package flow,13,94.7
+2025-10-11,Night,MERGE_FAULT,Electrical / controls,1,9.65
+2025-10-11,Night,PHOTO_EYE,Sensing,34,117.07
+2025-10-11,Night,SCANNER,Sensing,2,5.33
+2025-10-11,Night,VFD_FAULT,Electrical / controls,2,66.77
+2025-10-11,Preload,BELT_TRACK,Mechanical,1,5.75
+2025-10-11,Preload,E_STOP,Safety stop,1,2.22
+2025-10-11,Preload,JAM,Package flow,10,83.52
+2025-10-11,Preload,MINOR_STOP,Mechanical,1,4.97
+2025-10-11,Preload,PHOTO_EYE,Sensing,36,110.3
+2025-10-11,Preload,SCANNER,Sensing,3,56.97
+2025-10-11,Preload,UNKNOWN,Unknown,1,1.27
+2025-10-11,Preload,VFD_FAULT,Electrical / controls,1,20.55
+2025-10-11,Twilight,BELT_TRACK,Mechanical,4,36.9
+2025-10-11,Twilight,E_STOP,Safety stop,4,16.02
+2025-10-11,Twilight,GEARBOX,Mechanical,1,29.02
+2025-10-11,Twilight,JAM,Package flow,22,154.2
+2025-10-11,Twilight,MERGE_FAULT,Electrical / controls,3,11.77
+2025-10-11,Twilight,PHOTO_EYE,Sensing,44,164.6
+2025-10-11,Twilight,SCANNER,Sensing,5,42.87
+2025-10-11,Twilight,VFD_FAULT,Electrical / controls,3,83.15
+2025-10-12,Day,BELT_TRACK,Mechanical,3,42.1
+2025-10-12,Day,E_STOP,Safety stop,1,4.95
+2025-10-12,Day,JAM,Package flow,17,99.65
+2025-10-12,Day,MERGE_FAULT,Electrical / controls,2,11.63
+2025-10-12,Day,MINOR_STOP,Mechanical,1,4.18
+2025-10-12,Day,PHOTO_EYE,Sensing,23,58.7
+2025-10-12,Day,SCANNER,Sensing,2,13.12
+2025-10-12,Day,VFD_FAULT,Electrical / controls,4,48.45
+2025-10-12,Night,BELT_TRACK,Mechanical,3,20.37
+2025-10-12,Night,E_STOP,Safety stop,3,15.17
+2025-10-12,Night,JAM,Package flow,10,70.2
+2025-10-12,Night,MERGE_FAULT,Electrical / controls,2,10.72
+2025-10-12,Night,MINOR_STOP,Mechanical,3,15.75
+2025-10-12,Night,PHOTO_EYE,Sensing,28,121.18
+2025-10-12,Night,SCANNER,Sensing,3,25.6
+2025-10-12,Night,VFD_FAULT,Electrical / controls,1,10.85
+2025-10-12,Preload,BELT_TRACK,Mechanical,3,40.55
+2025-10-12,Preload,E_STOP,Safety stop,2,4.93
+2025-10-12,Preload,GEARBOX,Mechanical,1,15.97
+2025-10-12,Preload,JAM,Package flow,14,79.52
+2025-10-12,Preload,MERGE_FAULT,Electrical / controls,4,25.65
+2025-10-12,Preload,MINOR_STOP,Mechanical,1,3.7
+2025-10-12,Preload,PHOTO_EYE,Sensing,25,76.13
+2025-10-12,Preload,SCANNER,Sensing,2,11.12
+2025-10-12,Preload,UNKNOWN,Unknown,1,6.48
+2025-10-12,Twilight,BELT_TRACK,Mechanical,3,19.83
+2025-10-12,Twilight,E_STOP,Safety stop,3,10.97
+2025-10-12,Twilight,JAM,Package flow,14,68.18
+2025-10-12,Twilight,MINOR_STOP,Mechanical,1,3.2
+2025-10-12,Twilight,PHOTO_EYE,Sensing,29,96.28
+2025-10-12,Twilight,SCANNER,Sensing,3,16.07
+2025-10-12,Twilight,UNKNOWN,Unknown,3,7.5
+2025-10-13,Day,BELT_TRACK,Mechanical,3,19.67
+2025-10-13,Day,E_STOP,Safety stop,2,8.15
+2025-10-13,Day,JAM,Package flow,24,147.7
+2025-10-13,Day,MERGE_FAULT,Electrical / controls,5,20.63
+2025-10-13,Day,MINOR_STOP,Mechanical,2,8.32
+2025-10-13,Day,PHOTO_EYE,Sensing,63,145.45
+2025-10-13,Day,SCANNER,Sensing,5,30.48
+2025-10-13,Day,UNKNOWN,Unknown,3,5.18
+2025-10-13,Night,BELT_TRACK,Mechanical,2,28.73
+2025-10-13,Night,E_STOP,Safety stop,1,2.47
+2025-10-13,Night,JAM,Package flow,15,109.73
+2025-10-13,Night,MERGE_FAULT,Electrical / controls,1,7.43
+2025-10-13,Night,PHOTO_EYE,Sensing,70,234.15
+2025-10-13,Night,SCANNER,Sensing,1,3.32
+2025-10-13,Night,UNKNOWN,Unknown,1,2.5
+2025-10-13,Night,VFD_FAULT,Electrical / controls,4,89.95
+2025-10-13,Preload,BELT_TRACK,Mechanical,2,19.72
+2025-10-13,Preload,E_STOP,Safety stop,1,1.75
+2025-10-13,Preload,GEARBOX,Mechanical,2,56.67
+2025-10-13,Preload,JAM,Package flow,14,68.38
+2025-10-13,Preload,MERGE_FAULT,Electrical / controls,1,3.7
+2025-10-13,Preload,MINOR_STOP,Mechanical,3,13.02
+2025-10-13,Preload,PHOTO_EYE,Sensing,53,142.75
+2025-10-13,Preload,SCANNER,Sensing,3,8.2
+2025-10-13,Preload,VFD_FAULT,Electrical / controls,1,9.52
+2025-10-13,Twilight,BELT_TRACK,Mechanical,4,28.63
+2025-10-13,Twilight,E_STOP,Safety stop,1,2.47
+2025-10-13,Twilight,JAM,Package flow,13,74.0
+2025-10-13,Twilight,MERGE_FAULT,Electrical / controls,1,8.87
+2025-10-13,Twilight,MINOR_STOP,Mechanical,2,6.5
+2025-10-13,Twilight,PHOTO_EYE,Sensing,53,143.82
+2025-10-13,Twilight,SCANNER,Sensing,4,19.4
+2025-10-13,Twilight,UNKNOWN,Unknown,1,1.92
+2025-10-13,Twilight,VFD_FAULT,Electrical / controls,5,103.12
+2025-10-14,Day,BELT_TRACK,Mechanical,4,50.92
+2025-10-14,Day,E_STOP,Safety stop,3,11.88
+2025-10-14,Day,JAM,Package flow,10,44.38
+2025-10-14,Day,MERGE_FAULT,Electrical / controls,2,14.2
+2025-10-14,Day,PHOTO_EYE,Sensing,50,129.9
+2025-10-14,Day,SCANNER,Sensing,2,9.67
+2025-10-14,Day,VFD_FAULT,Electrical / controls,1,35.52
+2025-10-14,Night,BELT_TRACK,Mechanical,4,30.63
+2025-10-14,Night,GEARBOX,Mechanical,1,44.98
+2025-10-14,Night,JAM,Package flow,23,147.95
+2025-10-14,Night,MERGE_FAULT,Electrical / controls,1,3.23
+2025-10-14,Night,MINOR_STOP,Mechanical,2,8.77
+2025-10-14,Night,PHOTO_EYE,Sensing,43,146.65
+2025-10-14,Night,SCANNER,Sensing,2,10.7
+2025-10-14,Night,UNKNOWN,Unknown,3,12.88
+2025-10-14,Night,VFD_FAULT,Electrical / controls,2,26.73
+2025-10-14,Preload,E_STOP,Safety stop,1,2.55
+2025-10-14,Preload,GEARBOX,Mechanical,1,26.0
+2025-10-14,Preload,JAM,Package flow,24,125.63
+2025-10-14,Preload,MERGE_FAULT,Electrical / controls,2,18.37
+2025-10-14,Preload,MINOR_STOP,Mechanical,3,5.62
+2025-10-14,Preload,PHOTO_EYE,Sensing,55,154.18
+2025-10-14,Preload,SCANNER,Sensing,6,22.97
+2025-10-14,Preload,UNKNOWN,Unknown,3,11.27
+2025-10-14,Twilight,BELT_TRACK,Mechanical,3,25.43
+2025-10-14,Twilight,E_STOP,Safety stop,5,21.53
+2025-10-14,Twilight,JAM,Package flow,17,121.82
+2025-10-14,Twilight,MERGE_FAULT,Electrical / controls,4,31.0
+2025-10-14,Twilight,MINOR_STOP,Mechanical,1,2.88
+2025-10-14,Twilight,PHOTO_EYE,Sensing,40,141.58
+2025-10-14,Twilight,SCANNER,Sensing,4,35.17
+2025-10-14,Twilight,UNKNOWN,Unknown,1,18.72
+2025-10-14,Twilight,VFD_FAULT,Electrical / controls,1,17.83
+2025-10-15,Day,BELT_TRACK,Mechanical,2,11.38
+2025-10-15,Day,E_STOP,Safety stop,2,6.05
+2025-10-15,Day,JAM,Package flow,16,69.35
+2025-10-15,Day,PHOTO_EYE,Sensing,24,62.68
+2025-10-15,Day,SCANNER,Sensing,5,42.3
+2025-10-15,Day,UNKNOWN,Unknown,2,5.67
+2025-10-15,Day,VFD_FAULT,Electrical / controls,1,16.75
+2025-10-15,Night,BELT_TRACK,Mechanical,2,12.52
+2025-10-15,Night,E_STOP,Safety stop,2,18.07
+2025-10-15,Night,JAM,Package flow,16,109.42
+2025-10-15,Night,MERGE_FAULT,Electrical / controls,3,22.07
+2025-10-15,Night,MINOR_STOP,Mechanical,1,1.48
+2025-10-15,Night,PHOTO_EYE,Sensing,17,48.07
+2025-10-15,Night,SCANNER,Sensing,1,3.77
+2025-10-15,Night,UNKNOWN,Unknown,2,4.63
+2025-10-15,Preload,BELT_TRACK,Mechanical,8,56.8
+2025-10-15,Preload,E_STOP,Safety stop,2,3.87
+2025-10-15,Preload,JAM,Package flow,19,109.72
+2025-10-15,Preload,MERGE_FAULT,Electrical / controls,2,9.95
+2025-10-15,Preload,MINOR_STOP,Mechanical,4,14.98
+2025-10-15,Preload,PHOTO_EYE,Sensing,30,88.25
+2025-10-15,Preload,SCANNER,Sensing,7,42.45
+2025-10-15,Preload,UNKNOWN,Unknown,2,14.37
+2025-10-15,Preload,VFD_FAULT,Electrical / controls,1,38.87
+2025-10-15,Twilight,BELT_TRACK,Mechanical,2,24.35
+2025-10-15,Twilight,E_STOP,Safety stop,1,3.35
+2025-10-15,Twilight,JAM,Package flow,22,119.75
+2025-10-15,Twilight,MERGE_FAULT,Electrical / controls,1,7.75
+2025-10-15,Twilight,MINOR_STOP,Mechanical,1,3.17
+2025-10-15,Twilight,PHOTO_EYE,Sensing,39,108.85
+2025-10-15,Twilight,SCANNER,Sensing,3,16.25
+2025-10-15,Twilight,UNKNOWN,Unknown,2,7.82
+2025-10-16,Day,BELT_TRACK,Mechanical,6,39.3
+2025-10-16,Day,E_STOP,Safety stop,2,5.92
+2025-10-16,Day,JAM,Package flow,12,45.88
+2025-10-16,Day,MERGE_FAULT,Electrical / controls,4,27.93
+2025-10-16,Day,MINOR_STOP,Mechanical,1,2.62
+2025-10-16,Day,PHOTO_EYE,Sensing,33,80.55
+2025-10-16,Day,SCANNER,Sensing,4,17.37
+2025-10-16,Day,UNKNOWN,Unknown,1,2.33
+2025-10-16,Night,E_STOP,Safety stop,1,5.62
+2025-10-16,Night,GEARBOX,Mechanical,1,71.17
+2025-10-16,Night,JAM,Package flow,23,185.45
+2025-10-16,Night,MERGE_FAULT,Electrical / controls,5,74.5
+2025-10-16,Night,MINOR_STOP,Mechanical,2,19.3
+2025-10-16,Night,PHOTO_EYE,Sensing,37,162.18
+2025-10-16,Night,SCANNER,Sensing,3,32.25
+2025-10-16,Night,UNKNOWN,Unknown,1,5.97
+2025-10-16,Night,VFD_FAULT,Electrical / controls,2,88.77
+2025-10-16,Preload,BELT_TRACK,Mechanical,11,94.78
+2025-10-16,Preload,E_STOP,Safety stop,1,0.85
+2025-10-16,Preload,JAM,Package flow,22,145.45
+2025-10-16,Preload,MERGE_FAULT,Electrical / controls,1,2.45
+2025-10-16,Preload,MINOR_STOP,Mechanical,1,3.32
+2025-10-16,Preload,PHOTO_EYE,Sensing,19,55.47
+2025-10-16,Preload,SCANNER,Sensing,2,15.07
+2025-10-16,Preload,UNKNOWN,Unknown,2,14.65
+2025-10-16,Twilight,BELT_TRACK,Mechanical,3,45.75
+2025-10-16,Twilight,E_STOP,Safety stop,2,8.05
+2025-10-16,Twilight,JAM,Package flow,14,75.48
+2025-10-16,Twilight,MERGE_FAULT,Electrical / controls,1,5.05
+2025-10-16,Twilight,MINOR_STOP,Mechanical,1,1.4
+2025-10-16,Twilight,PHOTO_EYE,Sensing,30,85.57
+2025-10-16,Twilight,SCANNER,Sensing,2,8.07
+2025-10-16,Twilight,UNKNOWN,Unknown,1,2.1
+2025-10-16,Twilight,VFD_FAULT,Electrical / controls,2,37.68
+2025-10-17,Day,BELT_TRACK,Mechanical,1,12.0
+2025-10-17,Day,E_STOP,Safety stop,3,9.53
+2025-10-17,Day,JAM,Package flow,12,60.65
+2025-10-17,Day,MERGE_FAULT,Electrical / controls,4,25.38
+2025-10-17,Day,MINOR_STOP,Mechanical,1,3.5
+2025-10-17,Day,PHOTO_EYE,Sensing,44,115.72
+2025-10-17,Day,SCANNER,Sensing,4,16.4
+2025-10-17,Day,VFD_FAULT,Electrical / controls,1,21.47
+2025-10-17,Night,BELT_TRACK,Mechanical,1,10.73
+2025-10-17,Night,JAM,Package flow,14,91.2
+2025-10-17,Night,MERGE_FAULT,Electrical / controls,2,9.25
+2025-10-17,Night,MINOR_STOP,Mechanical,1,3.9
+2025-10-17,Night,PHOTO_EYE,Sensing,48,178.13
+2025-10-17,Night,SCANNER,Sensing,6,39.82
+2025-10-17,Preload,BELT_TRACK,Mechanical,2,16.48
+2025-10-17,Preload,E_STOP,Safety stop,2,9.5
+2025-10-17,Preload,GEARBOX,Mechanical,1,34.18
+2025-10-17,Preload,JAM,Package flow,10,55.33
+2025-10-17,Preload,MERGE_FAULT,Electrical / controls,1,8.95
+2025-10-17,Preload,MINOR_STOP,Mechanical,2,18.9
+2025-10-17,Preload,PHOTO_EYE,Sensing,36,116.02
+2025-10-17,Preload,SCANNER,Sensing,3,15.92
+2025-10-17,Preload,UNKNOWN,Unknown,3,4.47
+2025-10-17,Twilight,BELT_TRACK,Mechanical,2,12.87
+2025-10-17,Twilight,E_STOP,Safety stop,2,4.32
+2025-10-17,Twilight,GEARBOX,Mechanical,1,33.12
+2025-10-17,Twilight,JAM,Package flow,20,139.65
+2025-10-17,Twilight,MERGE_FAULT,Electrical / controls,3,23.2
+2025-10-17,Twilight,MINOR_STOP,Mechanical,1,4.62
+2025-10-17,Twilight,PHOTO_EYE,Sensing,59,172.22
+2025-10-17,Twilight,SCANNER,Sensing,3,21.88
+2025-10-17,Twilight,UNKNOWN,Unknown,1,1.37
+2025-10-18,Day,BELT_TRACK,Mechanical,2,12.32
+2025-10-18,Day,E_STOP,Safety stop,2,4.57
+2025-10-18,Day,JAM,Package flow,16,92.5
+2025-10-18,Day,MERGE_FAULT,Electrical / controls,2,10.28
+2025-10-18,Day,MINOR_STOP,Mechanical,1,4.78
+2025-10-18,Day,PHOTO_EYE,Sensing,29,80.37
+2025-10-18,Day,SCANNER,Sensing,6,39.78
+2025-10-18,Day,UNKNOWN,Unknown,2,6.73
+2025-10-18,Night,BELT_TRACK,Mechanical,1,9.52
+2025-10-18,Night,E_STOP,Safety stop,4,14.47
+2025-10-18,Night,JAM,Package flow,12,78.52
+2025-10-18,Night,MERGE_FAULT,Electrical / controls,4,42.75
+2025-10-18,Night,MINOR_STOP,Mechanical,1,11.4
+2025-10-18,Night,PHOTO_EYE,Sensing,25,83.8
+2025-10-18,Night,SCANNER,Sensing,2,28.68
+2025-10-18,Night,UNKNOWN,Unknown,1,2.5
+2025-10-18,Night,VFD_FAULT,Electrical / controls,1,23.68
+2025-10-18,Preload,BELT_TRACK,Mechanical,5,54.67
+2025-10-18,Preload,E_STOP,Safety stop,1,5.73
+2025-10-18,Preload,JAM,Package flow,18,106.83
+2025-10-18,Preload,MERGE_FAULT,Electrical / controls,1,5.55
+2025-10-18,Preload,PHOTO_EYE,Sensing,30,78.1
+2025-10-18,Preload,SCANNER,Sensing,2,6.02
+2025-10-18,Preload,UNKNOWN,Unknown,1,3.42
+2025-10-18,Preload,VFD_FAULT,Electrical / controls,1,18.42
+2025-10-18,Twilight,BELT_TRACK,Mechanical,2,42.98
+2025-10-18,Twilight,E_STOP,Safety stop,3,8.82
+2025-10-18,Twilight,JAM,Package flow,14,60.1
+2025-10-18,Twilight,MERGE_FAULT,Electrical / controls,3,14.92
+2025-10-18,Twilight,MINOR_STOP,Mechanical,3,22.7
+2025-10-18,Twilight,PHOTO_EYE,Sensing,26,85.65
+2025-10-18,Twilight,SCANNER,Sensing,5,20.02
+2025-10-18,Twilight,VFD_FAULT,Electrical / controls,2,15.7
+2025-10-19,Day,BELT_TRACK,Mechanical,4,25.98
+2025-10-19,Day,E_STOP,Safety stop,4,17.45
+2025-10-19,Day,GEARBOX,Mechanical,1,24.85
+2025-10-19,Day,JAM,Package flow,12,45.63
+2025-10-19,Day,MERGE_FAULT,Electrical / controls,5,57.8
+2025-10-19,Day,MINOR_STOP,Mechanical,2,7.45
+2025-10-19,Day,PHOTO_EYE,Sensing,33,71.42
+2025-10-19,Day,SCANNER,Sensing,4,17.85
+2025-10-19,Day,UNKNOWN,Unknown,1,7.6
+2025-10-19,Day,VFD_FAULT,Electrical / controls,4,114.93
+2025-10-19,Night,BELT_TRACK,Mechanical,5,33.65
+2025-10-19,Night,E_STOP,Safety stop,7,33.3
+2025-10-19,Night,GEARBOX,Mechanical,1,52.37
+2025-10-19,Night,JAM,Package flow,15,74.97
+2025-10-19,Night,MERGE_FAULT,Electrical / controls,1,6.98
+2025-10-19,Night,MINOR_STOP,Mechanical,2,14.98
+2025-10-19,Night,PHOTO_EYE,Sensing,25,82.28
+2025-10-19,Night,SCANNER,Sensing,5,28.1
+2025-10-19,Night,UNKNOWN,Unknown,1,5.38
+2025-10-19,Night,VFD_FAULT,Electrical / controls,1,22.93
+2025-10-19,Preload,BELT_TRACK,Mechanical,3,20.33
+2025-10-19,Preload,E_STOP,Safety stop,1,5.65
+2025-10-19,Preload,GEARBOX,Mechanical,1,49.72
+2025-10-19,Preload,JAM,Package flow,8,50.63
+2025-10-19,Preload,MERGE_FAULT,Electrical / controls,4,42.27
+2025-10-19,Preload,PHOTO_EYE,Sensing,25,91.02
+2025-10-19,Preload,SCANNER,Sensing,3,18.4
+2025-10-19,Preload,UNKNOWN,Unknown,1,7.47
+2025-10-19,Preload,VFD_FAULT,Electrical / controls,2,58.55
+2025-10-19,Twilight,BELT_TRACK,Mechanical,5,62.15
+2025-10-19,Twilight,E_STOP,Safety stop,2,3.78
+2025-10-19,Twilight,JAM,Package flow,17,114.38
+2025-10-19,Twilight,MERGE_FAULT,Electrical / controls,2,24.42
+2025-10-19,Twilight,MINOR_STOP,Mechanical,1,10.77
+2025-10-19,Twilight,PHOTO_EYE,Sensing,28,85.83
+2025-10-19,Twilight,SCANNER,Sensing,3,19.17
+2025-10-19,Twilight,VFD_FAULT,Electrical / controls,4,107.57
+2025-10-20,Day,BELT_TRACK,Mechanical,1,23.33
+2025-10-20,Day,E_STOP,Safety stop,3,7.37
+2025-10-20,Day,JAM,Package flow,14,87.9
+2025-10-20,Day,MERGE_FAULT,Electrical / controls,4,54.08
+2025-10-20,Day,MINOR_STOP,Mechanical,2,17.33
+2025-10-20,Day,PHOTO_EYE,Sensing,37,106.88
+2025-10-20,Day,SCANNER,Sensing,4,20.02
+2025-10-20,Day,UNKNOWN,Unknown,1,1.38
+2025-10-20,Night,BELT_TRACK,Mechanical,4,33.38
+2025-10-20,Night,E_STOP,Safety stop,5,13.05
+2025-10-20,Night,GEARBOX,Mechanical,2,74.32
+2025-10-20,Night,JAM,Package flow,22,175.15
+2025-10-20,Night,MERGE_FAULT,Electrical / controls,5,62.28
+2025-10-20,Night,MINOR_STOP,Mechanical,2,9.4
+2025-10-20,Night,PHOTO_EYE,Sensing,39,160.02
+2025-10-20,Night,SCANNER,Sensing,5,37.42
+2025-10-20,Night,UNKNOWN,Unknown,2,12.85
+2025-10-20,Preload,BELT_TRACK,Mechanical,6,37.42
+2025-10-20,Preload,E_STOP,Safety stop,3,10.63
+2025-10-20,Preload,GEARBOX,Mechanical,1,29.13
+2025-10-20,Preload,JAM,Package flow,13,104.35
+2025-10-20,Preload,MERGE_FAULT,Electrical / controls,3,30.75
+2025-10-20,Preload,MINOR_STOP,Mechanical,2,8.48
+2025-10-20,Preload,PHOTO_EYE,Sensing,37,106.02
+2025-10-20,Preload,SCANNER,Sensing,3,20.32
+2025-10-20,Preload,UNKNOWN,Unknown,2,7.97
+2025-10-20,Preload,VFD_FAULT,Electrical / controls,1,5.4
+2025-10-20,Twilight,BELT_TRACK,Mechanical,2,28.88
+2025-10-20,Twilight,E_STOP,Safety stop,3,14.9
+2025-10-20,Twilight,JAM,Package flow,21,99.43
+2025-10-20,Twilight,MERGE_FAULT,Electrical / controls,2,14.75
+2025-10-20,Twilight,PHOTO_EYE,Sensing,29,86.4
+2025-10-20,Twilight,SCANNER,Sensing,5,31.55
+2025-10-20,Twilight,UNKNOWN,Unknown,1,7.57
+2025-10-21,Day,BELT_TRACK,Mechanical,3,41.82
+2025-10-21,Day,E_STOP,Safety stop,1,1.93
+2025-10-21,Day,JAM,Package flow,22,93.03
+2025-10-21,Day,MERGE_FAULT,Electrical / controls,1,13.7
+2025-10-21,Day,MINOR_STOP,Mechanical,1,4.9
+2025-10-21,Day,PHOTO_EYE,Sensing,26,65.85
+2025-10-21,Day,SCANNER,Sensing,1,10.65
+2025-10-21,Day,UNKNOWN,Unknown,2,11.08
+2025-10-21,Day,VFD_FAULT,Electrical / controls,2,27.13
+2025-10-21,Night,BELT_TRACK,Mechanical,5,39.83
+2025-10-21,Night,E_STOP,Safety stop,6,22.65
+2025-10-21,Night,GEARBOX,Mechanical,1,41.35
+2025-10-21,Night,JAM,Package flow,11,81.13
+2025-10-21,Night,MERGE_FAULT,Electrical / controls,2,17.7
+2025-10-21,Night,MINOR_STOP,Mechanical,2,7.53
+2025-10-21,Night,PHOTO_EYE,Sensing,27,71.48
+2025-10-21,Night,SCANNER,Sensing,5,83.82
+2025-10-21,Night,UNKNOWN,Unknown,1,2.05
+2025-10-21,Night,VFD_FAULT,Electrical / controls,2,24.08
+2025-10-21,Preload,BELT_TRACK,Mechanical,11,102.98
+2025-10-21,Preload,E_STOP,Safety stop,1,1.92
+2025-10-21,Preload,GEARBOX,Mechanical,1,23.15
+2025-10-21,Preload,JAM,Package flow,22,120.6
+2025-10-21,Preload,MERGE_FAULT,Electrical / controls,4,20.98
+2025-10-21,Preload,MINOR_STOP,Mechanical,1,7.18
+2025-10-21,Preload,PHOTO_EYE,Sensing,26,81.1
+2025-10-21,Preload,SCANNER,Sensing,2,8.13
+2025-10-21,Preload,VFD_FAULT,Electrical / controls,2,48.37
+2025-10-21,Twilight,BELT_TRACK,Mechanical,11,103.32
+2025-10-21,Twilight,E_STOP,Safety stop,3,8.83
+2025-10-21,Twilight,GEARBOX,Mechanical,1,24.63
+2025-10-21,Twilight,JAM,Package flow,21,128.57
+2025-10-21,Twilight,MERGE_FAULT,Electrical / controls,1,6.08
+2025-10-21,Twilight,MINOR_STOP,Mechanical,2,10.15
+2025-10-21,Twilight,PHOTO_EYE,Sensing,26,72.32
+2025-10-21,Twilight,SCANNER,Sensing,3,23.37
+2025-10-21,Twilight,UNKNOWN,Unknown,1,6.23
+2025-10-22,Day,BELT_TRACK,Mechanical,4,46.43
+2025-10-22,Day,E_STOP,Safety stop,6,8.65
+2025-10-22,Day,JAM,Package flow,11,69.87
+2025-10-22,Day,MERGE_FAULT,Electrical / controls,2,15.63
+2025-10-22,Day,MINOR_STOP,Mechanical,3,13.7
+2025-10-22,Day,PHOTO_EYE,Sensing,28,98.25
+2025-10-22,Day,SCANNER,Sensing,1,3.5
+2025-10-22,Day,UNKNOWN,Unknown,1,5.13
+2025-10-22,Night,BELT_TRACK,Mechanical,5,33.28
+2025-10-22,Night,E_STOP,Safety stop,1,4.37
+2025-10-22,Night,JAM,Package flow,23,170.07
+2025-10-22,Night,MERGE_FAULT,Electrical / controls,4,22.8
+2025-10-22,Night,MINOR_STOP,Mechanical,1,6.82
+2025-10-22,Night,PHOTO_EYE,Sensing,27,85.33
+2025-10-22,Night,SCANNER,Sensing,3,20.03
+2025-10-22,Night,UNKNOWN,Unknown,1,3.17
+2025-10-22,Preload,BELT_TRACK,Mechanical,7,59.48
+2025-10-22,Preload,E_STOP,Safety stop,4,25.28
+2025-10-22,Preload,JAM,Package flow,19,116.3
+2025-10-22,Preload,MERGE_FAULT,Electrical / controls,3,53.35
+2025-10-22,Preload,MINOR_STOP,Mechanical,2,11.37
+2025-10-22,Preload,PHOTO_EYE,Sensing,29,89.2
+2025-10-22,Preload,SCANNER,Sensing,1,2.22
+2025-10-22,Preload,UNKNOWN,Unknown,1,11.33
+2025-10-22,Twilight,BELT_TRACK,Mechanical,2,15.38
+2025-10-22,Twilight,E_STOP,Safety stop,2,7.12
+2025-10-22,Twilight,JAM,Package flow,21,98.15
+2025-10-22,Twilight,MERGE_FAULT,Electrical / controls,4,33.05
+2025-10-22,Twilight,PHOTO_EYE,Sensing,27,81.67
+2025-10-22,Twilight,SCANNER,Sensing,3,17.73
+2025-10-22,Twilight,UNKNOWN,Unknown,1,4.77
+2025-10-22,Twilight,VFD_FAULT,Electrical / controls,2,57.97
+2025-10-23,Day,BELT_TRACK,Mechanical,4,31.47
+2025-10-23,Day,E_STOP,Safety stop,1,2.52
+2025-10-23,Day,GEARBOX,Mechanical,1,63.78
+2025-10-23,Day,JAM,Package flow,20,111.53
+2025-10-23,Day,MERGE_FAULT,Electrical / controls,1,3.82
+2025-10-23,Day,MINOR_STOP,Mechanical,1,2.12
+2025-10-23,Day,PHOTO_EYE,Sensing,31,69.05
+2025-10-23,Day,SCANNER,Sensing,5,19.63
+2025-10-23,Day,UNKNOWN,Unknown,1,2.13
+2025-10-23,Day,VFD_FAULT,Electrical / controls,2,49.67
+2025-10-23,Night,BELT_TRACK,Mechanical,4,60.0
+2025-10-23,Night,E_STOP,Safety stop,4,15.07
+2025-10-23,Night,GEARBOX,Mechanical,2,120.07
+2025-10-23,Night,JAM,Package flow,12,67.63
+2025-10-23,Night,MERGE_FAULT,Electrical / controls,1,15.9
+2025-10-23,Night,MINOR_STOP,Mechanical,2,40.3
+2025-10-23,Night,PHOTO_EYE,Sensing,32,144.95
+2025-10-23,Night,SCANNER,Sensing,1,2.83
+2025-10-23,Night,UNKNOWN,Unknown,1,1.38
+2025-10-23,Night,VFD_FAULT,Electrical / controls,3,77.92
+2025-10-23,Preload,BELT_TRACK,Mechanical,2,24.23
+2025-10-23,Preload,JAM,Package flow,14,78.75
+2025-10-23,Preload,MERGE_FAULT,Electrical / controls,1,6.48
+2025-10-23,Preload,MINOR_STOP,Mechanical,2,2.83
+2025-10-23,Preload,PHOTO_EYE,Sensing,27,71.33
+2025-10-23,Preload,SCANNER,Sensing,2,10.43
+2025-10-23,Preload,UNKNOWN,Unknown,1,4.83
+2025-10-23,Preload,VFD_FAULT,Electrical / controls,1,15.88
+2025-10-23,Twilight,BELT_TRACK,Mechanical,4,27.43
+2025-10-23,Twilight,E_STOP,Safety stop,3,13.83
+2025-10-23,Twilight,JAM,Package flow,18,94.4
+2025-10-23,Twilight,MINOR_STOP,Mechanical,3,13.98
+2025-10-23,Twilight,PHOTO_EYE,Sensing,18,52.08
+2025-10-23,Twilight,SCANNER,Sensing,1,5.02
+2025-10-23,Twilight,UNKNOWN,Unknown,2,6.73
+2025-10-24,Day,BELT_TRACK,Mechanical,3,27.77
+2025-10-24,Day,E_STOP,Safety stop,2,5.22
+2025-10-24,Day,JAM,Package flow,21,112.17
+2025-10-24,Day,MERGE_FAULT,Electrical / controls,4,27.82
+2025-10-24,Day,PHOTO_EYE,Sensing,27,75.37
+2025-10-24,Day,SCANNER,Sensing,2,5.57
+2025-10-24,Night,BELT_TRACK,Mechanical,2,12.72
+2025-10-24,Night,E_STOP,Safety stop,1,7.45
+2025-10-24,Night,GEARBOX,Mechanical,1,29.15
+2025-10-24,Night,JAM,Package flow,18,129.48
+2025-10-24,Night,MINOR_STOP,Mechanical,2,6.2
+2025-10-24,Night,PHOTO_EYE,Sensing,31,99.82
+2025-10-24,Night,SCANNER,Sensing,4,30.68
+2025-10-24,Night,VFD_FAULT,Electrical / controls,1,23.27
+2025-10-24,Preload,BELT_TRACK,Mechanical,4,38.83
+2025-10-24,Preload,E_STOP,Safety stop,4,9.53
+2025-10-24,Preload,JAM,Package flow,11,76.1
+2025-10-24,Preload,MERGE_FAULT,Electrical / controls,4,33.27
+2025-10-24,Preload,PHOTO_EYE,Sensing,29,85.53
+2025-10-24,Preload,SCANNER,Sensing,1,6.77
+2025-10-24,Preload,VFD_FAULT,Electrical / controls,3,166.53
+2025-10-24,Twilight,BELT_TRACK,Mechanical,4,38.52
+2025-10-24,Twilight,E_STOP,Safety stop,3,19.87
+2025-10-24,Twilight,JAM,Package flow,18,157.05
+2025-10-24,Twilight,MERGE_FAULT,Electrical / controls,4,28.25
+2025-10-24,Twilight,MINOR_STOP,Mechanical,2,7.58
+2025-10-24,Twilight,PHOTO_EYE,Sensing,26,74.07
+2025-10-24,Twilight,SCANNER,Sensing,4,21.28
+2025-10-25,Day,BELT_TRACK,Mechanical,1,9.87
+2025-10-25,Day,E_STOP,Safety stop,4,13.03
+2025-10-25,Day,JAM,Package flow,13,72.48
+2025-10-25,Day,MERGE_FAULT,Electrical / controls,3,11.07
+2025-10-25,Day,MINOR_STOP,Mechanical,1,6.58
+2025-10-25,Day,PHOTO_EYE,Sensing,29,76.27
+2025-10-25,Day,SCANNER,Sensing,7,35.33
+2025-10-25,Day,UNKNOWN,Unknown,1,1.17
+2025-10-25,Day,VFD_FAULT,Electrical / controls,3,48.17
+2025-10-25,Night,BELT_TRACK,Mechanical,7,80.95
+2025-10-25,Night,E_STOP,Safety stop,2,15.68
+2025-10-25,Night,JAM,Package flow,24,149.43
+2025-10-25,Night,MERGE_FAULT,Electrical / controls,1,9.85
+2025-10-25,Night,MINOR_STOP,Mechanical,2,21.33
+2025-10-25,Night,PHOTO_EYE,Sensing,29,120.13
+2025-10-25,Night,SCANNER,Sensing,3,25.43
+2025-10-25,Night,VFD_FAULT,Electrical / controls,2,37.33
+2025-10-25,Preload,BELT_TRACK,Mechanical,6,51.68
+2025-10-25,Preload,E_STOP,Safety stop,3,17.15
+2025-10-25,Preload,JAM,Package flow,16,84.58
+2025-10-25,Preload,MINOR_STOP,Mechanical,3,7.43
+2025-10-25,Preload,PHOTO_EYE,Sensing,31,99.47
+2025-10-25,Preload,SCANNER,Sensing,3,16.28
+2025-10-25,Preload,VFD_FAULT,Electrical / controls,2,40.55
+2025-10-25,Twilight,BELT_TRACK,Mechanical,5,29.8
+2025-10-25,Twilight,E_STOP,Safety stop,1,5.88
+2025-10-25,Twilight,JAM,Package flow,10,65.65
+2025-10-25,Twilight,MERGE_FAULT,Electrical / controls,6,50.15
+2025-10-25,Twilight,MINOR_STOP,Mechanical,1,1.42
+2025-10-25,Twilight,PHOTO_EYE,Sensing,27,73.2
+2025-10-25,Twilight,SCANNER,Sensing,8,41.18
+2025-10-25,Twilight,VFD_FAULT,Electrical / controls,1,17.78
+2025-10-26,Day,BELT_TRACK,Mechanical,2,11.53
+2025-10-26,Day,E_STOP,Safety stop,1,2.42
+2025-10-26,Day,GEARBOX,Mechanical,1,24.47
+2025-10-26,Day,JAM,Package flow,18,93.22
+2025-10-26,Day,MERGE_FAULT,Electrical / controls,1,3.38
+2025-10-26,Day,MINOR_STOP,Mechanical,2,7.7
+2025-10-26,Day,PHOTO_EYE,Sensing,35,83.6
+2025-10-26,Day,SCANNER,Sensing,5,14.52
+2025-10-26,Night,BELT_TRACK,Mechanical,4,61.0
+2025-10-26,Night,GEARBOX,Mechanical,1,16.73
+2025-10-26,Night,JAM,Package flow,10,51.03
+2025-10-26,Night,MERGE_FAULT,Electrical / controls,5,43.17
+2025-10-26,Night,MINOR_STOP,Mechanical,5,22.42
+2025-10-26,Night,PHOTO_EYE,Sensing,37,109.13
+2025-10-26,Night,SCANNER,Sensing,4,17.22
+2025-10-26,Night,UNKNOWN,Unknown,1,6.55
+2025-10-26,Night,VFD_FAULT,Electrical / controls,2,84.47
+2025-10-26,Preload,BELT_TRACK,Mechanical,5,79.82
+2025-10-26,Preload,E_STOP,Safety stop,2,7.9
+2025-10-26,Preload,JAM,Package flow,16,94.1
+2025-10-26,Preload,MERGE_FAULT,Electrical / controls,2,7.5
+2025-10-26,Preload,MINOR_STOP,Mechanical,1,3.12
+2025-10-26,Preload,PHOTO_EYE,Sensing,27,79.92
+2025-10-26,Preload,SCANNER,Sensing,3,14.67
+2025-10-26,Twilight,BELT_TRACK,Mechanical,2,9.75
+2025-10-26,Twilight,JAM,Package flow,18,86.78
+2025-10-26,Twilight,MERGE_FAULT,Electrical / controls,1,10.88
+2025-10-26,Twilight,MINOR_STOP,Mechanical,1,9.35
+2025-10-26,Twilight,PHOTO_EYE,Sensing,24,61.55
+2025-10-26,Twilight,SCANNER,Sensing,2,15.5
+2025-10-26,Twilight,UNKNOWN,Unknown,1,2.43
+2025-10-26,Twilight,VFD_FAULT,Electrical / controls,2,16.73
+2025-10-27,Day,BELT_TRACK,Mechanical,3,19.08
+2025-10-27,Day,E_STOP,Safety stop,1,3.17
+2025-10-27,Day,GEARBOX,Mechanical,1,35.08
+2025-10-27,Day,JAM,Package flow,14,63.78
+2025-10-27,Day,MERGE_FAULT,Electrical / controls,2,12.33
+2025-10-27,Day,PHOTO_EYE,Sensing,33,67.82
+2025-10-27,Day,SCANNER,Sensing,2,6.18
+2025-10-27,Day,UNKNOWN,Unknown,2,15.65
+2025-10-27,Day,VFD_FAULT,Electrical / controls,2,44.13
+2025-10-27,Night,BELT_TRACK,Mechanical,4,47.05
+2025-10-27,Night,E_STOP,Safety stop,1,3.6
+2025-10-27,Night,JAM,Package flow,11,61.13
+2025-10-27,Night,MERGE_FAULT,Electrical / controls,3,23.9
+2025-10-27,Night,PHOTO_EYE,Sensing,27,86.63
+2025-10-27,Night,SCANNER,Sensing,4,22.45
+2025-10-27,Night,UNKNOWN,Unknown,1,3.67
+2025-10-27,Night,VFD_FAULT,Electrical / controls,1,7.53
+2025-10-27,Preload,BELT_TRACK,Mechanical,4,18.57
+2025-10-27,Preload,E_STOP,Safety stop,1,3.67
+2025-10-27,Preload,GEARBOX,Mechanical,2,35.7
+2025-10-27,Preload,JAM,Package flow,17,110.65
+2025-10-27,Preload,MERGE_FAULT,Electrical / controls,3,15.4
+2025-10-27,Preload,MINOR_STOP,Mechanical,1,10.17
+2025-10-27,Preload,PHOTO_EYE,Sensing,31,83.83
+2025-10-27,Preload,SCANNER,Sensing,3,12.53
+2025-10-27,Preload,UNKNOWN,Unknown,1,3.47
+2025-10-27,Preload,VFD_FAULT,Electrical / controls,4,84.08
+2025-10-27,Twilight,BELT_TRACK,Mechanical,5,54.52
+2025-10-27,Twilight,E_STOP,Safety stop,1,1.53
+2025-10-27,Twilight,JAM,Package flow,8,53.22
+2025-10-27,Twilight,MERGE_FAULT,Electrical / controls,1,16.35
+2025-10-27,Twilight,MINOR_STOP,Mechanical,1,2.63
+2025-10-27,Twilight,PHOTO_EYE,Sensing,34,104.73
+2025-10-28,Day,BELT_TRACK,Mechanical,4,17.68
+2025-10-28,Day,E_STOP,Safety stop,1,1.15
+2025-10-28,Day,JAM,Package flow,13,49.28
+2025-10-28,Day,MERGE_FAULT,Electrical / controls,4,22.52
+2025-10-28,Day,MINOR_STOP,Mechanical,3,10.82
+2025-10-28,Day,PHOTO_EYE,Sensing,29,53.38
+2025-10-28,Day,SCANNER,Sensing,1,4.65
+2025-10-28,Night,BELT_TRACK,Mechanical,4,43.33
+2025-10-28,Night,E_STOP,Safety stop,1,3.1
+2025-10-28,Night,JAM,Package flow,16,101.23
+2025-10-28,Night,MERGE_FAULT,Electrical / controls,2,15.92
+2025-10-28,Night,MINOR_STOP,Mechanical,1,5.22
+2025-10-28,Night,PHOTO_EYE,Sensing,26,85.45
+2025-10-28,Night,SCANNER,Sensing,4,20.07
+2025-10-28,Night,UNKNOWN,Unknown,1,0.85
+2025-10-28,Night,VFD_FAULT,Electrical / controls,2,19.25
+2025-10-28,Preload,E_STOP,Safety stop,3,6.8
+2025-10-28,Preload,JAM,Package flow,18,104.0
+2025-10-28,Preload,MERGE_FAULT,Electrical / controls,2,19.2
+2025-10-28,Preload,MINOR_STOP,Mechanical,1,19.03
+2025-10-28,Preload,PHOTO_EYE,Sensing,23,70.97
+2025-10-28,Preload,SCANNER,Sensing,5,34.6
+2025-10-28,Preload,UNKNOWN,Unknown,2,3.3
+2025-10-28,Preload,VFD_FAULT,Electrical / controls,1,6.72
+2025-10-28,Twilight,BELT_TRACK,Mechanical,3,13.2
+2025-10-28,Twilight,JAM,Package flow,21,135.68
+2025-10-28,Twilight,MINOR_STOP,Mechanical,1,1.78
+2025-10-28,Twilight,PHOTO_EYE,Sensing,34,86.13
+2025-10-28,Twilight,SCANNER,Sensing,4,33.65
+2025-10-28,Twilight,VFD_FAULT,Electrical / controls,3,57.28
+2025-10-29,Day,BELT_TRACK,Mechanical,7,35.92
+2025-10-29,Day,E_STOP,Safety stop,3,9.97
+2025-10-29,Day,GEARBOX,Mechanical,1,17.27
+2025-10-29,Day,JAM,Package flow,13,50.83
+2025-10-29,Day,MERGE_FAULT,Electrical / controls,1,7.52
+2025-10-29,Day,MINOR_STOP,Mechanical,1,3.82
+2025-10-29,Day,PHOTO_EYE,Sensing,33,98.25
+2025-10-29,Day,SCANNER,Sensing,1,3.75
+2025-10-29,Night,BELT_TRACK,Mechanical,3,23.92
+2025-10-29,Night,E_STOP,Safety stop,3,12.47
+2025-10-29,Night,GEARBOX,Mechanical,1,32.67
+2025-10-29,Night,JAM,Package flow,15,118.62
+2025-10-29,Night,MERGE_FAULT,Electrical / controls,2,26.75
+2025-10-29,Night,MINOR_STOP,Mechanical,1,2.45
+2025-10-29,Night,PHOTO_EYE,Sensing,24,58.22
+2025-10-29,Night,SCANNER,Sensing,2,13.57
+2025-10-29,Night,UNKNOWN,Unknown,1,6.62
+2025-10-29,Night,VFD_FAULT,Electrical / controls,2,70.58
+2025-10-29,Preload,BELT_TRACK,Mechanical,3,35.95
+2025-10-29,Preload,GEARBOX,Mechanical,1,14.07
+2025-10-29,Preload,JAM,Package flow,11,49.0
+2025-10-29,Preload,MERGE_FAULT,Electrical / controls,2,23.45
+2025-10-29,Preload,MINOR_STOP,Mechanical,1,6.75
+2025-10-29,Preload,PHOTO_EYE,Sensing,34,104.7
+2025-10-29,Preload,SCANNER,Sensing,5,31.02
+2025-10-29,Preload,UNKNOWN,Unknown,1,0.85
+2025-10-29,Preload,VFD_FAULT,Electrical / controls,1,19.07
+2025-10-29,Twilight,BELT_TRACK,Mechanical,2,20.18
+2025-10-29,Twilight,E_STOP,Safety stop,3,3.63
+2025-10-29,Twilight,JAM,Package flow,10,54.52
+2025-10-29,Twilight,MERGE_FAULT,Electrical / controls,7,49.95
+2025-10-29,Twilight,MINOR_STOP,Mechanical,2,20.38
+2025-10-29,Twilight,PHOTO_EYE,Sensing,22,51.62
+2025-10-29,Twilight,SCANNER,Sensing,1,5.1
+2025-10-29,Twilight,VFD_FAULT,Electrical / controls,2,20.52
+2025-10-30,Day,E_STOP,Safety stop,1,0.82
+2025-10-30,Day,JAM,Package flow,17,89.08
+2025-10-30,Day,MERGE_FAULT,Electrical / controls,2,15.22
+2025-10-30,Day,MINOR_STOP,Mechanical,2,11.32
+2025-10-30,Day,PHOTO_EYE,Sensing,30,72.43
+2025-10-30,Day,SCANNER,Sensing,1,1.63
+2025-10-30,Day,VFD_FAULT,Electrical / controls,1,6.13
+2025-10-30,Night,BELT_TRACK,Mechanical,6,44.4
+2025-10-30,Night,E_STOP,Safety stop,3,11.48
+2025-10-30,Night,JAM,Package flow,32,215.37
+2025-10-30,Night,MERGE_FAULT,Electrical / controls,5,50.92
+2025-10-30,Night,MINOR_STOP,Mechanical,1,3.55
+2025-10-30,Night,PHOTO_EYE,Sensing,30,109.23
+2025-10-30,Night,SCANNER,Sensing,4,37.25
+2025-10-30,Night,VFD_FAULT,Electrical / controls,2,30.2
+2025-10-30,Preload,BELT_TRACK,Mechanical,10,119.2
+2025-10-30,Preload,E_STOP,Safety stop,1,4.18
+2025-10-30,Preload,GEARBOX,Mechanical,1,51.93
+2025-10-30,Preload,JAM,Package flow,18,84.77
+2025-10-30,Preload,MERGE_FAULT,Electrical / controls,1,5.62
+2025-10-30,Preload,PHOTO_EYE,Sensing,20,50.07
+2025-10-30,Preload,SCANNER,Sensing,1,3.12
+2025-10-30,Preload,VFD_FAULT,Electrical / controls,1,47.95
+2025-10-30,Twilight,BELT_TRACK,Mechanical,3,16.47
+2025-10-30,Twilight,E_STOP,Safety stop,5,14.28
+2025-10-30,Twilight,GEARBOX,Mechanical,1,26.93
+2025-10-30,Twilight,JAM,Package flow,16,118.62
+2025-10-30,Twilight,MERGE_FAULT,Electrical / controls,5,31.02
+2025-10-30,Twilight,MINOR_STOP,Mechanical,2,6.78
+2025-10-30,Twilight,PHOTO_EYE,Sensing,31,94.33
+2025-10-30,Twilight,SCANNER,Sensing,5,21.25
+2025-10-31,Day,BELT_TRACK,Mechanical,3,22.82
+2025-10-31,Day,E_STOP,Safety stop,3,12.55
+2025-10-31,Day,JAM,Package flow,19,83.48
+2025-10-31,Day,MERGE_FAULT,Electrical / controls,1,20.47
+2025-10-31,Day,MINOR_STOP,Mechanical,2,4.42
+2025-10-31,Day,PHOTO_EYE,Sensing,52,110.18
+2025-10-31,Day,SCANNER,Sensing,4,10.87
+2025-10-31,Day,UNKNOWN,Unknown,2,11.12
+2025-10-31,Day,VFD_FAULT,Electrical / controls,2,24.37
+2025-10-31,Night,BELT_TRACK,Mechanical,5,42.12
+2025-10-31,Night,E_STOP,Safety stop,2,3.83
+2025-10-31,Night,GEARBOX,Mechanical,1,37.85
+2025-10-31,Night,JAM,Package flow,17,115.22
+2025-10-31,Night,MERGE_FAULT,Electrical / controls,2,14.57
+2025-10-31,Night,PHOTO_EYE,Sensing,55,182.03
+2025-10-31,Night,SCANNER,Sensing,10,48.62
+2025-10-31,Night,VFD_FAULT,Electrical / controls,2,78.6
+2025-10-31,Preload,BELT_TRACK,Mechanical,2,14.13
+2025-10-31,Preload,E_STOP,Safety stop,3,6.65
+2025-10-31,Preload,JAM,Package flow,14,84.32
+2025-10-31,Preload,MERGE_FAULT,Electrical / controls,6,48.55
+2025-10-31,Preload,MINOR_STOP,Mechanical,1,4.5
+2025-10-31,Preload,PHOTO_EYE,Sensing,46,142.78
+2025-10-31,Preload,SCANNER,Sensing,4,15.35
+2025-10-31,Preload,UNKNOWN,Unknown,2,5.92
+2025-10-31,Twilight,E_STOP,Safety stop,1,6.88
+2025-10-31,Twilight,JAM,Package flow,16,80.92
+2025-10-31,Twilight,MERGE_FAULT,Electrical / controls,1,9.48
+2025-10-31,Twilight,MINOR_STOP,Mechanical,1,1.78
+2025-10-31,Twilight,PHOTO_EYE,Sensing,50,126.45
+2025-10-31,Twilight,SCANNER,Sensing,1,5.22
+2025-10-31,Twilight,VFD_FAULT,Electrical / controls,1,14.48
+2025-11-01,Day,BELT_TRACK,Mechanical,3,20.02
+2025-11-01,Day,E_STOP,Safety stop,2,9.57
+2025-11-01,Day,JAM,Package flow,25,115.77
+2025-11-01,Day,MERGE_FAULT,Electrical / controls,3,14.97
+2025-11-01,Day,MINOR_STOP,Mechanical,1,7.15
+2025-11-01,Day,PHOTO_EYE,Sensing,22,73.4
+2025-11-01,Day,SCANNER,Sensing,1,5.7
+2025-11-01,Day,UNKNOWN,Unknown,1,3.23
+2025-11-01,Day,VFD_FAULT,Electrical / controls,1,13.73
+2025-11-01,Night,BELT_TRACK,Mechanical,2,28.6
+2025-11-01,Night,E_STOP,Safety stop,4,15.55
+2025-11-01,Night,GEARBOX,Mechanical,1,29.43
+2025-11-01,Night,JAM,Package flow,19,124.82
+2025-11-01,Night,MERGE_FAULT,Electrical / controls,4,33.2
+2025-11-01,Night,PHOTO_EYE,Sensing,22,70.47
+2025-11-01,Night,SCANNER,Sensing,5,31.35
+2025-11-01,Night,VFD_FAULT,Electrical / controls,1,21.58
+2025-11-01,Preload,BELT_TRACK,Mechanical,2,16.07
+2025-11-01,Preload,E_STOP,Safety stop,2,3.6
+2025-11-01,Preload,JAM,Package flow,16,59.22
+2025-11-01,Preload,PHOTO_EYE,Sensing,23,69.07
+2025-11-01,Preload,SCANNER,Sensing,3,7.85
+2025-11-01,Preload,VFD_FAULT,Electrical / controls,1,15.23
+2025-11-01,Twilight,BELT_TRACK,Mechanical,3,27.35
+2025-11-01,Twilight,E_STOP,Safety stop,2,4.03
+2025-11-01,Twilight,GEARBOX,Mechanical,1,35.78
+2025-11-01,Twilight,JAM,Package flow,11,77.15
+2025-11-01,Twilight,MERGE_FAULT,Electrical / controls,3,32.38
+2025-11-01,Twilight,MINOR_STOP,Mechanical,4,17.22
+2025-11-01,Twilight,PHOTO_EYE,Sensing,28,92.98
+2025-11-01,Twilight,SCANNER,Sensing,4,26.83
+2025-11-01,Twilight,VFD_FAULT,Electrical / controls,3,28.67
+2025-11-02,Day,E_STOP,Safety stop,3,13.3
+2025-11-02,Day,JAM,Package flow,10,34.57
+2025-11-02,Day,MERGE_FAULT,Electrical / controls,2,11.33
+2025-11-02,Day,PHOTO_EYE,Sensing,28,72.37
+2025-11-02,Day,SCANNER,Sensing,4,15.13
+2025-11-02,Day,VFD_FAULT,Electrical / controls,1,9.05
+2025-11-02,Night,BELT_TRACK,Mechanical,8,110.33
+2025-11-02,Night,E_STOP,Safety stop,2,5.58
+2025-11-02,Night,JAM,Package flow,12,88.72
+2025-11-02,Night,MERGE_FAULT,Electrical / controls,2,17.47
+2025-11-02,Night,MINOR_STOP,Mechanical,2,5.07
+2025-11-02,Night,PHOTO_EYE,Sensing,22,70.58
+2025-11-02,Night,SCANNER,Sensing,3,13.23
+2025-11-02,Night,VFD_FAULT,Electrical / controls,2,104.35
+2025-11-02,Preload,BELT_TRACK,Mechanical,2,32.58
+2025-11-02,Preload,E_STOP,Safety stop,2,8.43
+2025-11-02,Preload,JAM,Package flow,9,65.68
+2025-11-02,Preload,MERGE_FAULT,Electrical / controls,5,58.97
+2025-11-02,Preload,PHOTO_EYE,Sensing,32,118.88
+2025-11-02,Preload,SCANNER,Sensing,3,30.13
+2025-11-02,Preload,VFD_FAULT,Electrical / controls,2,62.85
+2025-11-02,Twilight,BELT_TRACK,Mechanical,3,13.32
+2025-11-02,Twilight,E_STOP,Safety stop,4,16.18
+2025-11-02,Twilight,JAM,Package flow,10,55.15
+2025-11-02,Twilight,MERGE_FAULT,Electrical / controls,4,17.15
+2025-11-02,Twilight,MINOR_STOP,Mechanical,1,2.05
+2025-11-02,Twilight,PHOTO_EYE,Sensing,30,79.23
+2025-11-02,Twilight,SCANNER,Sensing,3,22.07
+2025-11-03,Day,BELT_TRACK,Mechanical,3,26.9
+2025-11-03,Day,E_STOP,Safety stop,6,25.62
+2025-11-03,Day,JAM,Package flow,17,84.53
+2025-11-03,Day,MERGE_FAULT,Electrical / controls,2,12.4
+2025-11-03,Day,MINOR_STOP,Mechanical,1,3.22
+2025-11-03,Day,PHOTO_EYE,Sensing,26,60.75
+2025-11-03,Day,SCANNER,Sensing,3,6.68
+2025-11-03,Day,VFD_FAULT,Electrical / controls,1,10.17
+2025-11-03,Night,BELT_TRACK,Mechanical,6,52.63
+2025-11-03,Night,E_STOP,Safety stop,2,4.72
+2025-11-03,Night,GEARBOX,Mechanical,1,74.45
+2025-11-03,Night,JAM,Package flow,13,82.22
+2025-11-03,Night,MERGE_FAULT,Electrical / controls,2,18.53
+2025-11-03,Night,MINOR_STOP,Mechanical,1,10.63
+2025-11-03,Night,PHOTO_EYE,Sensing,33,112.72
+2025-11-03,Night,SCANNER,Sensing,3,13.5
+2025-11-03,Night,UNKNOWN,Unknown,1,7.73
+2025-11-03,Night,VFD_FAULT,Electrical / controls,2,56.52
+2025-11-03,Preload,BELT_TRACK,Mechanical,1,11.58
+2025-11-03,Preload,E_STOP,Safety stop,2,6.72
+2025-11-03,Preload,JAM,Package flow,14,76.18
+2025-11-03,Preload,MERGE_FAULT,Electrical / controls,4,21.82
+2025-11-03,Preload,MINOR_STOP,Mechanical,3,11.52
+2025-11-03,Preload,PHOTO_EYE,Sensing,43,119.57
+2025-11-03,Preload,SCANNER,Sensing,1,9.53
+2025-11-03,Preload,UNKNOWN,Unknown,1,1.9
+2025-11-03,Preload,VFD_FAULT,Electrical / controls,1,37.58
+2025-11-03,Twilight,BELT_TRACK,Mechanical,4,20.47
+2025-11-03,Twilight,E_STOP,Safety stop,2,5.5
+2025-11-03,Twilight,JAM,Package flow,15,88.82
+2025-11-03,Twilight,MERGE_FAULT,Electrical / controls,2,18.82
+2025-11-03,Twilight,MINOR_STOP,Mechanical,3,18.87
+2025-11-03,Twilight,PHOTO_EYE,Sensing,29,81.88
+2025-11-03,Twilight,SCANNER,Sensing,4,19.72
+2025-11-03,Twilight,UNKNOWN,Unknown,2,5.7
+2025-11-04,Day,BELT_TRACK,Mechanical,5,50.68
+2025-11-04,Day,E_STOP,Safety stop,2,2.62
+2025-11-04,Day,GEARBOX,Mechanical,1,10.72
+2025-11-04,Day,JAM,Package flow,10,69.1
+2025-11-04,Day,MINOR_STOP,Mechanical,1,2.13
+2025-11-04,Day,PHOTO_EYE,Sensing,65,160.45
+2025-11-04,Day,SCANNER,Sensing,1,10.05
+2025-11-04,Day,VFD_FAULT,Electrical / controls,2,35.12
+2025-11-04,Night,BELT_TRACK,Mechanical,3,27.92
+2025-11-04,Night,E_STOP,Safety stop,2,7.13
+2025-11-04,Night,JAM,Package flow,14,86.73
+2025-11-04,Night,MERGE_FAULT,Electrical / controls,3,35.42
+2025-11-04,Night,MINOR_STOP,Mechanical,4,17.38
+2025-11-04,Night,PHOTO_EYE,Sensing,61,184.58
+2025-11-04,Night,SCANNER,Sensing,1,5.4
+2025-11-04,Night,UNKNOWN,Unknown,1,6.97
+2025-11-04,Preload,BELT_TRACK,Mechanical,3,29.8
+2025-11-04,Preload,E_STOP,Safety stop,1,4.38
+2025-11-04,Preload,GEARBOX,Mechanical,2,62.87
+2025-11-04,Preload,JAM,Package flow,15,132.98
+2025-11-04,Preload,MINOR_STOP,Mechanical,4,21.03
+2025-11-04,Preload,PHOTO_EYE,Sensing,78,259.23
+2025-11-04,Preload,SCANNER,Sensing,6,42.95
+2025-11-04,Twilight,BELT_TRACK,Mechanical,1,6.5
+2025-11-04,Twilight,E_STOP,Safety stop,3,15.07
+2025-11-04,Twilight,JAM,Package flow,18,95.47
+2025-11-04,Twilight,MERGE_FAULT,Electrical / controls,4,31.3
+2025-11-04,Twilight,MINOR_STOP,Mechanical,2,8.83
+2025-11-04,Twilight,PHOTO_EYE,Sensing,67,207.17
+2025-11-04,Twilight,SCANNER,Sensing,2,21.68
+2025-11-05,Day,BELT_TRACK,Mechanical,7,47.75
+2025-11-05,Day,E_STOP,Safety stop,3,13.92
+2025-11-05,Day,JAM,Package flow,16,78.57
+2025-11-05,Day,MINOR_STOP,Mechanical,2,5.87
+2025-11-05,Day,PHOTO_EYE,Sensing,27,74.2
+2025-11-05,Day,SCANNER,Sensing,1,2.1
+2025-11-05,Day,UNKNOWN,Unknown,1,3.25
+2025-11-05,Day,VFD_FAULT,Electrical / controls,1,10.18
+2025-11-05,Night,BELT_TRACK,Mechanical,3,54.28
+2025-11-05,Night,E_STOP,Safety stop,1,4.65
+2025-11-05,Night,JAM,Package flow,18,106.98
+2025-11-05,Night,MERGE_FAULT,Electrical / controls,2,22.52
+2025-11-05,Night,MINOR_STOP,Mechanical,3,15.15
+2025-11-05,Night,PHOTO_EYE,Sensing,22,60.75
+2025-11-05,Night,SCANNER,Sensing,2,22.45
+2025-11-05,Night,UNKNOWN,Unknown,1,4.73
+2025-11-05,Night,VFD_FAULT,Electrical / controls,3,47.8
+2025-11-05,Preload,BELT_TRACK,Mechanical,5,41.63
+2025-11-05,Preload,E_STOP,Safety stop,1,4.4
+2025-11-05,Preload,GEARBOX,Mechanical,1,36.08
+2025-11-05,Preload,JAM,Package flow,12,75.48
+2025-11-05,Preload,MINOR_STOP,Mechanical,2,17.07
+2025-11-05,Preload,PHOTO_EYE,Sensing,23,62.02
+2025-11-05,Preload,SCANNER,Sensing,1,1.8
+2025-11-05,Preload,VFD_FAULT,Electrical / controls,2,32.18
+2025-11-05,Twilight,BELT_TRACK,Mechanical,6,52.77
+2025-11-05,Twilight,JAM,Package flow,20,117.6
+2025-11-05,Twilight,MERGE_FAULT,Electrical / controls,1,15.5
+2025-11-05,Twilight,MINOR_STOP,Mechanical,5,14.5
+2025-11-05,Twilight,PHOTO_EYE,Sensing,32,92.78
+2025-11-05,Twilight,SCANNER,Sensing,2,8.78
+2025-11-05,Twilight,UNKNOWN,Unknown,2,8.23
+2025-11-05,Twilight,VFD_FAULT,Electrical / controls,1,16.25
+2025-11-06,Day,BELT_TRACK,Mechanical,3,21.27
+2025-11-06,Day,E_STOP,Safety stop,3,16.33
+2025-11-06,Day,JAM,Package flow,12,63.28
+2025-11-06,Day,MERGE_FAULT,Electrical / controls,3,28.05
+2025-11-06,Day,MINOR_STOP,Mechanical,4,16.32
+2025-11-06,Day,PHOTO_EYE,Sensing,30,110.42
+2025-11-06,Day,SCANNER,Sensing,4,35.25
+2025-11-06,Day,UNKNOWN,Unknown,1,3.98
+2025-11-06,Day,VFD_FAULT,Electrical / controls,1,15.65
+2025-11-06,Night,BELT_TRACK,Mechanical,2,18.88
+2025-11-06,Night,E_STOP,Safety stop,2,5.9
+2025-11-06,Night,GEARBOX,Mechanical,2,45.1
+2025-11-06,Night,JAM,Package flow,13,98.38
+2025-11-06,Night,MERGE_FAULT,Electrical / controls,1,4.65
+2025-11-06,Night,MINOR_STOP,Mechanical,3,13.63
+2025-11-06,Night,PHOTO_EYE,Sensing,27,95.25
+2025-11-06,Night,SCANNER,Sensing,1,17.03
+2025-11-06,Night,UNKNOWN,Unknown,1,2.73
+2025-11-06,Preload,BELT_TRACK,Mechanical,4,41.1
+2025-11-06,Preload,E_STOP,Safety stop,4,12.48
+2025-11-06,Preload,JAM,Package flow,27,176.45
+2025-11-06,Preload,MERGE_FAULT,Electrical / controls,1,5.23
+2025-11-06,Preload,PHOTO_EYE,Sensing,26,67.0
+2025-11-06,Preload,SCANNER,Sensing,1,6.9
+2025-11-06,Preload,UNKNOWN,Unknown,2,2.77
+2025-11-06,Twilight,BELT_TRACK,Mechanical,3,33.3
+2025-11-06,Twilight,E_STOP,Safety stop,3,7.6
+2025-11-06,Twilight,GEARBOX,Mechanical,2,92.42
+2025-11-06,Twilight,JAM,Package flow,17,112.03
+2025-11-06,Twilight,MERGE_FAULT,Electrical / controls,1,3.42
+2025-11-06,Twilight,MINOR_STOP,Mechanical,2,13.32
+2025-11-06,Twilight,PHOTO_EYE,Sensing,24,63.82
+2025-11-06,Twilight,SCANNER,Sensing,1,4.63
+2025-11-06,Twilight,UNKNOWN,Unknown,2,14.55
+2025-11-07,Day,BELT_TRACK,Mechanical,1,2.47
+2025-11-07,Day,E_STOP,Safety stop,3,11.25
+2025-11-07,Day,GEARBOX,Mechanical,1,19.87
+2025-11-07,Day,JAM,Package flow,21,76.12
+2025-11-07,Day,MERGE_FAULT,Electrical / controls,2,16.92
+2025-11-07,Day,PHOTO_EYE,Sensing,38,113.62
+2025-11-07,Day,SCANNER,Sensing,3,16.22
+2025-11-07,Day,UNKNOWN,Unknown,2,2.85
+2025-11-07,Day,VFD_FAULT,Electrical / controls,1,15.9
+2025-11-07,Night,BELT_TRACK,Mechanical,4,40.6
+2025-11-07,Night,E_STOP,Safety stop,2,9.3
+2025-11-07,Night,GEARBOX,Mechanical,2,104.18
+2025-11-07,Night,JAM,Package flow,22,136.3
+2025-11-07,Night,MERGE_FAULT,Electrical / controls,1,7.5
+2025-11-07,Night,MINOR_STOP,Mechanical,2,23.08
+2025-11-07,Night,PHOTO_EYE,Sensing,22,77.5
+2025-11-07,Night,SCANNER,Sensing,2,16.78
+2025-11-07,Night,UNKNOWN,Unknown,2,7.8
+2025-11-07,Night,VFD_FAULT,Electrical / controls,1,40.6
+2025-11-07,Preload,BELT_TRACK,Mechanical,4,40.35
+2025-11-07,Preload,E_STOP,Safety stop,3,7.75
+2025-11-07,Preload,JAM,Package flow,13,48.08
+2025-11-07,Preload,MERGE_FAULT,Electrical / controls,1,3.32
+2025-11-07,Preload,PHOTO_EYE,Sensing,32,96.12
+2025-11-07,Preload,SCANNER,Sensing,2,5.97
+2025-11-07,Preload,UNKNOWN,Unknown,1,10.4
+2025-11-07,Preload,VFD_FAULT,Electrical / controls,3,60.92
+2025-11-07,Twilight,BELT_TRACK,Mechanical,2,17.67
+2025-11-07,Twilight,E_STOP,Safety stop,2,7.23
+2025-11-07,Twilight,JAM,Package flow,16,121.55
+2025-11-07,Twilight,MERGE_FAULT,Electrical / controls,1,11.95
+2025-11-07,Twilight,PHOTO_EYE,Sensing,18,67.13
+2025-11-07,Twilight,SCANNER,Sensing,1,4.78
+2025-11-07,Twilight,VFD_FAULT,Electrical / controls,3,41.6
+2025-11-08,Day,BELT_TRACK,Mechanical,3,48.68
+2025-11-08,Day,E_STOP,Safety stop,2,7.58
+2025-11-08,Day,JAM,Package flow,13,71.57
+2025-11-08,Day,MERGE_FAULT,Electrical / controls,2,16.75
+2025-11-08,Day,MINOR_STOP,Mechanical,3,19.87
+2025-11-08,Day,PHOTO_EYE,Sensing,39,114.12
+2025-11-08,Day,SCANNER,Sensing,4,25.43
+2025-11-08,Night,BELT_TRACK,Mechanical,3,30.3
+2025-11-08,Night,E_STOP,Safety stop,1,6.37
+2025-11-08,Night,JAM,Package flow,18,96.5
+2025-11-08,Night,MERGE_FAULT,Electrical / controls,2,19.17
+2025-11-08,Night,MINOR_STOP,Mechanical,3,24.27
+2025-11-08,Night,PHOTO_EYE,Sensing,21,63.98
+2025-11-08,Night,SCANNER,Sensing,2,11.98
+2025-11-08,Night,VFD_FAULT,Electrical / controls,1,13.5
+2025-11-08,Preload,BELT_TRACK,Mechanical,3,26.67
+2025-11-08,Preload,E_STOP,Safety stop,3,9.22
+2025-11-08,Preload,GEARBOX,Mechanical,1,16.1
+2025-11-08,Preload,JAM,Package flow,8,32.87
+2025-11-08,Preload,MERGE_FAULT,Electrical / controls,2,26.18
+2025-11-08,Preload,MINOR_STOP,Mechanical,1,1.4
+2025-11-08,Preload,PHOTO_EYE,Sensing,22,59.37
+2025-11-08,Preload,SCANNER,Sensing,5,36.72
+2025-11-08,Preload,VFD_FAULT,Electrical / controls,2,64.42
+2025-11-08,Twilight,BELT_TRACK,Mechanical,1,13.22
+2025-11-08,Twilight,E_STOP,Safety stop,2,7.23
+2025-11-08,Twilight,JAM,Package flow,13,67.33
+2025-11-08,Twilight,MERGE_FAULT,Electrical / controls,3,17.18
+2025-11-08,Twilight,PHOTO_EYE,Sensing,35,104.85
+2025-11-08,Twilight,VFD_FAULT,Electrical / controls,1,12.12
+2025-11-09,Day,BELT_TRACK,Mechanical,4,33.07
+2025-11-09,Day,E_STOP,Safety stop,1,7.13
+2025-11-09,Day,JAM,Package flow,17,104.2
+2025-11-09,Day,MERGE_FAULT,Electrical / controls,2,9.42
+2025-11-09,Day,MINOR_STOP,Mechanical,3,13.1
+2025-11-09,Day,PHOTO_EYE,Sensing,18,41.23
+2025-11-09,Day,SCANNER,Sensing,1,4.4
+2025-11-09,Day,UNKNOWN,Unknown,1,3.47
+2025-11-09,Day,VFD_FAULT,Electrical / controls,2,68.47
+2025-11-09,Night,GEARBOX,Mechanical,1,66.57
+2025-11-09,Night,JAM,Package flow,14,96.13
+2025-11-09,Night,MERGE_FAULT,Electrical / controls,1,3.95
+2025-11-09,Night,MINOR_STOP,Mechanical,1,1.72
+2025-11-09,Night,PHOTO_EYE,Sensing,23,74.02
+2025-11-09,Night,SCANNER,Sensing,1,4.58
+2025-11-09,Night,UNKNOWN,Unknown,1,5.27
+2025-11-09,Night,VFD_FAULT,Electrical / controls,2,33.57
+2025-11-09,Preload,E_STOP,Safety stop,2,5.13
+2025-11-09,Preload,JAM,Package flow,14,87.58
+2025-11-09,Preload,MERGE_FAULT,Electrical / controls,3,17.73
+2025-11-09,Preload,MINOR_STOP,Mechanical,3,9.95
+2025-11-09,Preload,PHOTO_EYE,Sensing,20,64.93
+2025-11-09,Preload,SCANNER,Sensing,6,40.23
+2025-11-09,Preload,UNKNOWN,Unknown,2,8.73
+2025-11-09,Preload,VFD_FAULT,Electrical / controls,4,160.22
+2025-11-09,Twilight,BELT_TRACK,Mechanical,1,12.37
+2025-11-09,Twilight,E_STOP,Safety stop,2,3.48
+2025-11-09,Twilight,JAM,Package flow,7,53.87
+2025-11-09,Twilight,MERGE_FAULT,Electrical / controls,5,31.78
+2025-11-09,Twilight,MINOR_STOP,Mechanical,1,4.43
+2025-11-09,Twilight,PHOTO_EYE,Sensing,34,98.68
+2025-11-09,Twilight,SCANNER,Sensing,5,19.2
+2025-11-09,Twilight,UNKNOWN,Unknown,3,13.35
+2025-11-09,Twilight,VFD_FAULT,Electrical / controls,1,21.3
+2025-11-10,Day,BELT_TRACK,Mechanical,1,6.73
+2025-11-10,Day,E_STOP,Safety stop,2,3.75
+2025-11-10,Day,GEARBOX,Mechanical,4,143.17
+2025-11-10,Day,JAM,Package flow,18,87.72
+2025-11-10,Day,MERGE_FAULT,Electrical / controls,2,7.82
+2025-11-10,Day,MINOR_STOP,Mechanical,1,4.78
+2025-11-10,Day,PHOTO_EYE,Sensing,48,131.8
+2025-11-10,Day,SCANNER,Sensing,4,22.33
+2025-11-10,Day,VFD_FAULT,Electrical / controls,1,17.97
+2025-11-10,Night,BELT_TRACK,Mechanical,3,56.78
+2025-11-10,Night,E_STOP,Safety stop,1,7.43
+2025-11-10,Night,GEARBOX,Mechanical,1,46.48
+2025-11-10,Night,JAM,Package flow,11,88.08
+2025-11-10,Night,MERGE_FAULT,Electrical / controls,5,54.55
+2025-11-10,Night,MINOR_STOP,Mechanical,2,8.92
+2025-11-10,Night,PHOTO_EYE,Sensing,42,146.83
+2025-11-10,Night,SCANNER,Sensing,3,15.8
+2025-11-10,Night,VFD_FAULT,Electrical / controls,1,8.75
+2025-11-10,Preload,BELT_TRACK,Mechanical,2,8.4
+2025-11-10,Preload,E_STOP,Safety stop,1,3.9
+2025-11-10,Preload,JAM,Package flow,19,91.25
+2025-11-10,Preload,MERGE_FAULT,Electrical / controls,2,9.67
+2025-11-10,Preload,MINOR_STOP,Mechanical,4,16.8
+2025-11-10,Preload,PHOTO_EYE,Sensing,40,112.22
+2025-11-10,Preload,SCANNER,Sensing,3,13.08
+2025-11-10,Preload,UNKNOWN,Unknown,1,3.57
+2025-11-10,Twilight,BELT_TRACK,Mechanical,4,22.82
+2025-11-10,Twilight,E_STOP,Safety stop,4,11.63
+2025-11-10,Twilight,JAM,Package flow,21,118.6
+2025-11-10,Twilight,MINOR_STOP,Mechanical,1,13.32
+2025-11-10,Twilight,PHOTO_EYE,Sensing,49,121.65
+2025-11-10,Twilight,SCANNER,Sensing,2,4.1
+2025-11-10,Twilight,VFD_FAULT,Electrical / controls,1,10.58
+2025-11-11,Day,BELT_TRACK,Mechanical,7,79.18
+2025-11-11,Day,E_STOP,Safety stop,4,9.03
+2025-11-11,Day,JAM,Package flow,21,145.93
+2025-11-11,Day,MINOR_STOP,Mechanical,5,40.92
+2025-11-11,Day,PHOTO_EYE,Sensing,27,67.97
+2025-11-11,Day,SCANNER,Sensing,1,6.13
+2025-11-11,Day,UNKNOWN,Unknown,1,4.2
+2025-11-11,Day,VFD_FAULT,Electrical / controls,2,34.88
+2025-11-11,Night,BELT_TRACK,Mechanical,6,52.08
+2025-11-11,Night,E_STOP,Safety stop,1,1.3
+2025-11-11,Night,JAM,Package flow,21,108.67
+2025-11-11,Night,MERGE_FAULT,Electrical / controls,3,10.27
+2025-11-11,Night,MINOR_STOP,Mechanical,3,20.97
+2025-11-11,Night,PHOTO_EYE,Sensing,27,77.13
+2025-11-11,Night,SCANNER,Sensing,2,8.98
+2025-11-11,Preload,BELT_TRACK,Mechanical,7,60.92
+2025-11-11,Preload,E_STOP,Safety stop,4,28.23
+2025-11-11,Preload,GEARBOX,Mechanical,1,13.07
+2025-11-11,Preload,JAM,Package flow,18,71.5
+2025-11-11,Preload,MERGE_FAULT,Electrical / controls,2,16.07
+2025-11-11,Preload,MINOR_STOP,Mechanical,2,7.48
+2025-11-11,Preload,PHOTO_EYE,Sensing,36,100.63
+2025-11-11,Preload,SCANNER,Sensing,3,10.28
+2025-11-11,Preload,UNKNOWN,Unknown,2,17.85
+2025-11-11,Twilight,BELT_TRACK,Mechanical,2,15.13
+2025-11-11,Twilight,E_STOP,Safety stop,2,7.15
+2025-11-11,Twilight,GEARBOX,Mechanical,1,12.58
+2025-11-11,Twilight,JAM,Package flow,21,112.58
+2025-11-11,Twilight,MERGE_FAULT,Electrical / controls,3,45.78
+2025-11-11,Twilight,PHOTO_EYE,Sensing,25,92.58
+2025-11-11,Twilight,SCANNER,Sensing,6,57.02
+2025-11-11,Twilight,VFD_FAULT,Electrical / controls,3,84.65
+2025-11-12,Day,BELT_TRACK,Mechanical,1,13.53
+2025-11-12,Day,E_STOP,Safety stop,1,3.93
+2025-11-12,Day,JAM,Package flow,17,94.48
+2025-11-12,Day,MERGE_FAULT,Electrical / controls,3,26.02
+2025-11-12,Day,MINOR_STOP,Mechanical,2,3.88
+2025-11-12,Day,PHOTO_EYE,Sensing,35,113.15
+2025-11-12,Day,SCANNER,Sensing,4,16.95
+2025-11-12,Day,UNKNOWN,Unknown,1,10.2
+2025-11-12,Night,BELT_TRACK,Mechanical,4,61.23
+2025-11-12,Night,E_STOP,Safety stop,6,20.43
+2025-11-12,Night,GEARBOX,Mechanical,1,46.78
+2025-11-12,Night,JAM,Package flow,19,112.8
+2025-11-12,Night,MERGE_FAULT,Electrical / controls,4,28.75
+2025-11-12,Night,PHOTO_EYE,Sensing,47,174.55
+2025-11-12,Night,SCANNER,Sensing,6,34.27
+2025-11-12,Night,UNKNOWN,Unknown,1,4.65
+2025-11-12,Night,VFD_FAULT,Electrical / controls,2,26.25
+2025-11-12,Preload,BELT_TRACK,Mechanical,2,15.17
+2025-11-12,Preload,E_STOP,Safety stop,4,14.95
+2025-11-12,Preload,JAM,Package flow,22,121.28
+2025-11-12,Preload,MERGE_FAULT,Electrical / controls,4,33.68
+2025-11-12,Preload,MINOR_STOP,Mechanical,3,17.22
+2025-11-12,Preload,PHOTO_EYE,Sensing,34,96.73
+2025-11-12,Preload,SCANNER,Sensing,2,10.48
+2025-11-12,Preload,VFD_FAULT,Electrical / controls,5,92.07
+2025-11-12,Twilight,BELT_TRACK,Mechanical,5,28.83
+2025-11-12,Twilight,E_STOP,Safety stop,4,17.52
+2025-11-12,Twilight,GEARBOX,Mechanical,1,38.32
+2025-11-12,Twilight,JAM,Package flow,13,85.67
+2025-11-12,Twilight,MERGE_FAULT,Electrical / controls,1,7.67
+2025-11-12,Twilight,MINOR_STOP,Mechanical,2,10.57
+2025-11-12,Twilight,PHOTO_EYE,Sensing,28,76.07
+2025-11-12,Twilight,SCANNER,Sensing,3,16.87
+2025-11-12,Twilight,UNKNOWN,Unknown,2,8.17
+2025-11-13,Day,BELT_TRACK,Mechanical,3,32.35
+2025-11-13,Day,E_STOP,Safety stop,2,8.45
+2025-11-13,Day,JAM,Package flow,24,151.58
+2025-11-13,Day,MERGE_FAULT,Electrical / controls,2,14.3
+2025-11-13,Day,MINOR_STOP,Mechanical,3,15.27
+2025-11-13,Day,PHOTO_EYE,Sensing,24,51.07
+2025-11-13,Day,UNKNOWN,Unknown,1,1.65
+2025-11-13,Day,VFD_FAULT,Electrical / controls,1,7.32
+2025-11-13,Night,BELT_TRACK,Mechanical,3,18.45
+2025-11-13,Night,E_STOP,Safety stop,2,5.47
+2025-11-13,Night,GEARBOX,Mechanical,1,61.83
+2025-11-13,Night,JAM,Package flow,20,138.42
+2025-11-13,Night,MERGE_FAULT,Electrical / controls,1,12.6
+2025-11-13,Night,MINOR_STOP,Mechanical,1,6.85
+2025-11-13,Night,PHOTO_EYE,Sensing,25,104.9
+2025-11-13,Preload,BELT_TRACK,Mechanical,1,2.37
+2025-11-13,Preload,E_STOP,Safety stop,4,9.87
+2025-11-13,Preload,GEARBOX,Mechanical,1,16.73
+2025-11-13,Preload,JAM,Package flow,22,115.17
+2025-11-13,Preload,MERGE_FAULT,Electrical / controls,1,5.5
+2025-11-13,Preload,MINOR_STOP,Mechanical,2,6.88
+2025-11-13,Preload,PHOTO_EYE,Sensing,25,53.22
+2025-11-13,Preload,SCANNER,Sensing,2,6.02
+2025-11-13,Twilight,BELT_TRACK,Mechanical,7,90.68
+2025-11-13,Twilight,E_STOP,Safety stop,1,4.43
+2025-11-13,Twilight,GEARBOX,Mechanical,1,24.63
+2025-11-13,Twilight,JAM,Package flow,23,127.37
+2025-11-13,Twilight,MERGE_FAULT,Electrical / controls,2,19.35
+2025-11-13,Twilight,MINOR_STOP,Mechanical,2,8.95
+2025-11-13,Twilight,PHOTO_EYE,Sensing,35,120.15
+2025-11-13,Twilight,SCANNER,Sensing,2,8.8
+2025-11-13,Twilight,VFD_FAULT,Electrical / controls,2,62.65
+2025-11-14,Day,BELT_TRACK,Mechanical,7,56.22
+2025-11-14,Day,E_STOP,Safety stop,1,4.77
+2025-11-14,Day,JAM,Package flow,24,95.8
+2025-11-14,Day,MERGE_FAULT,Electrical / controls,4,29.72
+2025-11-14,Day,MINOR_STOP,Mechanical,2,10.9
+2025-11-14,Day,PHOTO_EYE,Sensing,51,114.3
+2025-11-14,Day,SCANNER,Sensing,5,18.6
+2025-11-14,Day,UNKNOWN,Unknown,3,14.47
+2025-11-14,Day,VFD_FAULT,Electrical / controls,2,56.37
+2025-11-14,Night,BELT_TRACK,Mechanical,4,31.02
+2025-11-14,Night,E_STOP,Safety stop,4,12.7
+2025-11-14,Night,JAM,Package flow,23,188.87
+2025-11-14,Night,MERGE_FAULT,Electrical / controls,2,7.92
+2025-11-14,Night,PHOTO_EYE,Sensing,65,225.93
+2025-11-14,Night,SCANNER,Sensing,3,45.03
+2025-11-14,Night,UNKNOWN,Unknown,3,11.15
+2025-11-14,Preload,BELT_TRACK,Mechanical,6,37.8
+2025-11-14,Preload,E_STOP,Safety stop,2,4.27
+2025-11-14,Preload,JAM,Package flow,15,92.33
+2025-11-14,Preload,MERGE_FAULT,Electrical / controls,7,87.12
+2025-11-14,Preload,MINOR_STOP,Mechanical,3,13.7
+2025-11-14,Preload,PHOTO_EYE,Sensing,56,167.93
+2025-11-14,Preload,SCANNER,Sensing,4,23.17
+2025-11-14,Preload,UNKNOWN,Unknown,1,2.97
+2025-11-14,Preload,VFD_FAULT,Electrical / controls,3,77.55
+2025-11-14,Twilight,BELT_TRACK,Mechanical,2,20.92
+2025-11-14,Twilight,E_STOP,Safety stop,3,8.57
+2025-11-14,Twilight,JAM,Package flow,16,77.52
+2025-11-14,Twilight,MERGE_FAULT,Electrical / controls,2,11.6
+2025-11-14,Twilight,MINOR_STOP,Mechanical,2,13.08
+2025-11-14,Twilight,PHOTO_EYE,Sensing,62,165.02
+2025-11-14,Twilight,SCANNER,Sensing,1,6.48
+2025-11-14,Twilight,UNKNOWN,Unknown,1,10.68
+2025-11-14,Twilight,VFD_FAULT,Electrical / controls,1,16.52
+2025-11-15,Day,BELT_TRACK,Mechanical,4,23.48
+2025-11-15,Day,JAM,Package flow,15,71.95
+2025-11-15,Day,MERGE_FAULT,Electrical / controls,2,12.95
+2025-11-15,Day,MINOR_STOP,Mechanical,1,7.78
+2025-11-15,Day,PHOTO_EYE,Sensing,19,53.1
+2025-11-15,Day,SCANNER,Sensing,2,9.18
+2025-11-15,Day,UNKNOWN,Unknown,1,1.22
+2025-11-15,Day,VFD_FAULT,Electrical / controls,1,20.22
+2025-11-15,Night,BELT_TRACK,Mechanical,3,27.43
+2025-11-15,Night,E_STOP,Safety stop,1,7.27
+2025-11-15,Night,JAM,Package flow,16,106.83
+2025-11-15,Night,MERGE_FAULT,Electrical / controls,2,28.92
+2025-11-15,Night,PHOTO_EYE,Sensing,28,97.1
+2025-11-15,Night,SCANNER,Sensing,1,12.27
+2025-11-15,Night,VFD_FAULT,Electrical / controls,4,68.88
+2025-11-15,Preload,BELT_TRACK,Mechanical,2,13.77
+2025-11-15,Preload,E_STOP,Safety stop,5,19.43
+2025-11-15,Preload,GEARBOX,Mechanical,1,89.35
+2025-11-15,Preload,JAM,Package flow,16,110.63
+2025-11-15,Preload,MERGE_FAULT,Electrical / controls,2,14.03
+2025-11-15,Preload,MINOR_STOP,Mechanical,2,10.18
+2025-11-15,Preload,PHOTO_EYE,Sensing,37,111.17
+2025-11-15,Preload,SCANNER,Sensing,3,17.78
+2025-11-15,Preload,VFD_FAULT,Electrical / controls,2,39.98
+2025-11-15,Twilight,BELT_TRACK,Mechanical,6,54.13
+2025-11-15,Twilight,E_STOP,Safety stop,2,5.23
+2025-11-15,Twilight,JAM,Package flow,20,118.95
+2025-11-15,Twilight,MERGE_FAULT,Electrical / controls,2,25.87
+2025-11-15,Twilight,MINOR_STOP,Mechanical,1,2.37
+2025-11-15,Twilight,PHOTO_EYE,Sensing,24,68.67
+2025-11-15,Twilight,SCANNER,Sensing,1,4.97
+2025-11-16,Day,BELT_TRACK,Mechanical,8,51.35
+2025-11-16,Day,E_STOP,Safety stop,2,3.67
+2025-11-16,Day,JAM,Package flow,16,88.58
+2025-11-16,Day,MERGE_FAULT,Electrical / controls,5,23.32
+2025-11-16,Day,MINOR_STOP,Mechanical,3,9.35
+2025-11-16,Day,PHOTO_EYE,Sensing,25,54.4
+2025-11-16,Day,SCANNER,Sensing,3,16.27
+2025-11-16,Day,VFD_FAULT,Electrical / controls,3,96.22
+2025-11-16,Night,BELT_TRACK,Mechanical,2,21.5
+2025-11-16,Night,E_STOP,Safety stop,1,3.87
+2025-11-16,Night,JAM,Package flow,12,68.37
+2025-11-16,Night,MERGE_FAULT,Electrical / controls,1,4.95
+2025-11-16,Night,MINOR_STOP,Mechanical,1,4.55
+2025-11-16,Night,PHOTO_EYE,Sensing,21,67.1
+2025-11-16,Night,SCANNER,Sensing,2,21.3
+2025-11-16,Night,UNKNOWN,Unknown,1,7.62
+2025-11-16,Night,VFD_FAULT,Electrical / controls,3,120.07
+2025-11-16,Preload,GEARBOX,Mechanical,1,26.07
+2025-11-16,Preload,JAM,Package flow,16,80.07
+2025-11-16,Preload,MERGE_FAULT,Electrical / controls,2,22.7
+2025-11-16,Preload,PHOTO_EYE,Sensing,25,61.75
+2025-11-16,Preload,SCANNER,Sensing,2,6.33
+2025-11-16,Preload,UNKNOWN,Unknown,1,1.82
+2025-11-16,Preload,VFD_FAULT,Electrical / controls,2,31.65
+2025-11-16,Twilight,BELT_TRACK,Mechanical,3,33.37
+2025-11-16,Twilight,E_STOP,Safety stop,4,11.45
+2025-11-16,Twilight,JAM,Package flow,8,40.13
+2025-11-16,Twilight,MERGE_FAULT,Electrical / controls,1,12.62
+2025-11-16,Twilight,MINOR_STOP,Mechanical,1,1.85
+2025-11-16,Twilight,PHOTO_EYE,Sensing,37,81.67
+2025-11-16,Twilight,SCANNER,Sensing,2,6.6
+2025-11-16,Twilight,UNKNOWN,Unknown,2,11.82
+2025-11-16,Twilight,VFD_FAULT,Electrical / controls,1,9.37
+2025-11-17,Day,BELT_TRACK,Mechanical,3,12.75
+2025-11-17,Day,E_STOP,Safety stop,1,2.08
+2025-11-17,Day,GEARBOX,Mechanical,1,38.27
+2025-11-17,Day,JAM,Package flow,7,39.83
+2025-11-17,Day,MERGE_FAULT,Electrical / controls,4,33.88
+2025-11-17,Day,MINOR_STOP,Mechanical,3,11.0
+2025-11-17,Day,PHOTO_EYE,Sensing,22,59.47
+2025-11-17,Day,SCANNER,Sensing,1,4.12
+2025-11-17,Day,VFD_FAULT,Electrical / controls,2,26.88
+2025-11-17,Night,BELT_TRACK,Mechanical,2,11.18
+2025-11-17,Night,E_STOP,Safety stop,2,14.3
+2025-11-17,Night,JAM,Package flow,8,50.25
+2025-11-17,Night,MERGE_FAULT,Electrical / controls,4,26.77
+2025-11-17,Night,MINOR_STOP,Mechanical,6,26.28
+2025-11-17,Night,PHOTO_EYE,Sensing,28,125.2
+2025-11-17,Night,SCANNER,Sensing,3,16.9
+2025-11-17,Night,VFD_FAULT,Electrical / controls,3,31.57
+2025-11-17,Preload,BELT_TRACK,Mechanical,4,34.75
+2025-11-17,Preload,E_STOP,Safety stop,4,14.67
+2025-11-17,Preload,JAM,Package flow,18,86.63
+2025-11-17,Preload,MERGE_FAULT,Electrical / controls,5,29.57
+2025-11-17,Preload,MINOR_STOP,Mechanical,1,2.43
+2025-11-17,Preload,PHOTO_EYE,Sensing,28,88.92
+2025-11-17,Preload,SCANNER,Sensing,3,9.52
+2025-11-17,Preload,UNKNOWN,Unknown,1,2.62
+2025-11-17,Preload,VFD_FAULT,Electrical / controls,1,35.78
+2025-11-17,Twilight,BELT_TRACK,Mechanical,5,30.22
+2025-11-17,Twilight,E_STOP,Safety stop,2,11.87
+2025-11-17,Twilight,JAM,Package flow,16,78.18
+2025-11-17,Twilight,MERGE_FAULT,Electrical / controls,6,30.57
+2025-11-17,Twilight,MINOR_STOP,Mechanical,4,15.1
+2025-11-17,Twilight,PHOTO_EYE,Sensing,23,69.8
+2025-11-17,Twilight,SCANNER,Sensing,2,11.82
+2025-11-17,Twilight,UNKNOWN,Unknown,1,4.43
+2025-11-17,Twilight,VFD_FAULT,Electrical / controls,2,47.75
+2025-11-18,Day,BELT_TRACK,Mechanical,3,53.37
+2025-11-18,Day,E_STOP,Safety stop,3,10.9
+2025-11-18,Day,GEARBOX,Mechanical,1,60.98
+2025-11-18,Day,JAM,Package flow,18,82.08
+2025-11-18,Day,MERGE_FAULT,Electrical / controls,2,5.85
+2025-11-18,Day,MINOR_STOP,Mechanical,1,2.47
+2025-11-18,Day,PHOTO_EYE,Sensing,36,92.18
+2025-11-18,Day,SCANNER,Sensing,2,4.8
+2025-11-18,Day,VFD_FAULT,Electrical / controls,2,32.08
+2025-11-18,Night,BELT_TRACK,Mechanical,6,46.8
+2025-11-18,Night,E_STOP,Safety stop,4,14.27
+2025-11-18,Night,JAM,Package flow,17,115.25
+2025-11-18,Night,MERGE_FAULT,Electrical / controls,1,6.03
+2025-11-18,Night,PHOTO_EYE,Sensing,28,103.82
+2025-11-18,Night,SCANNER,Sensing,2,16.22
+2025-11-18,Night,UNKNOWN,Unknown,1,1.82
+2025-11-18,Night,VFD_FAULT,Electrical / controls,2,44.93
+2025-11-18,Preload,BELT_TRACK,Mechanical,1,10.77
+2025-11-18,Preload,E_STOP,Safety stop,3,8.58
+2025-11-18,Preload,JAM,Package flow,19,111.62
+2025-11-18,Preload,MERGE_FAULT,Electrical / controls,3,21.77
+2025-11-18,Preload,MINOR_STOP,Mechanical,1,4.38
+2025-11-18,Preload,PHOTO_EYE,Sensing,37,107.25
+2025-11-18,Preload,SCANNER,Sensing,2,9.6
+2025-11-18,Preload,VFD_FAULT,Electrical / controls,2,35.9
+2025-11-18,Twilight,BELT_TRACK,Mechanical,3,16.75
+2025-11-18,Twilight,E_STOP,Safety stop,4,10.25
+2025-11-18,Twilight,GEARBOX,Mechanical,1,123.78
+2025-11-18,Twilight,JAM,Package flow,20,110.8
+2025-11-18,Twilight,MERGE_FAULT,Electrical / controls,3,35.1
+2025-11-18,Twilight,MINOR_STOP,Mechanical,2,6.82
+2025-11-18,Twilight,PHOTO_EYE,Sensing,37,113.05
+2025-11-18,Twilight,SCANNER,Sensing,3,20.1
+2025-11-18,Twilight,VFD_FAULT,Electrical / controls,1,8.23
+2025-11-19,Day,BELT_TRACK,Mechanical,7,37.37
+2025-11-19,Day,E_STOP,Safety stop,3,7.25
+2025-11-19,Day,JAM,Package flow,15,73.48
+2025-11-19,Day,MERGE_FAULT,Electrical / controls,4,21.72
+2025-11-19,Day,MINOR_STOP,Mechanical,4,18.95
+2025-11-19,Day,PHOTO_EYE,Sensing,49,113.85
+2025-11-19,Day,SCANNER,Sensing,3,9.47
+2025-11-19,Day,UNKNOWN,Unknown,2,2.6
+2025-11-19,Night,BELT_TRACK,Mechanical,9,71.82
+2025-11-19,Night,E_STOP,Safety stop,4,10.77
+2025-11-19,Night,JAM,Package flow,13,61.82
+2025-11-19,Night,MERGE_FAULT,Electrical / controls,5,51.95
+2025-11-19,Night,PHOTO_EYE,Sensing,51,174.95
+2025-11-19,Night,VFD_FAULT,Electrical / controls,3,70.18
+2025-11-19,Preload,BELT_TRACK,Mechanical,7,59.58
+2025-11-19,Preload,E_STOP,Safety stop,1,0.9
+2025-11-19,Preload,JAM,Package flow,16,61.67
+2025-11-19,Preload,MERGE_FAULT,Electrical / controls,1,13.0
+2025-11-19,Preload,MINOR_STOP,Mechanical,1,0.85
+2025-11-19,Preload,PHOTO_EYE,Sensing,61,181.62
+2025-11-19,Preload,SCANNER,Sensing,6,26.63
+2025-11-19,Preload,UNKNOWN,Unknown,2,7.9
+2025-11-19,Preload,VFD_FAULT,Electrical / controls,1,13.2
+2025-11-19,Twilight,BELT_TRACK,Mechanical,3,30.1
+2025-11-19,Twilight,E_STOP,Safety stop,3,9.12
+2025-11-19,Twilight,GEARBOX,Mechanical,1,27.48
+2025-11-19,Twilight,JAM,Package flow,24,126.5
+2025-11-19,Twilight,MERGE_FAULT,Electrical / controls,5,35.03
+2025-11-19,Twilight,PHOTO_EYE,Sensing,52,175.7
+2025-11-19,Twilight,SCANNER,Sensing,6,40.9
+2025-11-19,Twilight,UNKNOWN,Unknown,1,3.92
+2025-11-19,Twilight,VFD_FAULT,Electrical / controls,1,14.92
+2025-11-20,Day,BELT_TRACK,Mechanical,6,59.3
+2025-11-20,Day,E_STOP,Safety stop,2,4.48
+2025-11-20,Day,JAM,Package flow,17,105.95
+2025-11-20,Day,MERGE_FAULT,Electrical / controls,5,27.35
+2025-11-20,Day,MINOR_STOP,Mechanical,2,14.85
+2025-11-20,Day,PHOTO_EYE,Sensing,48,126.7
+2025-11-20,Day,SCANNER,Sensing,4,17.3
+2025-11-20,Day,VFD_FAULT,Electrical / controls,4,69.67
+2025-11-20,Night,BELT_TRACK,Mechanical,2,11.63
+2025-11-20,Night,E_STOP,Safety stop,4,20.33
+2025-11-20,Night,GEARBOX,Mechanical,1,40.37
+2025-11-20,Night,JAM,Package flow,26,169.37
+2025-11-20,Night,MERGE_FAULT,Electrical / controls,1,8.93
+2025-11-20,Night,MINOR_STOP,Mechanical,1,2.7
+2025-11-20,Night,PHOTO_EYE,Sensing,34,106.78
+2025-11-20,Night,SCANNER,Sensing,2,16.27
+2025-11-20,Night,UNKNOWN,Unknown,1,6.43
+2025-11-20,Night,VFD_FAULT,Electrical / controls,1,86.23
+2025-11-20,Preload,BELT_TRACK,Mechanical,3,37.93
+2025-11-20,Preload,E_STOP,Safety stop,4,10.22
+2025-11-20,Preload,GEARBOX,Mechanical,2,58.43
+2025-11-20,Preload,JAM,Package flow,19,124.75
+2025-11-20,Preload,MERGE_FAULT,Electrical / controls,2,25.48
+2025-11-20,Preload,MINOR_STOP,Mechanical,2,23.15
+2025-11-20,Preload,PHOTO_EYE,Sensing,35,130.5
+2025-11-20,Preload,SCANNER,Sensing,3,39.68
+2025-11-20,Preload,UNKNOWN,Unknown,1,2.03
+2025-11-20,Twilight,BELT_TRACK,Mechanical,5,40.13
+2025-11-20,Twilight,E_STOP,Safety stop,3,10.25
+2025-11-20,Twilight,GEARBOX,Mechanical,1,58.32
+2025-11-20,Twilight,JAM,Package flow,18,97.78
+2025-11-20,Twilight,MERGE_FAULT,Electrical / controls,4,30.75
+2025-11-20,Twilight,MINOR_STOP,Mechanical,1,4.27
+2025-11-20,Twilight,PHOTO_EYE,Sensing,28,78.5
+2025-11-20,Twilight,SCANNER,Sensing,2,5.87
+2025-11-20,Twilight,UNKNOWN,Unknown,3,16.07
+2025-11-20,Twilight,VFD_FAULT,Electrical / controls,1,19.8
+2025-11-21,Day,BELT_TRACK,Mechanical,8,67.7
+2025-11-21,Day,E_STOP,Safety stop,4,13.02
+2025-11-21,Day,GEARBOX,Mechanical,2,49.93
+2025-11-21,Day,JAM,Package flow,21,108.47
+2025-11-21,Day,MINOR_STOP,Mechanical,2,5.25
+2025-11-21,Day,PHOTO_EYE,Sensing,34,90.48
+2025-11-21,Day,SCANNER,Sensing,2,20.18
+2025-11-21,Day,UNKNOWN,Unknown,1,5.43
+2025-11-21,Day,VFD_FAULT,Electrical / controls,1,17.0
+2025-11-21,Night,BELT_TRACK,Mechanical,3,38.6
+2025-11-21,Night,E_STOP,Safety stop,2,3.92
+2025-11-21,Night,JAM,Package flow,22,181.05
+2025-11-21,Night,MERGE_FAULT,Electrical / controls,1,8.25
+2025-11-21,Night,PHOTO_EYE,Sensing,22,61.47
+2025-11-21,Night,SCANNER,Sensing,4,21.35
+2025-11-21,Night,UNKNOWN,Unknown,1,1.6
+2025-11-21,Night,VFD_FAULT,Electrical / controls,1,24.22
+2025-11-21,Preload,BELT_TRACK,Mechanical,8,58.1
+2025-11-21,Preload,GEARBOX,Mechanical,1,43.45
+2025-11-21,Preload,JAM,Package flow,14,87.45
+2025-11-21,Preload,MERGE_FAULT,Electrical / controls,3,37.23
+2025-11-21,Preload,MINOR_STOP,Mechanical,1,7.17
+2025-11-21,Preload,PHOTO_EYE,Sensing,34,90.17
+2025-11-21,Preload,SCANNER,Sensing,5,27.12
+2025-11-21,Preload,VFD_FAULT,Electrical / controls,1,26.92
+2025-11-21,Twilight,BELT_TRACK,Mechanical,5,49.47
+2025-11-21,Twilight,E_STOP,Safety stop,1,4.62
+2025-11-21,Twilight,JAM,Package flow,27,147.95
+2025-11-21,Twilight,MERGE_FAULT,Electrical / controls,2,25.73
+2025-11-21,Twilight,MINOR_STOP,Mechanical,2,6.13
+2025-11-21,Twilight,PHOTO_EYE,Sensing,27,77.15
+2025-11-21,Twilight,SCANNER,Sensing,4,24.62
+2025-11-22,Day,BELT_TRACK,Mechanical,5,37.9
+2025-11-22,Day,E_STOP,Safety stop,2,3.65
+2025-11-22,Day,GEARBOX,Mechanical,1,23.83
+2025-11-22,Day,JAM,Package flow,13,52.45
+2025-11-22,Day,MERGE_FAULT,Electrical / controls,5,35.43
+2025-11-22,Day,MINOR_STOP,Mechanical,2,12.9
+2025-11-22,Day,PHOTO_EYE,Sensing,30,77.5
+2025-11-22,Day,SCANNER,Sensing,1,2.78
+2025-11-22,Day,VFD_FAULT,Electrical / controls,1,33.0
+2025-11-22,Night,BELT_TRACK,Mechanical,9,91.1
+2025-11-22,Night,E_STOP,Safety stop,6,19.28
+2025-11-22,Night,GEARBOX,Mechanical,1,50.35
+2025-11-22,Night,JAM,Package flow,12,68.22
+2025-11-22,Night,MERGE_FAULT,Electrical / controls,1,12.93
+2025-11-22,Night,MINOR_STOP,Mechanical,5,21.7
+2025-11-22,Night,PHOTO_EYE,Sensing,37,139.97
+2025-11-22,Night,SCANNER,Sensing,2,15.18
+2025-11-22,Night,VFD_FAULT,Electrical / controls,1,25.6
+2025-11-22,Preload,BELT_TRACK,Mechanical,3,24.47
+2025-11-22,Preload,E_STOP,Safety stop,1,10.33
+2025-11-22,Preload,JAM,Package flow,11,82.42
+2025-11-22,Preload,MERGE_FAULT,Electrical / controls,4,30.38
+2025-11-22,Preload,MINOR_STOP,Mechanical,1,9.78
+2025-11-22,Preload,PHOTO_EYE,Sensing,26,70.68
+2025-11-22,Preload,SCANNER,Sensing,2,26.65
+2025-11-22,Preload,UNKNOWN,Unknown,1,4.28
+2025-11-22,Twilight,BELT_TRACK,Mechanical,6,44.67
+2025-11-22,Twilight,E_STOP,Safety stop,3,8.82
+2025-11-22,Twilight,JAM,Package flow,16,81.68
+2025-11-22,Twilight,MERGE_FAULT,Electrical / controls,3,24.18
+2025-11-22,Twilight,MINOR_STOP,Mechanical,1,4.27
+2025-11-22,Twilight,PHOTO_EYE,Sensing,29,69.65
+2025-11-22,Twilight,SCANNER,Sensing,3,25.3
+2025-11-23,Day,BELT_TRACK,Mechanical,1,2.3
+2025-11-23,Day,E_STOP,Safety stop,2,7.47
+2025-11-23,Day,JAM,Package flow,13,40.93
+2025-11-23,Day,MERGE_FAULT,Electrical / controls,3,14.25
+2025-11-23,Day,MINOR_STOP,Mechanical,3,10.53
+2025-11-23,Day,PHOTO_EYE,Sensing,42,87.43
+2025-11-23,Day,SCANNER,Sensing,2,8.88
+2025-11-23,Day,VFD_FAULT,Electrical / controls,2,28.37
+2025-11-23,Night,BELT_TRACK,Mechanical,4,55.23
+2025-11-23,Night,E_STOP,Safety stop,3,4.75
+2025-11-23,Night,JAM,Package flow,13,93.32
+2025-11-23,Night,MERGE_FAULT,Electrical / controls,4,27.93
+2025-11-23,Night,PHOTO_EYE,Sensing,59,182.23
+2025-11-23,Night,SCANNER,Sensing,4,61.08
+2025-11-23,Night,VFD_FAULT,Electrical / controls,3,59.88
+2025-11-23,Preload,BELT_TRACK,Mechanical,4,28.57
+2025-11-23,Preload,E_STOP,Safety stop,1,4.8
+2025-11-23,Preload,GEARBOX,Mechanical,1,27.87
+2025-11-23,Preload,JAM,Package flow,5,23.23
+2025-11-23,Preload,MERGE_FAULT,Electrical / controls,2,12.13
+2025-11-23,Preload,MINOR_STOP,Mechanical,2,16.93
+2025-11-23,Preload,PHOTO_EYE,Sensing,36,109.33
+2025-11-23,Preload,SCANNER,Sensing,4,21.18
+2025-11-23,Preload,UNKNOWN,Unknown,2,7.53
+2025-11-23,Preload,VFD_FAULT,Electrical / controls,1,25.18
+2025-11-23,Twilight,BELT_TRACK,Mechanical,2,16.68
+2025-11-23,Twilight,E_STOP,Safety stop,2,3.07
+2025-11-23,Twilight,GEARBOX,Mechanical,1,32.33
+2025-11-23,Twilight,JAM,Package flow,19,130.55
+2025-11-23,Twilight,MERGE_FAULT,Electrical / controls,2,21.1
+2025-11-23,Twilight,MINOR_STOP,Mechanical,3,14.75
+2025-11-23,Twilight,PHOTO_EYE,Sensing,42,109.82
+2025-11-23,Twilight,SCANNER,Sensing,3,21.32
+2025-11-24,Day,BELT_TRACK,Mechanical,1,2.68
+2025-11-24,Day,E_STOP,Safety stop,2,5.37
+2025-11-24,Day,JAM,Package flow,25,112.33
+2025-11-24,Day,MERGE_FAULT,Electrical / controls,5,24.55
+2025-11-24,Day,MINOR_STOP,Mechanical,2,2.65
+2025-11-24,Day,PHOTO_EYE,Sensing,28,57.33
+2025-11-24,Day,VFD_FAULT,Electrical / controls,1,7.55
+2025-11-24,Night,BELT_TRACK,Mechanical,4,54.63
+2025-11-24,Night,E_STOP,Safety stop,6,31.63
+2025-11-24,Night,JAM,Package flow,9,56.03
+2025-11-24,Night,MERGE_FAULT,Electrical / controls,1,8.28
+2025-11-24,Night,MINOR_STOP,Mechanical,1,1.5
+2025-11-24,Night,PHOTO_EYE,Sensing,30,91.43
+2025-11-24,Night,SCANNER,Sensing,3,23.0
+2025-11-24,Preload,BELT_TRACK,Mechanical,3,16.18
+2025-11-24,Preload,E_STOP,Safety stop,3,11.38
+2025-11-24,Preload,JAM,Package flow,21,108.27
+2025-11-24,Preload,MERGE_FAULT,Electrical / controls,2,21.63
+2025-11-24,Preload,MINOR_STOP,Mechanical,6,22.87
+2025-11-24,Preload,PHOTO_EYE,Sensing,32,95.7
+2025-11-24,Preload,SCANNER,Sensing,3,9.77
+2025-11-24,Preload,UNKNOWN,Unknown,1,4.35
+2025-11-24,Preload,VFD_FAULT,Electrical / controls,1,17.3
+2025-11-24,Twilight,BELT_TRACK,Mechanical,5,21.37
+2025-11-24,Twilight,E_STOP,Safety stop,3,10.4
+2025-11-24,Twilight,GEARBOX,Mechanical,1,19.75
+2025-11-24,Twilight,JAM,Package flow,16,77.98
+2025-11-24,Twilight,MERGE_FAULT,Electrical / controls,2,16.93
+2025-11-24,Twilight,MINOR_STOP,Mechanical,1,7.4
+2025-11-24,Twilight,PHOTO_EYE,Sensing,31,70.63
+2025-11-24,Twilight,SCANNER,Sensing,5,14.25
+2025-11-24,Twilight,UNKNOWN,Unknown,1,4.45
+2025-11-24,Twilight,VFD_FAULT,Electrical / controls,2,42.02
+2025-11-25,Day,BELT_TRACK,Mechanical,5,47.05
+2025-11-25,Day,JAM,Package flow,20,96.93
+2025-11-25,Day,MERGE_FAULT,Electrical / controls,3,20.72
+2025-11-25,Day,MINOR_STOP,Mechanical,2,6.33
+2025-11-25,Day,PHOTO_EYE,Sensing,19,52.38
+2025-11-25,Day,SCANNER,Sensing,1,6.62
+2025-11-25,Day,UNKNOWN,Unknown,1,2.08
+2025-11-25,Night,BELT_TRACK,Mechanical,6,42.5
+2025-11-25,Night,E_STOP,Safety stop,1,1.17
+2025-11-25,Night,JAM,Package flow,21,128.52
+2025-11-25,Night,MERGE_FAULT,Electrical / controls,4,29.7
+2025-11-25,Night,MINOR_STOP,Mechanical,1,9.4
+2025-11-25,Night,PHOTO_EYE,Sensing,22,81.9
+2025-11-25,Night,SCANNER,Sensing,3,19.32
+2025-11-25,Night,UNKNOWN,Unknown,1,2.65
+2025-11-25,Night,VFD_FAULT,Electrical / controls,1,57.1
+2025-11-25,Preload,BELT_TRACK,Mechanical,3,25.48
+2025-11-25,Preload,E_STOP,Safety stop,1,5.18
+2025-11-25,Preload,JAM,Package flow,17,94.53
+2025-11-25,Preload,PHOTO_EYE,Sensing,26,62.72
+2025-11-25,Preload,SCANNER,Sensing,2,6.7
+2025-11-25,Preload,VFD_FAULT,Electrical / controls,1,12.18
+2025-11-25,Twilight,BELT_TRACK,Mechanical,2,22.87
+2025-11-25,Twilight,E_STOP,Safety stop,3,9.87
+2025-11-25,Twilight,JAM,Package flow,17,101.08
+2025-11-25,Twilight,MERGE_FAULT,Electrical / controls,4,32.78
+2025-11-25,Twilight,MINOR_STOP,Mechanical,4,11.57
+2025-11-25,Twilight,PHOTO_EYE,Sensing,26,63.22
+2025-11-25,Twilight,SCANNER,Sensing,3,18.97
+2025-11-25,Twilight,VFD_FAULT,Electrical / controls,2,31.27
+2025-11-26,Day,BELT_TRACK,Mechanical,5,38.27
+2025-11-26,Day,E_STOP,Safety stop,1,4.12
+2025-11-26,Day,JAM,Package flow,27,126.77
+2025-11-26,Day,MERGE_FAULT,Electrical / controls,2,11.48
+2025-11-26,Day,MINOR_STOP,Mechanical,1,4.03
+2025-11-26,Day,PHOTO_EYE,Sensing,46,120.12
+2025-11-26,Day,SCANNER,Sensing,2,17.12
+2025-11-26,Day,UNKNOWN,Unknown,3,14.53
+2025-11-26,Night,BELT_TRACK,Mechanical,5,75.17
+2025-11-26,Night,E_STOP,Safety stop,1,5.08
+2025-11-26,Night,JAM,Package flow,27,241.37
+2025-11-26,Night,MERGE_FAULT,Electrical / controls,6,69.88
+2025-11-26,Night,MINOR_STOP,Mechanical,1,4.0
+2025-11-26,Night,PHOTO_EYE,Sensing,35,228.68
+2025-11-26,Night,SCANNER,Sensing,4,25.1
+2025-11-26,Night,VFD_FAULT,Electrical / controls,3,88.88
+2025-11-26,Preload,BELT_TRACK,Mechanical,4,23.12
+2025-11-26,Preload,E_STOP,Safety stop,2,8.67
+2025-11-26,Preload,GEARBOX,Mechanical,1,25.57
+2025-11-26,Preload,JAM,Package flow,19,107.28
+2025-11-26,Preload,MERGE_FAULT,Electrical / controls,2,8.72
+2025-11-26,Preload,MINOR_STOP,Mechanical,1,5.15
+2025-11-26,Preload,PHOTO_EYE,Sensing,25,75.07
+2025-11-26,Preload,SCANNER,Sensing,4,21.38
+2025-11-26,Twilight,BELT_TRACK,Mechanical,3,21.42
+2025-11-26,Twilight,E_STOP,Safety stop,5,15.55
+2025-11-26,Twilight,GEARBOX,Mechanical,1,36.43
+2025-11-26,Twilight,JAM,Package flow,21,119.65
+2025-11-26,Twilight,MERGE_FAULT,Electrical / controls,7,69.73
+2025-11-26,Twilight,MINOR_STOP,Mechanical,1,3.68
+2025-11-26,Twilight,PHOTO_EYE,Sensing,45,135.63
+2025-11-26,Twilight,SCANNER,Sensing,3,10.43
+2025-11-26,Twilight,UNKNOWN,Unknown,1,5.52
+2025-11-26,Twilight,VFD_FAULT,Electrical / controls,2,47.27
+2025-11-27,Day,BELT_TRACK,Mechanical,4,15.43
+2025-11-27,Day,E_STOP,Safety stop,2,2.5
+2025-11-27,Day,JAM,Package flow,8,43.82
+2025-11-27,Day,MINOR_STOP,Mechanical,3,11.5
+2025-11-27,Day,PHOTO_EYE,Sensing,32,68.38
+2025-11-27,Day,SCANNER,Sensing,4,13.57
+2025-11-27,Day,UNKNOWN,Unknown,1,9.55
+2025-11-27,Day,VFD_FAULT,Electrical / controls,2,36.42
+2025-11-27,Night,BELT_TRACK,Mechanical,3,21.98
+2025-11-27,Night,JAM,Package flow,7,44.97
+2025-11-27,Night,MERGE_FAULT,Electrical / controls,1,3.7
+2025-11-27,Night,MINOR_STOP,Mechanical,3,12.77
+2025-11-27,Night,PHOTO_EYE,Sensing,36,164.97
+2025-11-27,Night,SCANNER,Sensing,5,47.27
+2025-11-27,Night,UNKNOWN,Unknown,1,4.3
+2025-11-27,Night,VFD_FAULT,Electrical / controls,2,69.98
+2025-11-27,Preload,BELT_TRACK,Mechanical,1,7.63
+2025-11-27,Preload,GEARBOX,Mechanical,1,25.05
+2025-11-27,Preload,JAM,Package flow,10,64.68
+2025-11-27,Preload,MINOR_STOP,Mechanical,1,3.72
+2025-11-27,Preload,PHOTO_EYE,Sensing,35,101.82
+2025-11-27,Preload,SCANNER,Sensing,2,4.55
+2025-11-27,Preload,VFD_FAULT,Electrical / controls,1,16.85
+2025-11-27,Twilight,BELT_TRACK,Mechanical,5,47.4
+2025-11-27,Twilight,GEARBOX,Mechanical,2,85.53
+2025-11-27,Twilight,JAM,Package flow,9,77.45
+2025-11-27,Twilight,MERGE_FAULT,Electrical / controls,2,38.03
+2025-11-27,Twilight,MINOR_STOP,Mechanical,1,13.13
+2025-11-27,Twilight,PHOTO_EYE,Sensing,29,93.95
+2025-11-27,Twilight,SCANNER,Sensing,2,8.42
+2025-11-27,Twilight,UNKNOWN,Unknown,1,3.5
+2025-11-27,Twilight,VFD_FAULT,Electrical / controls,1,15.3
+2025-11-28,Day,BELT_TRACK,Mechanical,6,44.58
+2025-11-28,Day,E_STOP,Safety stop,5,11.53
+2025-11-28,Day,JAM,Package flow,18,78.72
+2025-11-28,Day,MERGE_FAULT,Electrical / controls,4,14.58
+2025-11-28,Day,MINOR_STOP,Mechanical,1,5.8
+2025-11-28,Day,PHOTO_EYE,Sensing,35,81.45
+2025-11-28,Day,SCANNER,Sensing,3,17.83
+2025-11-28,Day,VFD_FAULT,Electrical / controls,2,33.0
+2025-11-28,Night,BELT_TRACK,Mechanical,3,19.65
+2025-11-28,Night,JAM,Package flow,14,82.2
+2025-11-28,Night,MERGE_FAULT,Electrical / controls,4,63.88
+2025-11-28,Night,MINOR_STOP,Mechanical,2,7.3
+2025-11-28,Night,PHOTO_EYE,Sensing,32,115.47
+2025-11-28,Night,SCANNER,Sensing,2,10.7
+2025-11-28,Night,VFD_FAULT,Electrical / controls,2,67.63
+2025-11-28,Preload,BELT_TRACK,Mechanical,1,10.87
+2025-11-28,Preload,E_STOP,Safety stop,1,0.8
+2025-11-28,Preload,GEARBOX,Mechanical,1,34.18
+2025-11-28,Preload,JAM,Package flow,19,98.77
+2025-11-28,Preload,MERGE_FAULT,Electrical / controls,4,39.72
+2025-11-28,Preload,MINOR_STOP,Mechanical,4,18.38
+2025-11-28,Preload,PHOTO_EYE,Sensing,25,65.95
+2025-11-28,Preload,SCANNER,Sensing,3,15.93
+2025-11-28,Preload,VFD_FAULT,Electrical / controls,1,6.2
+2025-11-28,Twilight,BELT_TRACK,Mechanical,3,21.68
+2025-11-28,Twilight,E_STOP,Safety stop,1,4.23
+2025-11-28,Twilight,GEARBOX,Mechanical,1,19.97
+2025-11-28,Twilight,JAM,Package flow,27,165.68
+2025-11-28,Twilight,MERGE_FAULT,Electrical / controls,2,28.08
+2025-11-28,Twilight,MINOR_STOP,Mechanical,4,22.15
+2025-11-28,Twilight,PHOTO_EYE,Sensing,32,89.72
+2025-11-28,Twilight,VFD_FAULT,Electrical / controls,1,8.2
+2025-11-29,Day,BELT_TRACK,Mechanical,4,40.87
+2025-11-29,Day,E_STOP,Safety stop,4,13.2
+2025-11-29,Day,JAM,Package flow,14,72.9
+2025-11-29,Day,MERGE_FAULT,Electrical / controls,2,17.52
+2025-11-29,Day,MINOR_STOP,Mechanical,3,5.17
+2025-11-29,Day,PHOTO_EYE,Sensing,29,54.72
+2025-11-29,Day,SCANNER,Sensing,3,11.55
+2025-11-29,Day,VFD_FAULT,Electrical / controls,3,80.92
+2025-11-29,Night,BELT_TRACK,Mechanical,2,22.0
+2025-11-29,Night,E_STOP,Safety stop,1,2.52
+2025-11-29,Night,JAM,Package flow,18,105.5
+2025-11-29,Night,MERGE_FAULT,Electrical / controls,1,4.7
+2025-11-29,Night,MINOR_STOP,Mechanical,2,10.13
+2025-11-29,Night,PHOTO_EYE,Sensing,19,58.82
+2025-11-29,Night,SCANNER,Sensing,1,4.32
+2025-11-29,Night,VFD_FAULT,Electrical / controls,2,37.8
+2025-11-29,Preload,BELT_TRACK,Mechanical,3,78.6
+2025-11-29,Preload,E_STOP,Safety stop,1,3.3
+2025-11-29,Preload,JAM,Package flow,14,65.75
+2025-11-29,Preload,MERGE_FAULT,Electrical / controls,3,15.62
+2025-11-29,Preload,MINOR_STOP,Mechanical,2,14.15
+2025-11-29,Preload,PHOTO_EYE,Sensing,23,65.35
+2025-11-29,Preload,SCANNER,Sensing,1,7.5
+2025-11-29,Preload,UNKNOWN,Unknown,1,10.4
+2025-11-29,Preload,VFD_FAULT,Electrical / controls,1,31.82
+2025-11-29,Twilight,BELT_TRACK,Mechanical,6,51.75
+2025-11-29,Twilight,GEARBOX,Mechanical,1,18.67
+2025-11-29,Twilight,JAM,Package flow,13,56.17
+2025-11-29,Twilight,PHOTO_EYE,Sensing,28,72.33
+2025-11-29,Twilight,SCANNER,Sensing,2,11.07
+2025-11-29,Twilight,VFD_FAULT,Electrical / controls,1,6.95
+2025-11-30,Day,BELT_TRACK,Mechanical,2,18.15
+2025-11-30,Day,E_STOP,Safety stop,2,5.9
+2025-11-30,Day,GEARBOX,Mechanical,1,9.75
+2025-11-30,Day,JAM,Package flow,11,69.45
+2025-11-30,Day,MERGE_FAULT,Electrical / controls,2,12.75
+2025-11-30,Day,MINOR_STOP,Mechanical,1,1.82
+2025-11-30,Day,PHOTO_EYE,Sensing,53,129.87
+2025-11-30,Day,SCANNER,Sensing,3,10.2
+2025-11-30,Day,UNKNOWN,Unknown,1,3.67
+2025-11-30,Night,BELT_TRACK,Mechanical,3,33.43
+2025-11-30,Night,E_STOP,Safety stop,1,1.77
+2025-11-30,Night,JAM,Package flow,17,109.93
+2025-11-30,Night,MERGE_FAULT,Electrical / controls,5,41.72
+2025-11-30,Night,MINOR_STOP,Mechanical,2,9.35
+2025-11-30,Night,PHOTO_EYE,Sensing,48,153.12
+2025-11-30,Night,SCANNER,Sensing,3,28.97
+2025-11-30,Night,VFD_FAULT,Electrical / controls,1,82.17
+2025-11-30,Preload,BELT_TRACK,Mechanical,4,37.93
+2025-11-30,Preload,E_STOP,Safety stop,1,3.42
+2025-11-30,Preload,GEARBOX,Mechanical,1,38.6
+2025-11-30,Preload,JAM,Package flow,10,80.83
+2025-11-30,Preload,MERGE_FAULT,Electrical / controls,3,20.38
+2025-11-30,Preload,MINOR_STOP,Mechanical,2,5.87
+2025-11-30,Preload,PHOTO_EYE,Sensing,32,110.78
+2025-11-30,Preload,SCANNER,Sensing,2,13.25
+2025-11-30,Preload,UNKNOWN,Unknown,1,1.58
+2025-11-30,Twilight,BELT_TRACK,Mechanical,1,4.42
+2025-11-30,Twilight,E_STOP,Safety stop,2,5.6
+2025-11-30,Twilight,GEARBOX,Mechanical,1,15.98
+2025-11-30,Twilight,JAM,Package flow,9,38.87
+2025-11-30,Twilight,MERGE_FAULT,Electrical / controls,2,12.28
+2025-11-30,Twilight,MINOR_STOP,Mechanical,4,11.83
+2025-11-30,Twilight,PHOTO_EYE,Sensing,60,176.98
+2025-11-30,Twilight,SCANNER,Sensing,6,35.03
+2025-11-30,Twilight,VFD_FAULT,Electrical / controls,3,57.4
+2025-12-01,Day,BELT_TRACK,Mechanical,5,39.93
+2025-12-01,Day,E_STOP,Safety stop,3,16.77
+2025-12-01,Day,JAM,Package flow,31,176.2
+2025-12-01,Day,MERGE_FAULT,Electrical / controls,2,16.05
+2025-12-01,Day,PHOTO_EYE,Sensing,31,67.05
+2025-12-01,Day,SCANNER,Sensing,3,23.37
+2025-12-01,Day,UNKNOWN,Unknown,2,11.98
+2025-12-01,Day,VFD_FAULT,Electrical / controls,2,43.17
+2025-12-01,Night,BELT_TRACK,Mechanical,8,77.43
+2025-12-01,Night,JAM,Package flow,30,219.6
+2025-12-01,Night,MERGE_FAULT,Electrical / controls,1,9.6
+2025-12-01,Night,MINOR_STOP,Mechanical,3,15.73
+2025-12-01,Night,PHOTO_EYE,Sensing,18,63.07
+2025-12-01,Night,SCANNER,Sensing,1,5.1
+2025-12-01,Night,UNKNOWN,Unknown,3,22.77
+2025-12-01,Night,VFD_FAULT,Electrical / controls,2,23.38
+2025-12-01,Preload,BELT_TRACK,Mechanical,5,38.1
+2025-12-01,Preload,GEARBOX,Mechanical,2,96.82
+2025-12-01,Preload,JAM,Package flow,30,183.73
+2025-12-01,Preload,MERGE_FAULT,Electrical / controls,4,15.83
+2025-12-01,Preload,MINOR_STOP,Mechanical,1,4.03
+2025-12-01,Preload,PHOTO_EYE,Sensing,34,99.55
+2025-12-01,Preload,SCANNER,Sensing,3,18.7
+2025-12-01,Preload,UNKNOWN,Unknown,2,19.72
+2025-12-01,Preload,VFD_FAULT,Electrical / controls,3,65.55
+2025-12-01,Twilight,BELT_TRACK,Mechanical,5,52.9
+2025-12-01,Twilight,E_STOP,Safety stop,3,8.82
+2025-12-01,Twilight,GEARBOX,Mechanical,2,50.37
+2025-12-01,Twilight,JAM,Package flow,18,102.28
+2025-12-01,Twilight,MERGE_FAULT,Electrical / controls,5,36.12
+2025-12-01,Twilight,MINOR_STOP,Mechanical,3,9.58
+2025-12-01,Twilight,PHOTO_EYE,Sensing,27,78.72
+2025-12-01,Twilight,SCANNER,Sensing,2,9.53
+2025-12-01,Twilight,VFD_FAULT,Electrical / controls,1,19.45
+2025-12-02,Day,BELT_TRACK,Mechanical,7,76.25
+2025-12-02,Day,E_STOP,Safety stop,4,7.05
+2025-12-02,Day,JAM,Package flow,21,110.4
+2025-12-02,Day,MERGE_FAULT,Electrical / controls,1,3.32
+2025-12-02,Day,MINOR_STOP,Mechanical,2,6.87
+2025-12-02,Day,PHOTO_EYE,Sensing,34,109.5
+2025-12-02,Day,SCANNER,Sensing,5,17.25
+2025-12-02,Day,VFD_FAULT,Electrical / controls,2,53.58
+2025-12-02,Night,BELT_TRACK,Mechanical,3,51.97
+2025-12-02,Night,E_STOP,Safety stop,3,15.65
+2025-12-02,Night,JAM,Package flow,25,230.07
+2025-12-02,Night,MERGE_FAULT,Electrical / controls,4,63.43
+2025-12-02,Night,MINOR_STOP,Mechanical,1,9.7
+2025-12-02,Night,PHOTO_EYE,Sensing,21,90.0
+2025-12-02,Night,SCANNER,Sensing,1,10.9
+2025-12-02,Night,UNKNOWN,Unknown,3,28.18
+2025-12-02,Night,VFD_FAULT,Electrical / controls,3,55.05
+2025-12-02,Preload,BELT_TRACK,Mechanical,2,13.43
+2025-12-02,Preload,E_STOP,Safety stop,3,10.23
+2025-12-02,Preload,JAM,Package flow,27,164.83
+2025-12-02,Preload,MERGE_FAULT,Electrical / controls,2,23.1
+2025-12-02,Preload,MINOR_STOP,Mechanical,1,8.78
+2025-12-02,Preload,PHOTO_EYE,Sensing,29,92.6
+2025-12-02,Preload,SCANNER,Sensing,2,7.45
+2025-12-02,Preload,UNKNOWN,Unknown,3,13.82
+2025-12-02,Preload,VFD_FAULT,Electrical / controls,1,26.58
+2025-12-02,Twilight,BELT_TRACK,Mechanical,6,60.68
+2025-12-02,Twilight,E_STOP,Safety stop,2,8.52
+2025-12-02,Twilight,JAM,Package flow,25,152.1
+2025-12-02,Twilight,MERGE_FAULT,Electrical / controls,3,27.33
+2025-12-02,Twilight,MINOR_STOP,Mechanical,3,13.18
+2025-12-02,Twilight,PHOTO_EYE,Sensing,24,67.5
+2025-12-02,Twilight,SCANNER,Sensing,2,15.37
+2025-12-02,Twilight,UNKNOWN,Unknown,1,8.87
+2025-12-02,Twilight,VFD_FAULT,Electrical / controls,1,35.18
+2025-12-03,Day,BELT_TRACK,Mechanical,4,25.68
+2025-12-03,Day,E_STOP,Safety stop,1,1.02
+2025-12-03,Day,GEARBOX,Mechanical,1,13.77
+2025-12-03,Day,JAM,Package flow,32,149.55
+2025-12-03,Day,MERGE_FAULT,Electrical / controls,4,35.88
+2025-12-03,Day,MINOR_STOP,Mechanical,2,10.97
+2025-12-03,Day,PHOTO_EYE,Sensing,24,52.92
+2025-12-03,Day,SCANNER,Sensing,5,24.52
+2025-12-03,Day,VFD_FAULT,Electrical / controls,1,18.18
+2025-12-03,Night,BELT_TRACK,Mechanical,2,25.6
+2025-12-03,Night,E_STOP,Safety stop,4,16.07
+2025-12-03,Night,GEARBOX,Mechanical,1,29.57
+2025-12-03,Night,JAM,Package flow,28,206.82
+2025-12-03,Night,MERGE_FAULT,Electrical / controls,4,32.03
+2025-12-03,Night,MINOR_STOP,Mechanical,5,27.8
+2025-12-03,Night,PHOTO_EYE,Sensing,24,84.08
+2025-12-03,Night,SCANNER,Sensing,2,17.35
+2025-12-03,Preload,BELT_TRACK,Mechanical,3,36.35
+2025-12-03,Preload,E_STOP,Safety stop,3,12.4
+2025-12-03,Preload,JAM,Package flow,24,170.28
+2025-12-03,Preload,MERGE_FAULT,Electrical / controls,3,13.83
+2025-12-03,Preload,MINOR_STOP,Mechanical,1,7.87
+2025-12-03,Preload,PHOTO_EYE,Sensing,33,85.95
+2025-12-03,Twilight,BELT_TRACK,Mechanical,5,61.05
+2025-12-03,Twilight,JAM,Package flow,29,170.23
+2025-12-03,Twilight,MERGE_FAULT,Electrical / controls,3,35.57
+2025-12-03,Twilight,PHOTO_EYE,Sensing,28,94.62
+2025-12-03,Twilight,SCANNER,Sensing,2,7.0
+2025-12-03,Twilight,UNKNOWN,Unknown,1,6.17
+2025-12-04,Day,BELT_TRACK,Mechanical,6,30.72
+2025-12-04,Day,E_STOP,Safety stop,1,1.4
+2025-12-04,Day,JAM,Package flow,29,158.17
+2025-12-04,Day,MERGE_FAULT,Electrical / controls,1,9.02
+2025-12-04,Day,MINOR_STOP,Mechanical,1,5.42
+2025-12-04,Day,PHOTO_EYE,Sensing,18,39.35
+2025-12-04,Day,SCANNER,Sensing,4,26.12
+2025-12-04,Day,VFD_FAULT,Electrical / controls,2,18.15
+2025-12-04,Night,BELT_TRACK,Mechanical,8,118.95
+2025-12-04,Night,E_STOP,Safety stop,1,6.33
+2025-12-04,Night,JAM,Package flow,27,238.48
+2025-12-04,Night,MERGE_FAULT,Electrical / controls,3,136.17
+2025-12-04,Night,MINOR_STOP,Mechanical,1,3.7
+2025-12-04,Night,PHOTO_EYE,Sensing,37,160.58
+2025-12-04,Night,SCANNER,Sensing,2,16.25
+2025-12-04,Night,VFD_FAULT,Electrical / controls,1,37.9
+2025-12-04,Preload,BELT_TRACK,Mechanical,10,55.97
+2025-12-04,Preload,GEARBOX,Mechanical,1,33.88
+2025-12-04,Preload,JAM,Package flow,29,117.73
+2025-12-04,Preload,MERGE_FAULT,Electrical / controls,1,8.03
+2025-12-04,Preload,MINOR_STOP,Mechanical,1,7.98
+2025-12-04,Preload,PHOTO_EYE,Sensing,23,49.67
+2025-12-04,Preload,VFD_FAULT,Electrical / controls,3,44.52
+2025-12-04,Twilight,BELT_TRACK,Mechanical,7,67.12
+2025-12-04,Twilight,E_STOP,Safety stop,3,8.08
+2025-12-04,Twilight,GEARBOX,Mechanical,1,30.0
+2025-12-04,Twilight,JAM,Package flow,19,114.67
+2025-12-04,Twilight,MERGE_FAULT,Electrical / controls,4,61.1
+2025-12-04,Twilight,PHOTO_EYE,Sensing,31,91.27
+2025-12-04,Twilight,SCANNER,Sensing,2,8.6
+2025-12-04,Twilight,VFD_FAULT,Electrical / controls,3,66.77
+2025-12-05,Day,BELT_TRACK,Mechanical,4,45.13
+2025-12-05,Day,E_STOP,Safety stop,2,4.92
+2025-12-05,Day,JAM,Package flow,23,139.93
+2025-12-05,Day,MERGE_FAULT,Electrical / controls,3,37.07
+2025-12-05,Day,PHOTO_EYE,Sensing,50,118.22
+2025-12-05,Day,SCANNER,Sensing,3,14.15
+2025-12-05,Day,VFD_FAULT,Electrical / controls,2,43.27
+2025-12-05,Night,BELT_TRACK,Mechanical,5,78.97
+2025-12-05,Night,E_STOP,Safety stop,4,8.12
+2025-12-05,Night,JAM,Package flow,29,139.63
+2025-12-05,Night,MINOR_STOP,Mechanical,2,7.15
+2025-12-05,Night,PHOTO_EYE,Sensing,55,138.72
+2025-12-05,Night,SCANNER,Sensing,2,6.25
+2025-12-05,Night,VFD_FAULT,Electrical / controls,1,8.9
+2025-12-05,Preload,BELT_TRACK,Mechanical,4,21.45
+2025-12-05,Preload,E_STOP,Safety stop,1,1.75
+2025-12-05,Preload,JAM,Package flow,31,136.47
+2025-12-05,Preload,MERGE_FAULT,Electrical / controls,2,17.32
+2025-12-05,Preload,MINOR_STOP,Mechanical,4,14.7
+2025-12-05,Preload,PHOTO_EYE,Sensing,40,89.62
+2025-12-05,Preload,SCANNER,Sensing,3,9.43
+2025-12-05,Preload,UNKNOWN,Unknown,1,3.95
+2025-12-05,Preload,VFD_FAULT,Electrical / controls,3,42.27
+2025-12-05,Twilight,BELT_TRACK,Mechanical,2,24.73
+2025-12-05,Twilight,E_STOP,Safety stop,3,14.82
+2025-12-05,Twilight,JAM,Package flow,27,169.33
+2025-12-05,Twilight,MERGE_FAULT,Electrical / controls,3,23.93
+2025-12-05,Twilight,MINOR_STOP,Mechanical,2,12.08
+2025-12-05,Twilight,PHOTO_EYE,Sensing,35,107.2
+2025-12-05,Twilight,SCANNER,Sensing,2,7.6
+2025-12-05,Twilight,UNKNOWN,Unknown,2,10.02
+2025-12-05,Twilight,VFD_FAULT,Electrical / controls,1,11.58
+2025-12-06,Day,BELT_TRACK,Mechanical,5,47.4
+2025-12-06,Day,E_STOP,Safety stop,1,4.63
+2025-12-06,Day,JAM,Package flow,16,74.87
+2025-12-06,Day,MERGE_FAULT,Electrical / controls,1,1.62
+2025-12-06,Day,MINOR_STOP,Mechanical,1,2.27
+2025-12-06,Day,PHOTO_EYE,Sensing,25,77.32
+2025-12-06,Day,SCANNER,Sensing,1,7.7
+2025-12-06,Day,VFD_FAULT,Electrical / controls,1,7.45
+2025-12-06,Night,BELT_TRACK,Mechanical,1,12.28
+2025-12-06,Night,E_STOP,Safety stop,1,2.6
+2025-12-06,Night,JAM,Package flow,17,103.45
+2025-12-06,Night,MERGE_FAULT,Electrical / controls,4,27.15
+2025-12-06,Night,MINOR_STOP,Mechanical,1,8.63
+2025-12-06,Night,PHOTO_EYE,Sensing,25,80.47
+2025-12-06,Night,SCANNER,Sensing,2,11.75
+2025-12-06,Preload,BELT_TRACK,Mechanical,2,36.72
+2025-12-06,Preload,E_STOP,Safety stop,3,6.65
+2025-12-06,Preload,JAM,Package flow,21,137.5
+2025-12-06,Preload,MERGE_FAULT,Electrical / controls,4,27.73
+2025-12-06,Preload,MINOR_STOP,Mechanical,2,8.98
+2025-12-06,Preload,PHOTO_EYE,Sensing,31,81.65
+2025-12-06,Preload,SCANNER,Sensing,2,8.92
+2025-12-06,Preload,UNKNOWN,Unknown,3,27.43
+2025-12-06,Preload,VFD_FAULT,Electrical / controls,1,12.93
+2025-12-06,Twilight,BELT_TRACK,Mechanical,6,84.85
+2025-12-06,Twilight,E_STOP,Safety stop,4,11.87
+2025-12-06,Twilight,JAM,Package flow,19,100.78
+2025-12-06,Twilight,MERGE_FAULT,Electrical / controls,2,6.23
+2025-12-06,Twilight,MINOR_STOP,Mechanical,1,2.57
+2025-12-06,Twilight,PHOTO_EYE,Sensing,38,88.27
+2025-12-06,Twilight,SCANNER,Sensing,2,10.82
+2025-12-07,Day,BELT_TRACK,Mechanical,5,41.58
+2025-12-07,Day,E_STOP,Safety stop,3,4.2
+2025-12-07,Day,GEARBOX,Mechanical,1,15.22
+2025-12-07,Day,JAM,Package flow,17,82.07
+2025-12-07,Day,MERGE_FAULT,Electrical / controls,2,9.3
+2025-12-07,Day,MINOR_STOP,Mechanical,1,2.03
+2025-12-07,Day,PHOTO_EYE,Sensing,34,92.82
+2025-12-07,Day,SCANNER,Sensing,1,4.0
+2025-12-07,Day,UNKNOWN,Unknown,1,4.78
+2025-12-07,Day,VFD_FAULT,Electrical / controls,4,65.63
+2025-12-07,Night,BELT_TRACK,Mechanical,3,43.2
+2025-12-07,Night,E_STOP,Safety stop,1,3.7
+2025-12-07,Night,JAM,Package flow,20,210.22
+2025-12-07,Night,MERGE_FAULT,Electrical / controls,5,47.4
+2025-12-07,Night,PHOTO_EYE,Sensing,27,125.15
+2025-12-07,Night,SCANNER,Sensing,2,22.13
+2025-12-07,Night,UNKNOWN,Unknown,2,9.35
+2025-12-07,Night,VFD_FAULT,Electrical / controls,2,51.62
+2025-12-07,Preload,BELT_TRACK,Mechanical,5,41.95
+2025-12-07,Preload,E_STOP,Safety stop,5,15.83
+2025-12-07,Preload,JAM,Package flow,24,148.57
+2025-12-07,Preload,PHOTO_EYE,Sensing,28,68.98
+2025-12-07,Preload,SCANNER,Sensing,3,14.18
+2025-12-07,Preload,UNKNOWN,Unknown,1,3.83
+2025-12-07,Preload,VFD_FAULT,Electrical / controls,2,31.35
+2025-12-07,Twilight,BELT_TRACK,Mechanical,4,30.3
+2025-12-07,Twilight,JAM,Package flow,11,75.68
+2025-12-07,Twilight,MERGE_FAULT,Electrical / controls,1,22.63
+2025-12-07,Twilight,MINOR_STOP,Mechanical,2,8.73
+2025-12-07,Twilight,PHOTO_EYE,Sensing,29,101.57
+2025-12-07,Twilight,SCANNER,Sensing,3,9.02
+2025-12-07,Twilight,VFD_FAULT,Electrical / controls,1,60.5
+2025-12-08,Day,BELT_TRACK,Mechanical,7,81.27
+2025-12-08,Day,E_STOP,Safety stop,2,5.55
+2025-12-08,Day,JAM,Package flow,26,157.4
+2025-12-08,Day,MERGE_FAULT,Electrical / controls,4,22.58
+2025-12-08,Day,PHOTO_EYE,Sensing,31,75.55
+2025-12-08,Day,SCANNER,Sensing,2,9.1
+2025-12-08,Day,VFD_FAULT,Electrical / controls,1,9.55
+2025-12-08,Night,BELT_TRACK,Mechanical,3,15.13
+2025-12-08,Night,E_STOP,Safety stop,1,7.25
+2025-12-08,Night,GEARBOX,Mechanical,3,110.55
+2025-12-08,Night,JAM,Package flow,20,149.0
+2025-12-08,Night,MERGE_FAULT,Electrical / controls,1,9.97
+2025-12-08,Night,MINOR_STOP,Mechanical,2,12.93
+2025-12-08,Night,PHOTO_EYE,Sensing,32,113.33
+2025-12-08,Night,VFD_FAULT,Electrical / controls,4,105.98
+2025-12-08,Preload,BELT_TRACK,Mechanical,3,36.17
+2025-12-08,Preload,E_STOP,Safety stop,2,8.93
+2025-12-08,Preload,JAM,Package flow,18,128.17
+2025-12-08,Preload,PHOTO_EYE,Sensing,30,99.22
+2025-12-08,Preload,SCANNER,Sensing,2,14.15
+2025-12-08,Preload,UNKNOWN,Unknown,1,1.57
+2025-12-08,Preload,VFD_FAULT,Electrical / controls,3,58.55
+2025-12-08,Twilight,BELT_TRACK,Mechanical,5,46.37
+2025-12-08,Twilight,E_STOP,Safety stop,1,0.68
+2025-12-08,Twilight,JAM,Package flow,19,117.68
+2025-12-08,Twilight,MINOR_STOP,Mechanical,1,7.03
+2025-12-08,Twilight,PHOTO_EYE,Sensing,23,67.87
+2025-12-08,Twilight,SCANNER,Sensing,3,24.67
+2025-12-08,Twilight,VFD_FAULT,Electrical / controls,3,53.42
+2025-12-09,Day,BELT_TRACK,Mechanical,7,66.48
+2025-12-09,Day,GEARBOX,Mechanical,1,17.07
+2025-12-09,Day,JAM,Package flow,20,96.15
+2025-12-09,Day,MINOR_STOP,Mechanical,4,16.28
+2025-12-09,Day,PHOTO_EYE,Sensing,32,96.17
+2025-12-09,Day,SCANNER,Sensing,5,20.48
+2025-12-09,Day,UNKNOWN,Unknown,2,33.02
+2025-12-09,Day,VFD_FAULT,Electrical / controls,3,53.93
+2025-12-09,Night,BELT_TRACK,Mechanical,4,40.9
+2025-12-09,Night,E_STOP,Safety stop,2,20.32
+2025-12-09,Night,JAM,Package flow,22,151.4
+2025-12-09,Night,MERGE_FAULT,Electrical / controls,4,48.93
+2025-12-09,Night,MINOR_STOP,Mechanical,3,7.43
+2025-12-09,Night,PHOTO_EYE,Sensing,34,171.63
+2025-12-09,Night,SCANNER,Sensing,3,28.55
+2025-12-09,Night,UNKNOWN,Unknown,1,7.57
+2025-12-09,Night,VFD_FAULT,Electrical / controls,4,151.8
+2025-12-09,Preload,BELT_TRACK,Mechanical,5,65.52
+2025-12-09,Preload,E_STOP,Safety stop,2,10.03
+2025-12-09,Preload,JAM,Package flow,21,111.93
+2025-12-09,Preload,MERGE_FAULT,Electrical / controls,2,35.05
+2025-12-09,Preload,MINOR_STOP,Mechanical,4,21.28
+2025-12-09,Preload,PHOTO_EYE,Sensing,35,90.17
+2025-12-09,Preload,SCANNER,Sensing,1,6.2
+2025-12-09,Preload,VFD_FAULT,Electrical / controls,1,15.2
+2025-12-09,Twilight,BELT_TRACK,Mechanical,5,34.32
+2025-12-09,Twilight,E_STOP,Safety stop,3,9.5
+2025-12-09,Twilight,GEARBOX,Mechanical,2,63.58
+2025-12-09,Twilight,JAM,Package flow,23,126.32
+2025-12-09,Twilight,MERGE_FAULT,Electrical / controls,2,38.9
+2025-12-09,Twilight,MINOR_STOP,Mechanical,3,17.55
+2025-12-09,Twilight,PHOTO_EYE,Sensing,32,100.52
+2025-12-09,Twilight,SCANNER,Sensing,3,10.45
+2025-12-09,Twilight,UNKNOWN,Unknown,1,12.25
+2025-12-09,Twilight,VFD_FAULT,Electrical / controls,1,6.92
+2025-12-10,Day,BELT_TRACK,Mechanical,7,31.68
+2025-12-10,Day,E_STOP,Safety stop,3,3.67
+2025-12-10,Day,GEARBOX,Mechanical,1,22.62
+2025-12-10,Day,JAM,Package flow,26,135.78
+2025-12-10,Day,MERGE_FAULT,Electrical / controls,1,10.6
+2025-12-10,Day,MINOR_STOP,Mechanical,1,2.53
+2025-12-10,Day,PHOTO_EYE,Sensing,37,90.07
+2025-12-10,Day,SCANNER,Sensing,2,10.82
+2025-12-10,Night,BELT_TRACK,Mechanical,6,46.78
+2025-12-10,Night,E_STOP,Safety stop,2,9.27
+2025-12-10,Night,JAM,Package flow,24,174.45
+2025-12-10,Night,MERGE_FAULT,Electrical / controls,2,11.72
+2025-12-10,Night,MINOR_STOP,Mechanical,1,4.27
+2025-12-10,Night,PHOTO_EYE,Sensing,38,126.3
+2025-12-10,Night,SCANNER,Sensing,6,36.2
+2025-12-10,Night,UNKNOWN,Unknown,1,4.07
+2025-12-10,Night,VFD_FAULT,Electrical / controls,2,82.57
+2025-12-10,Preload,BELT_TRACK,Mechanical,5,75.7
+2025-12-10,Preload,E_STOP,Safety stop,2,9.57
+2025-12-10,Preload,JAM,Package flow,26,151.45
+2025-12-10,Preload,MERGE_FAULT,Electrical / controls,1,10.03
+2025-12-10,Preload,MINOR_STOP,Mechanical,3,8.37
+2025-12-10,Preload,PHOTO_EYE,Sensing,54,162.38
+2025-12-10,Preload,SCANNER,Sensing,3,16.28
+2025-12-10,Preload,UNKNOWN,Unknown,2,5.83
+2025-12-10,Preload,VFD_FAULT,Electrical / controls,1,30.98
+2025-12-10,Twilight,BELT_TRACK,Mechanical,9,73.8
+2025-12-10,Twilight,GEARBOX,Mechanical,1,63.98
+2025-12-10,Twilight,JAM,Package flow,25,119.85
+2025-12-10,Twilight,MERGE_FAULT,Electrical / controls,4,30.48
+2025-12-10,Twilight,PHOTO_EYE,Sensing,38,123.05
+2025-12-10,Twilight,SCANNER,Sensing,1,15.32
+2025-12-10,Twilight,UNKNOWN,Unknown,2,7.22
+2025-12-10,Twilight,VFD_FAULT,Electrical / controls,1,77.48
+2025-12-11,Day,BELT_TRACK,Mechanical,5,18.77
+2025-12-11,Day,E_STOP,Safety stop,1,3.58
+2025-12-11,Day,JAM,Package flow,21,95.47
+2025-12-11,Day,MERGE_FAULT,Electrical / controls,1,8.88
+2025-12-11,Day,MINOR_STOP,Mechanical,3,11.07
+2025-12-11,Day,PHOTO_EYE,Sensing,38,91.95
+2025-12-11,Day,SCANNER,Sensing,2,9.12
+2025-12-11,Day,UNKNOWN,Unknown,1,5.72
+2025-12-11,Night,BELT_TRACK,Mechanical,6,63.38
+2025-12-11,Night,E_STOP,Safety stop,2,6.92
+2025-12-11,Night,GEARBOX,Mechanical,3,119.78
+2025-12-11,Night,JAM,Package flow,23,133.85
+2025-12-11,Night,PHOTO_EYE,Sensing,21,72.95
+2025-12-11,Night,SCANNER,Sensing,4,20.85
+2025-12-11,Night,UNKNOWN,Unknown,1,6.7
+2025-12-11,Preload,BELT_TRACK,Mechanical,3,24.87
+2025-12-11,Preload,E_STOP,Safety stop,2,9.22
+2025-12-11,Preload,JAM,Package flow,26,203.8
+2025-12-11,Preload,MERGE_FAULT,Electrical / controls,2,31.22
+2025-12-11,Preload,MINOR_STOP,Mechanical,1,2.48
+2025-12-11,Preload,PHOTO_EYE,Sensing,31,82.68
+2025-12-11,Twilight,BELT_TRACK,Mechanical,5,27.38
+2025-12-11,Twilight,E_STOP,Safety stop,2,14.52
+2025-12-11,Twilight,JAM,Package flow,22,126.42
+2025-12-11,Twilight,MERGE_FAULT,Electrical / controls,4,21.85
+2025-12-11,Twilight,MINOR_STOP,Mechanical,2,6.05
+2025-12-11,Twilight,PHOTO_EYE,Sensing,29,79.03
+2025-12-11,Twilight,SCANNER,Sensing,7,39.95
+2025-12-11,Twilight,VFD_FAULT,Electrical / controls,1,16.8
+2025-12-12,Day,BELT_TRACK,Mechanical,8,60.63
+2025-12-12,Day,E_STOP,Safety stop,1,2.72
+2025-12-12,Day,JAM,Package flow,33,187.92
+2025-12-12,Day,MERGE_FAULT,Electrical / controls,1,1.35
+2025-12-12,Day,MINOR_STOP,Mechanical,2,4.6
+2025-12-12,Day,PHOTO_EYE,Sensing,31,81.3
+2025-12-12,Day,UNKNOWN,Unknown,1,6.78
+2025-12-12,Day,VFD_FAULT,Electrical / controls,3,62.23
+2025-12-12,Night,BELT_TRACK,Mechanical,12,121.65
+2025-12-12,Night,E_STOP,Safety stop,1,3.65
+2025-12-12,Night,JAM,Package flow,21,122.0
+2025-12-12,Night,MERGE_FAULT,Electrical / controls,2,16.28
+2025-12-12,Night,PHOTO_EYE,Sensing,34,103.6
+2025-12-12,Night,SCANNER,Sensing,2,8.63
+2025-12-12,Night,VFD_FAULT,Electrical / controls,1,13.07
+2025-12-12,Preload,BELT_TRACK,Mechanical,6,49.0
+2025-12-12,Preload,E_STOP,Safety stop,2,6.97
+2025-12-12,Preload,JAM,Package flow,23,156.6
+2025-12-12,Preload,MERGE_FAULT,Electrical / controls,2,14.88
+2025-12-12,Preload,MINOR_STOP,Mechanical,1,8.92
+2025-12-12,Preload,PHOTO_EYE,Sensing,44,116.43
+2025-12-12,Preload,SCANNER,Sensing,6,77.4
+2025-12-12,Preload,UNKNOWN,Unknown,1,1.1
+2025-12-12,Preload,VFD_FAULT,Electrical / controls,3,172.68
+2025-12-12,Twilight,BELT_TRACK,Mechanical,5,56.4
+2025-12-12,Twilight,E_STOP,Safety stop,3,10.1
+2025-12-12,Twilight,GEARBOX,Mechanical,1,37.67
+2025-12-12,Twilight,JAM,Package flow,21,123.9
+2025-12-12,Twilight,MERGE_FAULT,Electrical / controls,5,38.73
+2025-12-12,Twilight,PHOTO_EYE,Sensing,32,99.98
+2025-12-12,Twilight,SCANNER,Sensing,1,5.7
+2025-12-12,Twilight,VFD_FAULT,Electrical / controls,2,53.53
+2025-12-13,Day,BELT_TRACK,Mechanical,7,52.1
+2025-12-13,Day,E_STOP,Safety stop,2,5.32
+2025-12-13,Day,JAM,Package flow,18,72.53
+2025-12-13,Day,MERGE_FAULT,Electrical / controls,1,22.2
+2025-12-13,Day,MINOR_STOP,Mechanical,1,4.5
+2025-12-13,Day,PHOTO_EYE,Sensing,24,49.83
+2025-12-13,Day,SCANNER,Sensing,5,18.05
+2025-12-13,Day,VFD_FAULT,Electrical / controls,1,13.72
+2025-12-13,Night,BELT_TRACK,Mechanical,6,68.65
+2025-12-13,Night,E_STOP,Safety stop,4,15.78
+2025-12-13,Night,JAM,Package flow,19,174.52
+2025-12-13,Night,MERGE_FAULT,Electrical / controls,2,9.5
+2025-12-13,Night,MINOR_STOP,Mechanical,2,20.47
+2025-12-13,Night,PHOTO_EYE,Sensing,27,87.9
+2025-12-13,Night,SCANNER,Sensing,1,7.65
+2025-12-13,Night,UNKNOWN,Unknown,1,6.05
+2025-12-13,Night,VFD_FAULT,Electrical / controls,3,54.72
+2025-12-13,Preload,BELT_TRACK,Mechanical,5,31.45
+2025-12-13,Preload,E_STOP,Safety stop,1,2.65
+2025-12-13,Preload,JAM,Package flow,19,110.28
+2025-12-13,Preload,MERGE_FAULT,Electrical / controls,3,18.65
+2025-12-13,Preload,PHOTO_EYE,Sensing,24,70.37
+2025-12-13,Preload,SCANNER,Sensing,4,17.33
+2025-12-13,Preload,UNKNOWN,Unknown,1,3.55
+2025-12-13,Twilight,BELT_TRACK,Mechanical,3,24.85
+2025-12-13,Twilight,E_STOP,Safety stop,3,9.13
+2025-12-13,Twilight,JAM,Package flow,18,110.88
+2025-12-13,Twilight,MERGE_FAULT,Electrical / controls,3,38.2
+2025-12-13,Twilight,MINOR_STOP,Mechanical,1,1.9
+2025-12-13,Twilight,PHOTO_EYE,Sensing,25,75.12
+2025-12-13,Twilight,SCANNER,Sensing,3,16.78
+2025-12-13,Twilight,UNKNOWN,Unknown,1,2.47
+2025-12-13,Twilight,VFD_FAULT,Electrical / controls,1,13.17
+2025-12-14,Day,BELT_TRACK,Mechanical,4,45.42
+2025-12-14,Day,E_STOP,Safety stop,1,8.9
+2025-12-14,Day,JAM,Package flow,18,78.32
+2025-12-14,Day,MERGE_FAULT,Electrical / controls,4,28.52
+2025-12-14,Day,MINOR_STOP,Mechanical,1,9.38
+2025-12-14,Day,PHOTO_EYE,Sensing,74,197.53
+2025-12-14,Day,SCANNER,Sensing,3,17.45
+2025-12-14,Day,VFD_FAULT,Electrical / controls,3,31.38
+2025-12-14,Night,BELT_TRACK,Mechanical,4,57.23
+2025-12-14,Night,E_STOP,Safety stop,7,38.23
+2025-12-14,Night,GEARBOX,Mechanical,2,55.32
+2025-12-14,Night,JAM,Package flow,14,84.35
+2025-12-14,Night,MERGE_FAULT,Electrical / controls,4,30.8
+2025-12-14,Night,PHOTO_EYE,Sensing,64,223.08
+2025-12-14,Night,SCANNER,Sensing,2,7.1
+2025-12-14,Night,UNKNOWN,Unknown,1,6.72
+2025-12-14,Preload,BELT_TRACK,Mechanical,3,38.52
+2025-12-14,Preload,JAM,Package flow,15,112.37
+2025-12-14,Preload,MINOR_STOP,Mechanical,1,1.03
+2025-12-14,Preload,PHOTO_EYE,Sensing,54,158.93
+2025-12-14,Preload,UNKNOWN,Unknown,1,3.93
+2025-12-14,Preload,VFD_FAULT,Electrical / controls,1,7.6
+2025-12-14,Twilight,BELT_TRACK,Mechanical,5,64.22
+2025-12-14,Twilight,E_STOP,Safety stop,5,26.08
+2025-12-14,Twilight,GEARBOX,Mechanical,1,13.78
+2025-12-14,Twilight,JAM,Package flow,12,91.37
+2025-12-14,Twilight,MERGE_FAULT,Electrical / controls,6,56.68
+2025-12-14,Twilight,MINOR_STOP,Mechanical,2,8.43
+2025-12-14,Twilight,PHOTO_EYE,Sensing,73,237.05
+2025-12-14,Twilight,SCANNER,Sensing,2,19.98
+2025-12-14,Twilight,VFD_FAULT,Electrical / controls,2,34.05
+2025-12-15,Day,BELT_TRACK,Mechanical,2,21.53
+2025-12-15,Day,E_STOP,Safety stop,5,9.3
+2025-12-15,Day,JAM,Package flow,20,82.07
+2025-12-15,Day,MERGE_FAULT,Electrical / controls,4,31.02
+2025-12-15,Day,MINOR_STOP,Mechanical,2,12.5
+2025-12-15,Day,PHOTO_EYE,Sensing,25,69.9
+2025-12-15,Day,SCANNER,Sensing,3,17.65
+2025-12-15,Day,VFD_FAULT,Electrical / controls,1,4.18
+2025-12-15,Night,BELT_TRACK,Mechanical,3,62.07
+2025-12-15,Night,E_STOP,Safety stop,2,6.68
+2025-12-15,Night,JAM,Package flow,25,211.18
+2025-12-15,Night,MERGE_FAULT,Electrical / controls,3,52.55
+2025-12-15,Night,MINOR_STOP,Mechanical,1,8.17
+2025-12-15,Night,PHOTO_EYE,Sensing,20,95.2
+2025-12-15,Night,SCANNER,Sensing,3,26.55
+2025-12-15,Night,UNKNOWN,Unknown,1,11.0
+2025-12-15,Night,VFD_FAULT,Electrical / controls,3,83.53
+2025-12-15,Preload,BELT_TRACK,Mechanical,7,45.28
+2025-12-15,Preload,E_STOP,Safety stop,1,4.75
+2025-12-15,Preload,GEARBOX,Mechanical,1,35.93
+2025-12-15,Preload,JAM,Package flow,23,124.87
+2025-12-15,Preload,MERGE_FAULT,Electrical / controls,2,11.45
+2025-12-15,Preload,MINOR_STOP,Mechanical,1,2.47
+2025-12-15,Preload,PHOTO_EYE,Sensing,22,51.9
+2025-12-15,Preload,SCANNER,Sensing,9,46.22
+2025-12-15,Preload,VFD_FAULT,Electrical / controls,3,58.42
+2025-12-15,Twilight,BELT_TRACK,Mechanical,3,31.83
+2025-12-15,Twilight,E_STOP,Safety stop,2,6.77
+2025-12-15,Twilight,JAM,Package flow,27,155.88
+2025-12-15,Twilight,MERGE_FAULT,Electrical / controls,1,2.88
+2025-12-15,Twilight,MINOR_STOP,Mechanical,2,11.47
+2025-12-15,Twilight,PHOTO_EYE,Sensing,32,104.32
+2025-12-15,Twilight,SCANNER,Sensing,2,7.87
+2025-12-15,Twilight,UNKNOWN,Unknown,2,2.37
+2025-12-15,Twilight,VFD_FAULT,Electrical / controls,2,30.48
+2025-12-16,Day,BELT_TRACK,Mechanical,7,58.85
+2025-12-16,Day,E_STOP,Safety stop,5,11.38
+2025-12-16,Day,JAM,Package flow,30,160.73
+2025-12-16,Day,MERGE_FAULT,Electrical / controls,1,14.02
+2025-12-16,Day,MINOR_STOP,Mechanical,2,10.18
+2025-12-16,Day,PHOTO_EYE,Sensing,23,54.73
+2025-12-16,Day,SCANNER,Sensing,2,9.1
+2025-12-16,Day,UNKNOWN,Unknown,1,6.88
+2025-12-16,Night,BELT_TRACK,Mechanical,4,32.4
+2025-12-16,Night,E_STOP,Safety stop,1,2.37
+2025-12-16,Night,GEARBOX,Mechanical,1,100.33
+2025-12-16,Night,JAM,Package flow,20,160.93
+2025-12-16,Night,MERGE_FAULT,Electrical / controls,1,5.4
+2025-12-16,Night,MINOR_STOP,Mechanical,3,11.05
+2025-12-16,Night,PHOTO_EYE,Sensing,27,102.0
+2025-12-16,Night,SCANNER,Sensing,3,19.93
+2025-12-16,Night,UNKNOWN,Unknown,1,4.83
+2025-12-16,Night,VFD_FAULT,Electrical / controls,1,26.72
+2025-12-16,Preload,BELT_TRACK,Mechanical,7,61.65
+2025-12-16,Preload,E_STOP,Safety stop,4,22.15
+2025-12-16,Preload,JAM,Package flow,22,131.2
+2025-12-16,Preload,MERGE_FAULT,Electrical / controls,4,24.48
+2025-12-16,Preload,MINOR_STOP,Mechanical,3,27.23
+2025-12-16,Preload,PHOTO_EYE,Sensing,26,82.88
+2025-12-16,Preload,SCANNER,Sensing,5,28.23
+2025-12-16,Preload,VFD_FAULT,Electrical / controls,1,9.05
+2025-12-16,Twilight,BELT_TRACK,Mechanical,2,9.77
+2025-12-16,Twilight,E_STOP,Safety stop,2,3.97
+2025-12-16,Twilight,JAM,Package flow,28,173.85
+2025-12-16,Twilight,MERGE_FAULT,Electrical / controls,3,30.4
+2025-12-16,Twilight,MINOR_STOP,Mechanical,4,18.27
+2025-12-16,Twilight,PHOTO_EYE,Sensing,25,84.2
+2025-12-16,Twilight,SCANNER,Sensing,3,14.5
+2025-12-16,Twilight,UNKNOWN,Unknown,1,1.9
+2025-12-17,Day,BELT_TRACK,Mechanical,3,19.93
+2025-12-17,Day,E_STOP,Safety stop,1,4.42
+2025-12-17,Day,GEARBOX,Mechanical,1,31.93
+2025-12-17,Day,JAM,Package flow,18,113.4
+2025-12-17,Day,MINOR_STOP,Mechanical,3,11.1
+2025-12-17,Day,PHOTO_EYE,Sensing,32,85.73
+2025-12-17,Day,SCANNER,Sensing,2,9.72
+2025-12-17,Day,VFD_FAULT,Electrical / controls,1,11.38
+2025-12-17,Night,BELT_TRACK,Mechanical,6,54.98
+2025-12-17,Night,E_STOP,Safety stop,1,3.55
+2025-12-17,Night,JAM,Package flow,22,171.12
+2025-12-17,Night,MERGE_FAULT,Electrical / controls,1,5.03
+2025-12-17,Night,PHOTO_EYE,Sensing,35,125.83
+2025-12-17,Night,SCANNER,Sensing,1,4.4
+2025-12-17,Night,VFD_FAULT,Electrical / controls,1,41.55
+2025-12-17,Preload,BELT_TRACK,Mechanical,7,42.02
+2025-12-17,Preload,E_STOP,Safety stop,5,21.63
+2025-12-17,Preload,JAM,Package flow,25,153.83
+2025-12-17,Preload,MERGE_FAULT,Electrical / controls,3,14.33
+2025-12-17,Preload,MINOR_STOP,Mechanical,4,13.7
+2025-12-17,Preload,PHOTO_EYE,Sensing,28,72.52
+2025-12-17,Preload,SCANNER,Sensing,5,36.15
+2025-12-17,Preload,VFD_FAULT,Electrical / controls,3,101.72
+2025-12-17,Twilight,BELT_TRACK,Mechanical,7,106.83
+2025-12-17,Twilight,E_STOP,Safety stop,5,16.37
+2025-12-17,Twilight,JAM,Package flow,20,106.82
+2025-12-17,Twilight,MERGE_FAULT,Electrical / controls,2,7.57
+2025-12-17,Twilight,MINOR_STOP,Mechanical,1,2.38
+2025-12-17,Twilight,PHOTO_EYE,Sensing,25,81.47
+2025-12-17,Twilight,SCANNER,Sensing,4,22.7
+2025-12-17,Twilight,UNKNOWN,Unknown,3,21.7
+2025-12-17,Twilight,VFD_FAULT,Electrical / controls,1,6.72
+2025-12-18,Day,BELT_TRACK,Mechanical,7,78.48
+2025-12-18,Day,E_STOP,Safety stop,2,6.25
+2025-12-18,Day,GEARBOX,Mechanical,1,49.83
+2025-12-18,Day,JAM,Package flow,38,184.57
+2025-12-18,Day,MERGE_FAULT,Electrical / controls,1,9.3
+2025-12-18,Day,MINOR_STOP,Mechanical,1,0.92
+2025-12-18,Day,PHOTO_EYE,Sensing,19,49.9
+2025-12-18,Day,SCANNER,Sensing,4,14.65
+2025-12-18,Day,VFD_FAULT,Electrical / controls,1,16.35
+2025-12-18,Night,BELT_TRACK,Mechanical,4,37.65
+2025-12-18,Night,E_STOP,Safety stop,4,14.8
+2025-12-18,Night,GEARBOX,Mechanical,2,71.32
+2025-12-18,Night,JAM,Package flow,33,285.52
+2025-12-18,Night,MERGE_FAULT,Electrical / controls,2,30.07
+2025-12-18,Night,MINOR_STOP,Mechanical,3,14.02
+2025-12-18,Night,PHOTO_EYE,Sensing,31,87.63
+2025-12-18,Night,SCANNER,Sensing,2,12.43
+2025-12-18,Night,VFD_FAULT,Electrical / controls,2,42.75
+2025-12-18,Preload,BELT_TRACK,Mechanical,3,22.32
+2025-12-18,Preload,E_STOP,Safety stop,2,7.75
+2025-12-18,Preload,JAM,Package flow,25,136.98
+2025-12-18,Preload,MERGE_FAULT,Electrical / controls,1,9.33
+2025-12-18,Preload,MINOR_STOP,Mechanical,4,19.57
+2025-12-18,Preload,PHOTO_EYE,Sensing,25,83.82
+2025-12-18,Preload,SCANNER,Sensing,4,19.62
+2025-12-18,Preload,UNKNOWN,Unknown,2,13.8
+2025-12-18,Preload,VFD_FAULT,Electrical / controls,2,119.97
+2025-12-18,Twilight,BELT_TRACK,Mechanical,5,46.27
+2025-12-18,Twilight,JAM,Package flow,24,151.8
+2025-12-18,Twilight,MERGE_FAULT,Electrical / controls,2,9.48
+2025-12-18,Twilight,PHOTO_EYE,Sensing,25,88.37
+2025-12-18,Twilight,SCANNER,Sensing,3,18.3
+2025-12-18,Twilight,UNKNOWN,Unknown,2,23.97
+2025-12-19,Day,BELT_TRACK,Mechanical,7,60.88
+2025-12-19,Day,GEARBOX,Mechanical,1,41.82
+2025-12-19,Day,JAM,Package flow,23,107.5
+2025-12-19,Day,MERGE_FAULT,Electrical / controls,1,15.3
+2025-12-19,Day,MINOR_STOP,Mechanical,1,4.08
+2025-12-19,Day,PHOTO_EYE,Sensing,24,78.15
+2025-12-19,Day,VFD_FAULT,Electrical / controls,1,25.13
+2025-12-19,Night,BELT_TRACK,Mechanical,6,39.9
+2025-12-19,Night,E_STOP,Safety stop,3,10.87
+2025-12-19,Night,JAM,Package flow,10,75.3
+2025-12-19,Night,MERGE_FAULT,Electrical / controls,5,49.95
+2025-12-19,Night,MINOR_STOP,Mechanical,3,12.82
+2025-12-19,Night,PHOTO_EYE,Sensing,22,64.37
+2025-12-19,Night,SCANNER,Sensing,1,1.87
+2025-12-19,Night,UNKNOWN,Unknown,1,6.08
+2025-12-19,Night,VFD_FAULT,Electrical / controls,1,14.0
+2025-12-19,Preload,BELT_TRACK,Mechanical,5,25.83
+2025-12-19,Preload,E_STOP,Safety stop,1,1.12
+2025-12-19,Preload,JAM,Package flow,24,148.23
+2025-12-19,Preload,MERGE_FAULT,Electrical / controls,4,31.58
+2025-12-19,Preload,PHOTO_EYE,Sensing,24,61.12
+2025-12-19,Preload,SCANNER,Sensing,4,13.6
+2025-12-19,Preload,UNKNOWN,Unknown,1,6.25
+2025-12-19,Preload,VFD_FAULT,Electrical / controls,1,20.22
+2025-12-19,Twilight,BELT_TRACK,Mechanical,4,44.4
+2025-12-19,Twilight,JAM,Package flow,18,85.72
+2025-12-19,Twilight,MERGE_FAULT,Electrical / controls,2,14.13
+2025-12-19,Twilight,MINOR_STOP,Mechanical,1,4.93
+2025-12-19,Twilight,PHOTO_EYE,Sensing,18,48.48
+2025-12-19,Twilight,UNKNOWN,Unknown,2,12.52
+2025-12-19,Twilight,VFD_FAULT,Electrical / controls,1,39.57
+2025-12-20,Day,BELT_TRACK,Mechanical,1,2.38
+2025-12-20,Day,E_STOP,Safety stop,1,4.6
+2025-12-20,Day,JAM,Package flow,11,70.83
+2025-12-20,Day,MERGE_FAULT,Electrical / controls,2,13.02
+2025-12-20,Day,MINOR_STOP,Mechanical,1,2.47
+2025-12-20,Day,PHOTO_EYE,Sensing,40,118.93
+2025-12-20,Day,SCANNER,Sensing,1,4.07
+2025-12-20,Day,UNKNOWN,Unknown,1,3.4
+2025-12-20,Night,BELT_TRACK,Mechanical,6,63.03
+2025-12-20,Night,JAM,Package flow,21,162.92
+2025-12-20,Night,MERGE_FAULT,Electrical / controls,1,7.45
+2025-12-20,Night,MINOR_STOP,Mechanical,2,6.37
+2025-12-20,Night,PHOTO_EYE,Sensing,37,132.0
+2025-12-20,Night,SCANNER,Sensing,6,53.1
+2025-12-20,Night,UNKNOWN,Unknown,1,2.23
+2025-12-20,Preload,BELT_TRACK,Mechanical,1,23.55
+2025-12-20,Preload,E_STOP,Safety stop,1,7.58
+2025-12-20,Preload,JAM,Package flow,20,84.63
+2025-12-20,Preload,MERGE_FAULT,Electrical / controls,5,27.87
+2025-12-20,Preload,MINOR_STOP,Mechanical,3,11.03
+2025-12-20,Preload,PHOTO_EYE,Sensing,37,97.92
+2025-12-20,Preload,SCANNER,Sensing,1,1.75
+2025-12-20,Twilight,BELT_TRACK,Mechanical,1,10.12
+2025-12-20,Twilight,E_STOP,Safety stop,1,1.77
+2025-12-20,Twilight,GEARBOX,Mechanical,1,26.8
+2025-12-20,Twilight,JAM,Package flow,18,98.9
+2025-12-20,Twilight,PHOTO_EYE,Sensing,26,91.75
+2025-12-20,Twilight,SCANNER,Sensing,3,13.3
+2025-12-20,Twilight,UNKNOWN,Unknown,1,2.37
+2025-12-21,Day,BELT_TRACK,Mechanical,5,42.02
+2025-12-21,Day,JAM,Package flow,15,72.08
+2025-12-21,Day,MERGE_FAULT,Electrical / controls,4,29.37
+2025-12-21,Day,MINOR_STOP,Mechanical,1,1.95
+2025-12-21,Day,PHOTO_EYE,Sensing,36,95.17
+2025-12-21,Day,SCANNER,Sensing,3,12.35
+2025-12-21,Day,UNKNOWN,Unknown,2,1.98
+2025-12-21,Night,BELT_TRACK,Mechanical,3,44.4
+2025-12-21,Night,E_STOP,Safety stop,6,32.1
+2025-12-21,Night,JAM,Package flow,16,109.42
+2025-12-21,Night,MERGE_FAULT,Electrical / controls,2,15.63
+2025-12-21,Night,MINOR_STOP,Mechanical,1,2.88
+2025-12-21,Night,PHOTO_EYE,Sensing,37,123.17
+2025-12-21,Night,SCANNER,Sensing,2,9.93
+2025-12-21,Night,UNKNOWN,Unknown,1,4.27
+2025-12-21,Night,VFD_FAULT,Electrical / controls,2,63.18
+2025-12-21,Preload,E_STOP,Safety stop,3,7.45
+2025-12-21,Preload,JAM,Package flow,13,95.52
+2025-12-21,Preload,MERGE_FAULT,Electrical / controls,3,12.35
+2025-12-21,Preload,MINOR_STOP,Mechanical,1,1.95
+2025-12-21,Preload,PHOTO_EYE,Sensing,23,66.28
+2025-12-21,Preload,SCANNER,Sensing,3,20.32
+2025-12-21,Preload,VFD_FAULT,Electrical / controls,3,41.42
+2025-12-21,Twilight,BELT_TRACK,Mechanical,8,62.67
+2025-12-21,Twilight,E_STOP,Safety stop,4,14.15
+2025-12-21,Twilight,JAM,Package flow,17,96.7
+2025-12-21,Twilight,MERGE_FAULT,Electrical / controls,1,3.1
+2025-12-21,Twilight,MINOR_STOP,Mechanical,3,14.82
+2025-12-21,Twilight,PHOTO_EYE,Sensing,42,135.12
+2025-12-21,Twilight,SCANNER,Sensing,4,17.5
+2025-12-21,Twilight,VFD_FAULT,Electrical / controls,1,20.77
+2025-12-22,Day,BELT_TRACK,Mechanical,6,84.68
+2025-12-22,Day,E_STOP,Safety stop,5,21.27
+2025-12-22,Day,GEARBOX,Mechanical,1,19.02
+2025-12-22,Day,JAM,Package flow,23,127.55
+2025-12-22,Day,MERGE_FAULT,Electrical / controls,4,32.47
+2025-12-22,Day,MINOR_STOP,Mechanical,1,4.58
+2025-12-22,Day,PHOTO_EYE,Sensing,36,111.42
+2025-12-22,Day,SCANNER,Sensing,5,31.58
+2025-12-22,Day,VFD_FAULT,Electrical / controls,3,35.57
+2025-12-22,Night,E_STOP,Safety stop,1,5.15
+2025-12-22,Night,JAM,Package flow,28,209.17
+2025-12-22,Night,MINOR_STOP,Mechanical,3,15.4
+2025-12-22,Night,PHOTO_EYE,Sensing,24,90.02
+2025-12-22,Night,SCANNER,Sensing,1,24.23
+2025-12-22,Night,VFD_FAULT,Electrical / controls,1,16.4
+2025-12-22,Preload,BELT_TRACK,Mechanical,3,14.47
+2025-12-22,Preload,E_STOP,Safety stop,1,9.45
+2025-12-22,Preload,JAM,Package flow,26,147.32
+2025-12-22,Preload,MERGE_FAULT,Electrical / controls,4,26.9
+2025-12-22,Preload,MINOR_STOP,Mechanical,2,16.55
+2025-12-22,Preload,PHOTO_EYE,Sensing,34,101.52
+2025-12-22,Preload,SCANNER,Sensing,6,41.28
+2025-12-22,Twilight,BELT_TRACK,Mechanical,1,9.72
+2025-12-22,Twilight,E_STOP,Safety stop,1,2.32
+2025-12-22,Twilight,JAM,Package flow,31,199.67
+2025-12-22,Twilight,MINOR_STOP,Mechanical,2,6.07
+2025-12-22,Twilight,PHOTO_EYE,Sensing,25,84.23
+2025-12-22,Twilight,SCANNER,Sensing,4,19.83
+2025-12-22,Twilight,UNKNOWN,Unknown,1,8.45
+2025-12-22,Twilight,VFD_FAULT,Electrical / controls,3,93.27
+2025-12-23,Day,BELT_TRACK,Mechanical,5,32.75
+2025-12-23,Day,JAM,Package flow,29,113.63
+2025-12-23,Day,MERGE_FAULT,Electrical / controls,1,4.98
+2025-12-23,Day,MINOR_STOP,Mechanical,2,5.83
+2025-12-23,Day,PHOTO_EYE,Sensing,26,57.67
+2025-12-23,Day,SCANNER,Sensing,3,20.8
+2025-12-23,Day,UNKNOWN,Unknown,3,8.52
+2025-12-23,Day,VFD_FAULT,Electrical / controls,1,14.2
+2025-12-23,Night,BELT_TRACK,Mechanical,5,52.63
+2025-12-23,Night,E_STOP,Safety stop,4,11.58
+2025-12-23,Night,JAM,Package flow,26,174.88
+2025-12-23,Night,MERGE_FAULT,Electrical / controls,1,24.12
+2025-12-23,Night,MINOR_STOP,Mechanical,3,16.35
+2025-12-23,Night,PHOTO_EYE,Sensing,38,148.02
+2025-12-23,Night,VFD_FAULT,Electrical / controls,2,26.73
+2025-12-23,Preload,BELT_TRACK,Mechanical,4,30.28
+2025-12-23,Preload,E_STOP,Safety stop,4,13.2
+2025-12-23,Preload,JAM,Package flow,20,98.33
+2025-12-23,Preload,MERGE_FAULT,Electrical / controls,4,23.12
+2025-12-23,Preload,MINOR_STOP,Mechanical,1,2.85
+2025-12-23,Preload,PHOTO_EYE,Sensing,30,72.52
+2025-12-23,Preload,SCANNER,Sensing,8,54.13
+2025-12-23,Preload,UNKNOWN,Unknown,1,2.3
+2025-12-23,Preload,VFD_FAULT,Electrical / controls,1,15.52
+2025-12-23,Twilight,BELT_TRACK,Mechanical,5,45.88
+2025-12-23,Twilight,GEARBOX,Mechanical,1,11.48
+2025-12-23,Twilight,JAM,Package flow,21,142.22
+2025-12-23,Twilight,MINOR_STOP,Mechanical,2,7.18
+2025-12-23,Twilight,PHOTO_EYE,Sensing,30,104.5
+2025-12-23,Twilight,SCANNER,Sensing,5,23.02
+2025-12-23,Twilight,VFD_FAULT,Electrical / controls,1,41.02
+2025-12-24,Day,BELT_TRACK,Mechanical,2,18.78
+2025-12-24,Day,E_STOP,Safety stop,2,6.72
+2025-12-24,Day,JAM,Package flow,12,80.05
+2025-12-24,Day,MERGE_FAULT,Electrical / controls,1,1.62
+2025-12-24,Day,MINOR_STOP,Mechanical,1,4.53
+2025-12-24,Day,PHOTO_EYE,Sensing,34,59.3
+2025-12-24,Day,SCANNER,Sensing,1,2.58
+2025-12-24,Day,UNKNOWN,Unknown,3,35.43
+2025-12-24,Day,VFD_FAULT,Electrical / controls,3,49.87
+2025-12-24,Night,BELT_TRACK,Mechanical,4,56.33
+2025-12-24,Night,E_STOP,Safety stop,2,10.82
+2025-12-24,Night,GEARBOX,Mechanical,2,135.08
+2025-12-24,Night,JAM,Package flow,22,162.23
+2025-12-24,Night,PHOTO_EYE,Sensing,22,84.33
+2025-12-24,Night,SCANNER,Sensing,1,1.88
+2025-12-24,Night,UNKNOWN,Unknown,2,4.47
+2025-12-24,Night,VFD_FAULT,Electrical / controls,3,66.93
+2025-12-24,Preload,BELT_TRACK,Mechanical,5,54.57
+2025-12-24,Preload,E_STOP,Safety stop,1,1.25
+2025-12-24,Preload,JAM,Package flow,11,87.62
+2025-12-24,Preload,MERGE_FAULT,Electrical / controls,4,30.07
+2025-12-24,Preload,MINOR_STOP,Mechanical,2,6.68
+2025-12-24,Preload,PHOTO_EYE,Sensing,41,135.73
+2025-12-24,Preload,VFD_FAULT,Electrical / controls,1,11.6
+2025-12-24,Twilight,BELT_TRACK,Mechanical,1,8.87
+2025-12-24,Twilight,E_STOP,Safety stop,1,1.95
+2025-12-24,Twilight,GEARBOX,Mechanical,3,90.57
+2025-12-24,Twilight,JAM,Package flow,20,125.35
+2025-12-24,Twilight,MERGE_FAULT,Electrical / controls,4,19.38
+2025-12-24,Twilight,MINOR_STOP,Mechanical,4,19.32
+2025-12-24,Twilight,PHOTO_EYE,Sensing,26,81.18
+2025-12-24,Twilight,SCANNER,Sensing,2,5.48
+2025-12-24,Twilight,UNKNOWN,Unknown,2,8.75
+2025-12-25,Day,BELT_TRACK,Mechanical,2,11.33
+2025-12-25,Day,E_STOP,Safety stop,4,14.13
+2025-12-25,Day,JAM,Package flow,8,29.95
+2025-12-25,Day,MERGE_FAULT,Electrical / controls,4,17.75
+2025-12-25,Day,MINOR_STOP,Mechanical,2,10.55
+2025-12-25,Day,PHOTO_EYE,Sensing,25,49.78
+2025-12-25,Day,SCANNER,Sensing,2,4.15
+2025-12-25,Day,UNKNOWN,Unknown,1,0.6
+2025-12-25,Day,VFD_FAULT,Electrical / controls,2,16.28
+2025-12-25,Night,BELT_TRACK,Mechanical,4,41.58
+2025-12-25,Night,E_STOP,Safety stop,3,12.52
+2025-12-25,Night,JAM,Package flow,17,106.23
+2025-12-25,Night,MERGE_FAULT,Electrical / controls,6,75.82
+2025-12-25,Night,MINOR_STOP,Mechanical,1,2.43
+2025-12-25,Night,PHOTO_EYE,Sensing,26,92.95
+2025-12-25,Night,SCANNER,Sensing,3,13.35
+2025-12-25,Night,UNKNOWN,Unknown,2,16.52
+2025-12-25,Night,VFD_FAULT,Electrical / controls,1,18.52
+2025-12-25,Preload,BELT_TRACK,Mechanical,3,19.82
+2025-12-25,Preload,E_STOP,Safety stop,1,4.18
+2025-12-25,Preload,JAM,Package flow,12,71.65
+2025-12-25,Preload,MERGE_FAULT,Electrical / controls,1,8.98
+2025-12-25,Preload,MINOR_STOP,Mechanical,2,9.67
+2025-12-25,Preload,PHOTO_EYE,Sensing,25,80.22
+2025-12-25,Preload,SCANNER,Sensing,3,10.1
+2025-12-25,Preload,UNKNOWN,Unknown,1,1.73
+2025-12-25,Preload,VFD_FAULT,Electrical / controls,1,29.2
+2025-12-25,Twilight,BELT_TRACK,Mechanical,2,25.55
+2025-12-25,Twilight,E_STOP,Safety stop,1,1.62
+2025-12-25,Twilight,GEARBOX,Mechanical,3,63.07
+2025-12-25,Twilight,JAM,Package flow,16,83.75
+2025-12-25,Twilight,MERGE_FAULT,Electrical / controls,2,11.78
+2025-12-25,Twilight,MINOR_STOP,Mechanical,1,1.63
+2025-12-25,Twilight,PHOTO_EYE,Sensing,26,69.58
+2025-12-25,Twilight,SCANNER,Sensing,2,22.92
+2025-12-25,Twilight,VFD_FAULT,Electrical / controls,2,59.02
+2025-12-26,Day,BELT_TRACK,Mechanical,4,31.62
+2025-12-26,Day,E_STOP,Safety stop,1,3.73
+2025-12-26,Day,JAM,Package flow,25,180.77
+2025-12-26,Day,MERGE_FAULT,Electrical / controls,1,10.03
+2025-12-26,Day,MINOR_STOP,Mechanical,1,5.38
+2025-12-26,Day,PHOTO_EYE,Sensing,40,93.9
+2025-12-26,Day,SCANNER,Sensing,4,19.57
+2025-12-26,Day,UNKNOWN,Unknown,1,1.98
+2025-12-26,Day,VFD_FAULT,Electrical / controls,1,75.22
+2025-12-26,Night,BELT_TRACK,Mechanical,2,17.12
+2025-12-26,Night,E_STOP,Safety stop,3,8.12
+2025-12-26,Night,JAM,Package flow,10,55.1
+2025-12-26,Night,MERGE_FAULT,Electrical / controls,1,2.72
+2025-12-26,Night,PHOTO_EYE,Sensing,27,101.08
+2025-12-26,Night,SCANNER,Sensing,7,45.08
+2025-12-26,Night,UNKNOWN,Unknown,1,8.58
+2025-12-26,Night,VFD_FAULT,Electrical / controls,2,20.65
+2025-12-26,Preload,BELT_TRACK,Mechanical,1,7.43
+2025-12-26,Preload,E_STOP,Safety stop,2,4.47
+2025-12-26,Preload,GEARBOX,Mechanical,1,118.38
+2025-12-26,Preload,JAM,Package flow,23,119.92
+2025-12-26,Preload,MERGE_FAULT,Electrical / controls,2,13.82
+2025-12-26,Preload,MINOR_STOP,Mechanical,3,22.42
+2025-12-26,Preload,PHOTO_EYE,Sensing,35,86.57
+2025-12-26,Preload,SCANNER,Sensing,4,17.9
+2025-12-26,Preload,UNKNOWN,Unknown,1,3.73
+2025-12-26,Preload,VFD_FAULT,Electrical / controls,1,12.05
+2025-12-26,Twilight,BELT_TRACK,Mechanical,1,5.28
+2025-12-26,Twilight,E_STOP,Safety stop,1,1.77
+2025-12-26,Twilight,JAM,Package flow,18,120.6
+2025-12-26,Twilight,MERGE_FAULT,Electrical / controls,2,9.75
+2025-12-26,Twilight,MINOR_STOP,Mechanical,1,7.13
+2025-12-26,Twilight,PHOTO_EYE,Sensing,28,93.83
+2025-12-26,Twilight,SCANNER,Sensing,7,41.03
+2025-12-26,Twilight,UNKNOWN,Unknown,1,9.82
+2025-12-27,Day,BELT_TRACK,Mechanical,2,13.43
+2025-12-27,Day,E_STOP,Safety stop,2,2.92
+2025-12-27,Day,JAM,Package flow,15,80.6
+2025-12-27,Day,MERGE_FAULT,Electrical / controls,2,6.17
+2025-12-27,Day,PHOTO_EYE,Sensing,38,87.83
+2025-12-27,Day,SCANNER,Sensing,6,31.37
+2025-12-27,Day,UNKNOWN,Unknown,3,10.55
+2025-12-27,Day,VFD_FAULT,Electrical / controls,1,16.63
+2025-12-27,Night,BELT_TRACK,Mechanical,2,23.28
+2025-12-27,Night,JAM,Package flow,23,177.07
+2025-12-27,Night,MERGE_FAULT,Electrical / controls,7,77.0
+2025-12-27,Night,MINOR_STOP,Mechanical,2,10.45
+2025-12-27,Night,PHOTO_EYE,Sensing,33,172.85
+2025-12-27,Night,SCANNER,Sensing,3,35.2
+2025-12-27,Preload,BELT_TRACK,Mechanical,3,36.53
+2025-12-27,Preload,E_STOP,Safety stop,2,15.12
+2025-12-27,Preload,GEARBOX,Mechanical,1,11.88
+2025-12-27,Preload,JAM,Package flow,18,70.17
+2025-12-27,Preload,MERGE_FAULT,Electrical / controls,3,11.88
+2025-12-27,Preload,MINOR_STOP,Mechanical,2,8.27
+2025-12-27,Preload,PHOTO_EYE,Sensing,36,103.45
+2025-12-27,Preload,SCANNER,Sensing,5,30.6
+2025-12-27,Preload,UNKNOWN,Unknown,1,1.0
+2025-12-27,Preload,VFD_FAULT,Electrical / controls,1,4.87
+2025-12-27,Twilight,BELT_TRACK,Mechanical,3,39.95
+2025-12-27,Twilight,E_STOP,Safety stop,3,5.8
+2025-12-27,Twilight,GEARBOX,Mechanical,1,20.4
+2025-12-27,Twilight,JAM,Package flow,25,146.33
+2025-12-27,Twilight,MERGE_FAULT,Electrical / controls,1,8.33
+2025-12-27,Twilight,MINOR_STOP,Mechanical,2,6.13
+2025-12-27,Twilight,PHOTO_EYE,Sensing,44,138.18
+2025-12-27,Twilight,SCANNER,Sensing,2,8.28
+2025-12-27,Twilight,UNKNOWN,Unknown,2,7.03
+2025-12-28,Day,BELT_TRACK,Mechanical,4,21.47
+2025-12-28,Day,E_STOP,Safety stop,2,3.63
+2025-12-28,Day,JAM,Package flow,12,48.07
+2025-12-28,Day,MERGE_FAULT,Electrical / controls,1,4.48
+2025-12-28,Day,MINOR_STOP,Mechanical,3,11.27
+2025-12-28,Day,PHOTO_EYE,Sensing,24,67.58
+2025-12-28,Day,SCANNER,Sensing,3,5.25
+2025-12-28,Day,UNKNOWN,Unknown,1,2.73
+2025-12-28,Night,BELT_TRACK,Mechanical,3,39.62
+2025-12-28,Night,E_STOP,Safety stop,1,4.03
+2025-12-28,Night,GEARBOX,Mechanical,1,37.2
+2025-12-28,Night,JAM,Package flow,9,62.63
+2025-12-28,Night,MERGE_FAULT,Electrical / controls,2,16.87
+2025-12-28,Night,MINOR_STOP,Mechanical,2,13.88
+2025-12-28,Night,PHOTO_EYE,Sensing,35,134.72
+2025-12-28,Night,SCANNER,Sensing,2,12.38
+2025-12-28,Night,VFD_FAULT,Electrical / controls,2,77.22
+2025-12-28,Preload,BELT_TRACK,Mechanical,3,45.97
+2025-12-28,Preload,E_STOP,Safety stop,2,6.62
+2025-12-28,Preload,JAM,Package flow,11,52.4
+2025-12-28,Preload,MINOR_STOP,Mechanical,6,30.22
+2025-12-28,Preload,PHOTO_EYE,Sensing,34,110.02
+2025-12-28,Preload,SCANNER,Sensing,1,5.6
+2025-12-28,Preload,UNKNOWN,Unknown,1,3.48
+2025-12-28,Twilight,BELT_TRACK,Mechanical,1,6.3
+2025-12-28,Twilight,JAM,Package flow,14,77.57
+2025-12-28,Twilight,MERGE_FAULT,Electrical / controls,1,4.03
+2025-12-28,Twilight,PHOTO_EYE,Sensing,35,126.22
+2025-12-28,Twilight,SCANNER,Sensing,2,6.42
+2025-12-28,Twilight,UNKNOWN,Unknown,1,0.97
+2025-12-29,Day,BELT_TRACK,Mechanical,1,7.7
+2025-12-29,Day,E_STOP,Safety stop,3,7.1
+2025-12-29,Day,JAM,Package flow,16,72.93
+2025-12-29,Day,MERGE_FAULT,Electrical / controls,2,8.97
+2025-12-29,Day,MINOR_STOP,Mechanical,1,3.38
+2025-12-29,Day,PHOTO_EYE,Sensing,33,96.98
+2025-12-29,Day,SCANNER,Sensing,3,7.45
+2025-12-29,Day,UNKNOWN,Unknown,1,0.93
+2025-12-29,Day,VFD_FAULT,Electrical / controls,3,46.98
+2025-12-29,Night,BELT_TRACK,Mechanical,2,15.43
+2025-12-29,Night,E_STOP,Safety stop,3,15.58
+2025-12-29,Night,JAM,Package flow,18,113.53
+2025-12-29,Night,MINOR_STOP,Mechanical,2,16.42
+2025-12-29,Night,PHOTO_EYE,Sensing,35,102.22
+2025-12-29,Night,SCANNER,Sensing,3,18.23
+2025-12-29,Night,UNKNOWN,Unknown,1,6.72
+2025-12-29,Night,VFD_FAULT,Electrical / controls,1,74.5
+2025-12-29,Preload,BELT_TRACK,Mechanical,7,60.83
+2025-12-29,Preload,E_STOP,Safety stop,1,7.7
+2025-12-29,Preload,JAM,Package flow,18,95.65
+2025-12-29,Preload,MERGE_FAULT,Electrical / controls,3,22.63
+2025-12-29,Preload,MINOR_STOP,Mechanical,2,14.9
+2025-12-29,Preload,PHOTO_EYE,Sensing,28,76.0
+2025-12-29,Preload,SCANNER,Sensing,2,25.17
+2025-12-29,Preload,UNKNOWN,Unknown,2,7.4
+2025-12-29,Twilight,BELT_TRACK,Mechanical,2,18.83
+2025-12-29,Twilight,E_STOP,Safety stop,1,4.97
+2025-12-29,Twilight,JAM,Package flow,19,122.73
+2025-12-29,Twilight,MERGE_FAULT,Electrical / controls,1,17.88
+2025-12-29,Twilight,MINOR_STOP,Mechanical,2,12.67
+2025-12-29,Twilight,PHOTO_EYE,Sensing,40,120.92
+2025-12-29,Twilight,SCANNER,Sensing,1,6.58
+2025-12-29,Twilight,VFD_FAULT,Electrical / controls,1,7.17
+2025-12-30,Day,BELT_TRACK,Mechanical,8,73.1
+2025-12-30,Day,E_STOP,Safety stop,1,2.38
+2025-12-30,Day,JAM,Package flow,26,138.65
+2025-12-30,Day,MERGE_FAULT,Electrical / controls,4,23.98
+2025-12-30,Day,MINOR_STOP,Mechanical,2,7.77
+2025-12-30,Day,PHOTO_EYE,Sensing,35,85.83
+2025-12-30,Day,SCANNER,Sensing,5,36.68
+2025-12-30,Day,VFD_FAULT,Electrical / controls,1,4.87
+2025-12-30,Night,BELT_TRACK,Mechanical,6,101.4
+2025-12-30,Night,E_STOP,Safety stop,1,10.62
+2025-12-30,Night,JAM,Package flow,16,118.47
+2025-12-30,Night,MERGE_FAULT,Electrical / controls,5,59.68
+2025-12-30,Night,MINOR_STOP,Mechanical,3,23.82
+2025-12-30,Night,PHOTO_EYE,Sensing,42,191.4
+2025-12-30,Night,SCANNER,Sensing,2,19.2
+2025-12-30,Night,VFD_FAULT,Electrical / controls,1,46.37
+2025-12-30,Preload,BELT_TRACK,Mechanical,10,71.4
+2025-12-30,Preload,E_STOP,Safety stop,2,9.85
+2025-12-30,Preload,JAM,Package flow,17,123.75
+2025-12-30,Preload,MERGE_FAULT,Electrical / controls,2,11.27
+2025-12-30,Preload,PHOTO_EYE,Sensing,38,118.43
+2025-12-30,Preload,SCANNER,Sensing,1,4.35
+2025-12-30,Preload,VFD_FAULT,Electrical / controls,2,53.87
+2025-12-30,Twilight,BELT_TRACK,Mechanical,6,54.75
+2025-12-30,Twilight,E_STOP,Safety stop,5,12.93
+2025-12-30,Twilight,GEARBOX,Mechanical,1,20.77
+2025-12-30,Twilight,JAM,Package flow,16,120.2
+2025-12-30,Twilight,MERGE_FAULT,Electrical / controls,1,2.97
+2025-12-30,Twilight,PHOTO_EYE,Sensing,29,86.97
+2025-12-30,Twilight,SCANNER,Sensing,1,7.22
+2025-12-30,Twilight,UNKNOWN,Unknown,2,16.22
+2025-12-30,Twilight,VFD_FAULT,Electrical / controls,2,35.42
+2025-12-31,Day,BELT_TRACK,Mechanical,3,41.87
+2025-12-31,Day,E_STOP,Safety stop,1,2.18
+2025-12-31,Day,JAM,Package flow,26,163.17
+2025-12-31,Day,MERGE_FAULT,Electrical / controls,3,22.23
+2025-12-31,Day,MINOR_STOP,Mechanical,4,12.33
+2025-12-31,Day,PHOTO_EYE,Sensing,29,75.85
+2025-12-31,Day,SCANNER,Sensing,3,15.65
+2025-12-31,Day,VFD_FAULT,Electrical / controls,2,68.67
+2025-12-31,Night,BELT_TRACK,Mechanical,3,54.13
+2025-12-31,Night,E_STOP,Safety stop,2,10.1
+2025-12-31,Night,JAM,Package flow,16,89.18
+2025-12-31,Night,MERGE_FAULT,Electrical / controls,3,15.93
+2025-12-31,Night,MINOR_STOP,Mechanical,2,13.98
+2025-12-31,Night,PHOTO_EYE,Sensing,33,143.1
+2025-12-31,Night,SCANNER,Sensing,2,12.8
+2025-12-31,Night,UNKNOWN,Unknown,1,15.37
+2025-12-31,Night,VFD_FAULT,Electrical / controls,2,56.98
+2025-12-31,Preload,BELT_TRACK,Mechanical,5,52.0
+2025-12-31,Preload,E_STOP,Safety stop,2,7.22
+2025-12-31,Preload,GEARBOX,Mechanical,1,22.38
+2025-12-31,Preload,JAM,Package flow,19,105.63
+2025-12-31,Preload,MERGE_FAULT,Electrical / controls,2,13.45
+2025-12-31,Preload,MINOR_STOP,Mechanical,5,22.97
+2025-12-31,Preload,PHOTO_EYE,Sensing,31,70.02
+2025-12-31,Preload,SCANNER,Sensing,4,34.95
+2025-12-31,Preload,VFD_FAULT,Electrical / controls,2,26.38
+2025-12-31,Twilight,BELT_TRACK,Mechanical,4,27.42
+2025-12-31,Twilight,E_STOP,Safety stop,4,9.57
+2025-12-31,Twilight,JAM,Package flow,16,110.65
+2025-12-31,Twilight,MERGE_FAULT,Electrical / controls,1,10.77
+2025-12-31,Twilight,MINOR_STOP,Mechanical,2,16.35
+2025-12-31,Twilight,PHOTO_EYE,Sensing,29,95.42
+2025-12-31,Twilight,SCANNER,Sensing,2,15.28
+2025-12-31,Twilight,VFD_FAULT,Electrical / controls,1,16.03
+2026-01-01,Day,BELT_TRACK,Mechanical,4,17.07
+2026-01-01,Day,E_STOP,Safety stop,4,6.08
+2026-01-01,Day,GEARBOX,Mechanical,1,32.87
+2026-01-01,Day,JAM,Package flow,14,78.38
+2026-01-01,Day,MERGE_FAULT,Electrical / controls,2,5.17
+2026-01-01,Day,MINOR_STOP,Mechanical,4,19.47
+2026-01-01,Day,PHOTO_EYE,Sensing,25,69.15
+2026-01-01,Day,SCANNER,Sensing,7,34.7
+2026-01-01,Day,UNKNOWN,Unknown,2,10.15
+2026-01-01,Day,VFD_FAULT,Electrical / controls,1,27.28
+2026-01-01,Night,BELT_TRACK,Mechanical,2,14.15
+2026-01-01,Night,E_STOP,Safety stop,1,3.28
+2026-01-01,Night,JAM,Package flow,14,119.55
+2026-01-01,Night,MERGE_FAULT,Electrical / controls,1,23.13
+2026-01-01,Night,MINOR_STOP,Mechanical,3,22.45
+2026-01-01,Night,PHOTO_EYE,Sensing,33,118.0
+2026-01-01,Night,SCANNER,Sensing,1,11.48
+2026-01-01,Night,UNKNOWN,Unknown,2,29.9
+2026-01-01,Night,VFD_FAULT,Electrical / controls,1,18.32
+2026-01-01,Preload,BELT_TRACK,Mechanical,1,9.87
+2026-01-01,Preload,E_STOP,Safety stop,1,7.43
+2026-01-01,Preload,JAM,Package flow,8,38.78
+2026-01-01,Preload,MERGE_FAULT,Electrical / controls,2,29.12
+2026-01-01,Preload,MINOR_STOP,Mechanical,1,5.67
+2026-01-01,Preload,PHOTO_EYE,Sensing,23,69.77
+2026-01-01,Preload,SCANNER,Sensing,7,36.82
+2026-01-01,Preload,VFD_FAULT,Electrical / controls,2,89.22
+2026-01-01,Twilight,BELT_TRACK,Mechanical,1,5.05
+2026-01-01,Twilight,E_STOP,Safety stop,3,7.63
+2026-01-01,Twilight,JAM,Package flow,12,66.73
+2026-01-01,Twilight,MERGE_FAULT,Electrical / controls,1,3.73
+2026-01-01,Twilight,MINOR_STOP,Mechanical,2,12.57
+2026-01-01,Twilight,PHOTO_EYE,Sensing,24,52.28
+2026-01-01,Twilight,SCANNER,Sensing,2,14.02
+2026-01-02,Day,BELT_TRACK,Mechanical,3,25.6
+2026-01-02,Day,JAM,Package flow,19,86.8
+2026-01-02,Day,MERGE_FAULT,Electrical / controls,6,32.87
+2026-01-02,Day,MINOR_STOP,Mechanical,3,11.25
+2026-01-02,Day,PHOTO_EYE,Sensing,32,86.22
+2026-01-02,Day,SCANNER,Sensing,3,18.23
+2026-01-02,Day,VFD_FAULT,Electrical / controls,2,20.05
+2026-01-02,Night,BELT_TRACK,Mechanical,1,16.75
+2026-01-02,Night,E_STOP,Safety stop,2,12.12
+2026-01-02,Night,JAM,Package flow,12,67.32
+2026-01-02,Night,MERGE_FAULT,Electrical / controls,4,28.47
+2026-01-02,Night,MINOR_STOP,Mechanical,4,17.3
+2026-01-02,Night,PHOTO_EYE,Sensing,22,90.48
+2026-01-02,Night,SCANNER,Sensing,1,7.43
+2026-01-02,Night,UNKNOWN,Unknown,1,3.68
+2026-01-02,Night,VFD_FAULT,Electrical / controls,2,22.93
+2026-01-02,Preload,BELT_TRACK,Mechanical,11,154.15
+2026-01-02,Preload,E_STOP,Safety stop,3,7.92
+2026-01-02,Preload,GEARBOX,Mechanical,1,18.65
+2026-01-02,Preload,JAM,Package flow,19,115.82
+2026-01-02,Preload,MERGE_FAULT,Electrical / controls,2,24.03
+2026-01-02,Preload,MINOR_STOP,Mechanical,3,10.17
+2026-01-02,Preload,PHOTO_EYE,Sensing,34,93.6
+2026-01-02,Preload,SCANNER,Sensing,4,21.5
+2026-01-02,Preload,UNKNOWN,Unknown,1,9.83
+2026-01-02,Preload,VFD_FAULT,Electrical / controls,2,71.18
+2026-01-02,Twilight,BELT_TRACK,Mechanical,1,7.53
+2026-01-02,Twilight,E_STOP,Safety stop,5,13.5
+2026-01-02,Twilight,GEARBOX,Mechanical,1,16.6
+2026-01-02,Twilight,JAM,Package flow,18,104.93
+2026-01-02,Twilight,MERGE_FAULT,Electrical / controls,3,20.37
+2026-01-02,Twilight,PHOTO_EYE,Sensing,19,45.15
+2026-01-02,Twilight,SCANNER,Sensing,6,29.43
+2026-01-02,Twilight,UNKNOWN,Unknown,1,2.05
+2026-01-03,Day,BELT_TRACK,Mechanical,2,17.7
+2026-01-03,Day,E_STOP,Safety stop,4,14.52
+2026-01-03,Day,JAM,Package flow,16,66.62
+2026-01-03,Day,MERGE_FAULT,Electrical / controls,5,33.22
+2026-01-03,Day,MINOR_STOP,Mechanical,1,8.93
+2026-01-03,Day,PHOTO_EYE,Sensing,27,51.93
+2026-01-03,Day,SCANNER,Sensing,2,6.18
+2026-01-03,Day,VFD_FAULT,Electrical / controls,1,14.03
+2026-01-03,Night,BELT_TRACK,Mechanical,4,41.92
+2026-01-03,Night,E_STOP,Safety stop,4,23.8
+2026-01-03,Night,GEARBOX,Mechanical,2,47.37
+2026-01-03,Night,JAM,Package flow,19,177.4
+2026-01-03,Night,MERGE_FAULT,Electrical / controls,3,34.62
+2026-01-03,Night,MINOR_STOP,Mechanical,3,16.6
+2026-01-03,Night,PHOTO_EYE,Sensing,30,123.9
+2026-01-03,Night,SCANNER,Sensing,2,11.58
+2026-01-03,Night,UNKNOWN,Unknown,1,24.77
+2026-01-03,Preload,BELT_TRACK,Mechanical,3,28.47
+2026-01-03,Preload,E_STOP,Safety stop,2,7.22
+2026-01-03,Preload,JAM,Package flow,11,47.18
+2026-01-03,Preload,MERGE_FAULT,Electrical / controls,1,6.3
+2026-01-03,Preload,MINOR_STOP,Mechanical,1,1.68
+2026-01-03,Preload,PHOTO_EYE,Sensing,20,54.98
+2026-01-03,Preload,SCANNER,Sensing,4,19.18
+2026-01-03,Preload,VFD_FAULT,Electrical / controls,2,84.92
+2026-01-03,Twilight,BELT_TRACK,Mechanical,4,28.87
+2026-01-03,Twilight,E_STOP,Safety stop,2,15.45
+2026-01-03,Twilight,GEARBOX,Mechanical,1,42.77
+2026-01-03,Twilight,JAM,Package flow,14,70.92
+2026-01-03,Twilight,MERGE_FAULT,Electrical / controls,2,9.18
+2026-01-03,Twilight,PHOTO_EYE,Sensing,31,86.48
+2026-01-03,Twilight,SCANNER,Sensing,2,15.48
+2026-01-03,Twilight,UNKNOWN,Unknown,2,9.43
+2026-01-04,Day,BELT_TRACK,Mechanical,3,21.47
+2026-01-04,Day,E_STOP,Safety stop,1,1.83
+2026-01-04,Day,JAM,Package flow,12,54.35
+2026-01-04,Day,MERGE_FAULT,Electrical / controls,3,26.33
+2026-01-04,Day,MINOR_STOP,Mechanical,4,11.4
+2026-01-04,Day,PHOTO_EYE,Sensing,35,93.27
+2026-01-04,Day,SCANNER,Sensing,3,21.95
+2026-01-04,Day,VFD_FAULT,Electrical / controls,1,16.58
+2026-01-04,Night,BELT_TRACK,Mechanical,4,47.28
+2026-01-04,Night,JAM,Package flow,18,127.18
+2026-01-04,Night,MERGE_FAULT,Electrical / controls,2,16.18
+2026-01-04,Night,MINOR_STOP,Mechanical,3,12.63
+2026-01-04,Night,PHOTO_EYE,Sensing,33,119.48
+2026-01-04,Night,SCANNER,Sensing,2,19.42
+2026-01-04,Night,VFD_FAULT,Electrical / controls,1,13.7
+2026-01-04,Preload,BELT_TRACK,Mechanical,2,20.6
+2026-01-04,Preload,E_STOP,Safety stop,2,4.67
+2026-01-04,Preload,JAM,Package flow,12,72.95
+2026-01-04,Preload,MERGE_FAULT,Electrical / controls,1,8.7
+2026-01-04,Preload,MINOR_STOP,Mechanical,1,4.65
+2026-01-04,Preload,PHOTO_EYE,Sensing,27,73.07
+2026-01-04,Preload,SCANNER,Sensing,3,12.03
+2026-01-04,Preload,UNKNOWN,Unknown,1,2.95
+2026-01-04,Preload,VFD_FAULT,Electrical / controls,1,30.73
+2026-01-04,Twilight,BELT_TRACK,Mechanical,1,7.13
+2026-01-04,Twilight,E_STOP,Safety stop,1,1.37
+2026-01-04,Twilight,GEARBOX,Mechanical,1,11.57
+2026-01-04,Twilight,JAM,Package flow,10,46.87
+2026-01-04,Twilight,MERGE_FAULT,Electrical / controls,3,19.67
+2026-01-04,Twilight,MINOR_STOP,Mechanical,2,6.37
+2026-01-04,Twilight,PHOTO_EYE,Sensing,32,76.2
+2026-01-04,Twilight,SCANNER,Sensing,5,31.3
+2026-01-04,Twilight,UNKNOWN,Unknown,1,2.9
+2026-01-05,Day,BELT_TRACK,Mechanical,5,33.53
+2026-01-05,Day,E_STOP,Safety stop,3,9.32
+2026-01-05,Day,GEARBOX,Mechanical,2,58.62
+2026-01-05,Day,JAM,Package flow,11,48.05
+2026-01-05,Day,MERGE_FAULT,Electrical / controls,3,13.7
+2026-01-05,Day,MINOR_STOP,Mechanical,2,5.45
+2026-01-05,Day,PHOTO_EYE,Sensing,35,71.48
+2026-01-05,Day,SCANNER,Sensing,1,4.02
+2026-01-05,Day,UNKNOWN,Unknown,2,19.5
+2026-01-05,Day,VFD_FAULT,Electrical / controls,1,20.28
+2026-01-05,Night,BELT_TRACK,Mechanical,5,72.33
+2026-01-05,Night,E_STOP,Safety stop,2,10.08
+2026-01-05,Night,JAM,Package flow,25,209.87
+2026-01-05,Night,MERGE_FAULT,Electrical / controls,1,25.42
+2026-01-05,Night,MINOR_STOP,Mechanical,3,17.8
+2026-01-05,Night,PHOTO_EYE,Sensing,25,98.73
+2026-01-05,Night,SCANNER,Sensing,2,11.0
+2026-01-05,Night,VFD_FAULT,Electrical / controls,1,34.63
+2026-01-05,Preload,BELT_TRACK,Mechanical,3,19.38
+2026-01-05,Preload,GEARBOX,Mechanical,1,18.28
+2026-01-05,Preload,JAM,Package flow,26,125.57
+2026-01-05,Preload,MINOR_STOP,Mechanical,2,11.93
+2026-01-05,Preload,PHOTO_EYE,Sensing,23,75.92
+2026-01-05,Preload,SCANNER,Sensing,1,4.75
+2026-01-05,Preload,VFD_FAULT,Electrical / controls,1,8.77
+2026-01-05,Twilight,BELT_TRACK,Mechanical,1,4.12
+2026-01-05,Twilight,E_STOP,Safety stop,4,8.42
+2026-01-05,Twilight,JAM,Package flow,12,76.68
+2026-01-05,Twilight,MERGE_FAULT,Electrical / controls,2,19.42
+2026-01-05,Twilight,MINOR_STOP,Mechanical,1,1.32
+2026-01-05,Twilight,PHOTO_EYE,Sensing,31,79.5
+2026-01-05,Twilight,SCANNER,Sensing,3,12.07
+2026-01-05,Twilight,UNKNOWN,Unknown,2,16.8
+2026-01-05,Twilight,VFD_FAULT,Electrical / controls,1,52.55

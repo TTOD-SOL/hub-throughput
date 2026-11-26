@@ -50,3 +50,8 @@
 - Scenarios compare against today's condition (last 30 days for the Line 4 gearbox, post-change for Line 3),
   using common random numbers.
 - Scenario B covers induction lines only; the sorter is unchanged.
+
+## Phase 6: Tableau handoff
+- Five separate CSV data sources (no joins) so aggregations cannot fan out.
+- A string parameter drives the sort filter, which works across data sources without blending.
+- The Pareto uses cumulative-share labels instead of a second axis.
