@@ -265,9 +265,9 @@ stops per day** and left **{headline["unsorted_per_day"]:,.0f} packages a day** 
 ({headline["attainment"]:.1f}% plan attainment). Each stop minute costs about
 {-stats["regression"]["coef"]["downtime_min"]:.0f} packages. Three things stand out: **Night repairs run
 {100 * (m["night_day_ratio"] - 1):.0f}% longer** than Day; **the {t["worst_line"]} jam rate has
-climbed to {line4["end_to_start_ratio"]:.1f} times** its starting level and is outside control limits; and the extra belt
-tracking visit on **{i["line"]} cut its jam-related downtime {abs(i["did_pct"]):.0f}%** compared with lines
-that did not change.
+climbed to {line4["end_to_start_ratio"]:.1f} times** its starting level and is outside control limits;
+and the extra belt tracking visit on **{i["line"]} cut its jam-related downtime
+{abs(i["did_pct"]):.0f}%** compared with lines that did not change.
 
 ## Options
 | Option | Year-1 cost | Packages recovered / yr | Benefit / yr | Year-1 net | ROI | Payback | Call |
