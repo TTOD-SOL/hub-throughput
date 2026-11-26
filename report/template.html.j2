@@ -75,6 +75,11 @@
         <td>{{ "%.0f"|format(100 * roi.sensitivity.share_positive[key]) }}% of cases</td></tr>
       {% endfor %}
     </table>
+    <p><strong>B depends on the Line {{ sim.changed_line[1:] }} result carrying over to other lines.</strong>
+      Conservative case (only {{ "%.0f"|format(roi.b_conservative.effect_low_pct|abs) }}% carries over):
+      {{ "%.1f"|format(roi.b_conservative.weak_transfer.roi) }}x ROI instead of
+      {{ "%.1f"|format(roi.options.B.roi) }}x; with costs and values also 30% against:
+      {{ "%.1f"|format(roi.b_conservative.weak_transfer_adverse_costs.roi) }}x. If nothing carries over, the cost is lost.</p>
     <p class="muted">Dollar figures rest on editable assumptions (cost per unsorted package, wage rates, parts).
       Options relieve the same constraint, so their benefits do not add.
       <a href="{{ repo_url }}/blob/main/docs/RECOMMENDATION_MEMO.md">Read the full memo</a>.</p>

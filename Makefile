@@ -4,9 +4,9 @@ RUN = uv run python -m
 DBT = uv run dbt
 DBT_FLAGS = --project-dir dbt --profiles-dir dbt
 
-.PHONY: all data warehouse sql stats sim roi tableau report test lint
+.PHONY: all data warehouse sql stats check sim roi tableau report test lint
 
-all: data warehouse sql stats sim roi tableau report
+all: data warehouse sql stats check sim roi tableau report
 
 data:
 	mkdir -p warehouse
@@ -20,6 +20,9 @@ sql:
 
 stats:
 	$(RUN) analysis.stats
+
+check:
+	$(RUN) tests.realized
 
 sim:
 	$(RUN) sim.sortline --reps $(REPS)

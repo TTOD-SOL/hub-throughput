@@ -100,6 +100,8 @@ Paired differences: each replication sees the same day and the same random numbe
   Night repair time by techs on shift: 2 techs: 8.26 min (941 stops), 3 techs: 6.03 min (6,310 stops), 4 techs: 4.85 min (555 stops).
 - **B** assumes the L3 effect (-28% jam-related stops)
   transfers to the other induction lines. The sorter is left unchanged.
+- **B, weak transfer:** `results.json` also holds B at the low end of the measured interval
+  (-17%). The memo uses it for the conservative case.
 - **C** returns the L4 gearbox and L4 jam rate to their first-30-day
   levels. It does not count the risk of an outright gearbox failure.
 - **D** moves along the fitted staffing curve, which flattens near

@@ -440,5 +440,38 @@
     "night_nights_per_arm": 18,
     "night_expected_cut_pct": 18.107714662542552,
     "night_mttr": 6.240723052045534
+  },
+  "b_conservative": {
+    "effect_low_pct": -17.27782845801483,
+    "weak_transfer": {
+      "packages_per_year": 164790.57830803512,
+      "downtime_min_per_year": 24583.94919643698,
+      "benefit_late": 205988.2228850439,
+      "benefit_idle_labor": 52445.75828573223,
+      "benefit": 258433.98117077613,
+      "one_time": 1500.0,
+      "recurring": 8810.825892857145,
+      "first_year_cost": 10310.825892857145,
+      "first_year_net": 248123.15527791897,
+      "roi": 24.06433372614768,
+      "payback_months": 0.07210869512469557,
+      "breakeven_late_cost": 0.0
+    },
+    "weak_transfer_adverse_costs": {
+      "packages_per_year": 161437.581662897,
+      "downtime_min_per_year": 24434.499381566344,
+      "benefit_late": 141257.88395503486,
+      "benefit_idle_labor": 25542.196686864016,
+      "benefit": 166800.08064189888,
+      "one_time": 1950.0,
+      "recurring": 11454.073660714286,
+      "first_year_cost": 13404.073660714286,
+      "first_year_net": 153396.0069811846,
+      "roi": 11.443984184507258,
+      "payback_months": 0.1506314867998776,
+      "breakeven_late_cost": 0.0
+    },
+    "no_transfer_net": -10310.825892857145,
+    "breakeven_share_of_benefit": 0.024822143831523626
   }
 }

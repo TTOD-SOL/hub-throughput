@@ -27,7 +27,7 @@ jobs:
       - name: Build and test the warehouse
         run: make warehouse sql
       - name: Statistics
-        run: make stats
+        run: make stats check
       - name: Simulation (reduced replications)
         run: make sim REPS=30
       - name: ROI, Tableau extracts and report

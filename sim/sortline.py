@@ -62,6 +62,7 @@ class Model:
     pm_effect: float  # relative change in jam-related stops from the PM change
     changed_line: str
     worst_line: str
+    pm_effect_low: float  # weakest end of the measured effect's 95% interval
     calibration: dict[str, float] = field(default_factory=dict)  # capacity factor per sort
     impact: dict[str, float] = field(default_factory=dict)  # share of capacity a stop removes
 
@@ -174,6 +175,7 @@ def fit_model(db: str, stats_path: Path) -> tuple[Model, dict]:
         pm_effect=stats["intervention"]["did_pct"] / 100,
         changed_line=changed,
         worst_line=worst,
+        pm_effect_low=stats["intervention"]["did_pct_ci"][1] / 100,
     )
     night = events[events.sort_name == "Night"]
     extra = {
@@ -426,14 +428,13 @@ SCENARIOS = {
 }
 
 
-def apply_pm(model: Model, inputs: SortInputs) -> SortInputs:
+def apply_pm(model: Model, inputs: SortInputs, effect: float) -> SortInputs:
     """Scale jam-related failure rates on every induction line that does not have the new cadence yet."""
     assets = []
     for a in inputs.assets:
         if a.line in LINES and a.line != model.changed_line:
             rates = tuple(
-                r * (1 + model.pm_effect) if c in JAM_RELATED else r
-                for c, r in zip(a.causes, a.rates, strict=True)
+                r * (1 + effect) if c in JAM_RELATED else r for c, r in zip(a.causes, a.rates, strict=True)
             )
             a = replace(a, rates=rates)
         assets.append(a)
@@ -448,7 +449,8 @@ def scenario_runs(model: Model, states: dict, reps: int, seed: int) -> dict:
             variants = {"baseline": (current, {})}
             if sort == "Night":
                 variants["A"] = (current, {"extra_techs": 1})
-            variants["B"] = (apply_pm(model, current), {})
+            variants["B"] = (apply_pm(model, current, model.pm_effect), {})
+            variants["B_low"] = (apply_pm(model, current, model.pm_effect_low), {})
             variants["C"] = (states["reset"][sort], {})
             if demand == "peak":
                 variants["D"] = (current, {"extra_inductors": 2})
@@ -461,7 +463,7 @@ def labor_hours(model: Model, extra: dict, sort: str, demand: str, scenario: str
     hours = model.sorts[sort].total_hc[demand] * 5
     if scenario == "A":
         hours += 5
-    if scenario == "B":
+    if scenario in ("B", "B_low"):
         # one extra belt-tracking visit per week on five lines, spread over 28 sorts a week
         hours += 5 * extra["pm_visit_min"] / 60 / 28
     if scenario == "D":
@@ -588,6 +590,8 @@ Paired differences: each replication sees the same day and the same random numbe
   Night repair time by techs on shift: {night_text}.
 - **B** assumes the {results["changed_line"]} effect ({results["pm_effect_pct"]:.0f}% jam-related stops)
   transfers to the other induction lines. The sorter is left unchanged.
+- **B, weak transfer:** `results.json` also holds B at the low end of the measured interval
+  ({results["pm_effect_low_pct"]:.0f}%). The memo uses it for the conservative case.
 - **C** returns the {results["worst_line"]} gearbox and {results["worst_line"]} jam rate to their first-30-day
   levels. It does not count the risk of an outright gearbox failure.
 - **D** moves along the fitted staffing curve, which flattens near
@@ -615,6 +619,7 @@ def main() -> None:
     for v in validation:
         print(f"  {v['sort']:9s} {v['demand']:8s} {v['metric']:17s} {v['error_pct']:+6.1f}%")
     runs = scenario_runs(model, extra.pop("states"), args.reps, args.seed)
+    summary = summarize(model, extra, runs)
     results = {
         "reps": args.reps,
         "seed": args.seed,
@@ -623,8 +628,11 @@ def main() -> None:
         "packages_per_downtime_min": -model.regression["coef"]["downtime_min"],
         "fit": extra,
         "validation": validation,
-        "scenarios": summarize(model, extra, runs),
+        "scenarios": [r for r in summary if r["scenario"] != "B_low"],
+        # B again, assuming only the weak end of the measured effect carries over (used by analysis/roi.py)
+        "b_low_transfer": [r for r in summary if r["scenario"] == "B_low"],
         "pm_effect_pct": 100 * model.pm_effect,
+        "pm_effect_low_pct": 100 * model.pm_effect_low,
         "changed_line": model.changed_line,
         "worst_line": model.worst_line,
         "saturation_hc": model.regression["saturation_hc"],

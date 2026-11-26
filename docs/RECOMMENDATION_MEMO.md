@@ -32,11 +32,28 @@ be smaller than the sum. C counts one year only; over 5 years it
 would be worth about $715,686 if the gain held.
 
 ## Recommendation
-1. **Fund now: B (twice-weekly belt tracking on lines 1, 2, 4, 5, 6) and C (replace the line 4 gearbox).** Combined first-year cost about $20,691. Confirm the gearbox diagnosis (oil sample, vibration, temperature) before ordering parts.
+1. **Fund now: B (twice-weekly belt tracking on lines 1, 2, 4, 5, 6) and C (replace the line 4 gearbox).** Combined first-year cost about $20,691. Start B on two lines as a measured rollout; its conservative-case ROI is 24.1x (see below). Confirm the gearbox diagnosis (oil sample, vibration, temperature) before ordering parts.
 2. **Then trial A (add 1 maintenance tech on night).** It has a positive net value ($236,795 in year one) but costs $166,400 and rests on a staffing-to-repair-time link seen in observational data. Randomise it before hiring: cover the extra position with overtime on randomly chosen nights.
 3. **Do not fund D.** It costs $33,792 a year and returns $26,315. Peak staffing already sits near the flat part of the curve.
 
 **B returns the most per dollar. B returns the most dollars.**
+
+## Read this before quoting Option B's ROI
+**B's 39.3x depends on the L3 result carrying over to the other lines.** It was measured on
+one line only. Lines that differ in belts, load or condition may respond less, or not at all.
+
+| Option B case | Benefit / yr | Year-1 cost | Year-1 net | ROI |
+|---|---:|---:|---:|---:|
+| As simulated: 28% effect carries over | $415,388 | $10,311 | $405,077 | 39.3x |
+| Conservative: only 17% carries over | $258,434 | $10,311 | $248,123 | 24.1x |
+| Conservative, and costs and values 30% against us | $166,800 | $13,404 | $153,396 | 11.4x |
+
+**Quote 24.1x, not 39.3x, until other lines have their own results.**
+The conservative case reruns the simulation at the weak end of L3's 95% interval
+(17% to 37%). That interval does not bound another
+line's response: if nothing carries over, B loses its $10,311. It breaks even if about
+2.5% of the simulated benefit appears (assuming proportional
+scaling).
 
 ## Assumptions (edit `analysis/assumptions.csv`, rerun)
 | Assumption | Value | Unit |
@@ -72,8 +89,6 @@ No single assumption moved 30% changes which option ranks first. Break-even is t
 ($0.00 means the idle-labor saving alone covers the cost).
 
 ## Risks
-- **Transfer risk (B):** the effect was measured on one line, with a 95% interval of
-  17% to 37%. Other lines may respond less.
 - **Causation (A):** short-staffed shifts and slow repairs move together in the data; that is not proof.
 - **Diagnosis (C):** rising jams point at the L4 gearbox but do not confirm it. The model also
   ignores the cost of an unplanned failure, which would favour acting sooner.

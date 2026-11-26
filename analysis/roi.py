@@ -131,6 +131,30 @@ def sensitivity(assumptions: pd.DataFrame, base_values: dict, scenarios: list[di
     }
 
 
+def conservative_b(assumptions: pd.DataFrame, base_values: dict, sim: dict, base: dict) -> dict:
+    """Option B if the Line 3 result carries over weakly, alone and with every cost assumption against it."""
+    weak = [{**r, "scenario": "B"} for r in sim["b_low_transfer"]]
+    at_base_costs = evaluate(base_values, weak)["B"]
+    # effect_multiplier stays at 1: the weak-transfer simulation already covers effect uncertainty
+    keys = [
+        k for k in assumptions.index[assumptions.vary_in_sensitivity == "yes"] if k != "effect_multiplier"
+    ]
+    adverse = None
+    for factors in product((1 - SWING, 1 + SWING), repeat=len(keys)):
+        values = {**base_values, **{k: base_values[k] * f for k, f in zip(keys, factors, strict=True)}}
+        r = evaluate(values, weak)["B"]
+        if adverse is None or r["roi"] < adverse["roi"]:
+            adverse = r
+    return {
+        "effect_low_pct": sim["pm_effect_low_pct"],
+        "weak_transfer": at_base_costs,
+        "weak_transfer_adverse_costs": adverse,
+        "no_transfer_net": -base["first_year_cost"],
+        # share of the simulated benefit needed to cover year-one cost (assumes benefit scales linearly)
+        "breakeven_share_of_benefit": base["first_year_cost"] / base["benefit"],
+    }
+
+
 def sample_size(sd: float, delta: float, alpha: float = 0.05, power: float = 0.8) -> int:
     """Observations per group to detect a difference in means of `delta` (two-sided)."""
     z = norm.ppf(1 - alpha / 2) + norm.ppf(power)
@@ -183,7 +207,7 @@ def verdict(option: str, r: dict, sens: dict) -> str:
     return "Do now" if r["first_year_cost"] < 50_000 else "Trial, then fund"
 
 
-def memo(results, sens, plan, assumptions, headline, stats, sim) -> str:
+def memo(results, sens, plan, assumptions, headline, stats, sim, cons) -> str:
     verdicts = {o: verdict(o, r, sens) for o, r in results.items()}
     top_roi, top_net = best(results, "roi"), best(results, "first_year_net")
     n = sens["corners"]
@@ -226,6 +250,12 @@ def memo(results, sens, plan, assumptions, headline, stats, sim) -> str:
             + f".** Combined first-year cost about "
             f"{money(sum(results[o]['first_year_cost'] for o in do_now))}. "
             + (
+                f"Start B on two lines as a measured rollout; its conservative-case ROI is "
+                f"{cons['weak_transfer']['roi']:.1f}x (see below). "
+                if "B" in do_now
+                else ""
+            )
+            + (
                 "Confirm the gearbox diagnosis (oil sample, vibration, temperature) before ordering parts."
                 if "C" in do_now
                 else ""
@@ -248,6 +278,16 @@ def memo(results, sens, plan, assumptions, headline, stats, sim) -> str:
             f"{money(r['benefit'])}. Peak staffing already sits near the flat part of the curve."
         )
     numbered = "\n".join(f"{i}. {s}" for i, s in enumerate(steps, 1))
+    b, weak, adverse = results["B"], cons["weak_transfer"], cons["weak_transfer_adverse_costs"]
+    b_cases = "\n".join(
+        f"| {label} | {money(r['benefit'])} | {money(r['first_year_cost'])} "
+        f"| {money(r['first_year_net'])} | {r['roi']:.1f}x |"
+        for label, r in (
+            (f"As simulated: {abs(sim['pm_effect_pct']):.0f}% effect carries over", b),
+            (f"Conservative: only {abs(cons['effect_low_pct']):.0f}% carries over", weak),
+            ("Conservative, and costs and values 30% against us", adverse),
+        )
+    )
     i, t, m = stats["intervention"], stats["trend"], stats["mttr"]
     line4 = t["by_line"][t["worst_line"]]
     return f"""# Memo: where to spend the next maintenance dollar
@@ -285,6 +325,21 @@ would be worth about {money(results["C"]["multi_year_net"])} if the gain held.
 
 **{top_roi} returns the most per dollar. {top_net} returns the most dollars.**
 
+## Read this before quoting Option B's ROI
+**B's {b["roi"]:.1f}x depends on the {i["line"]} result carrying over to the other lines.** It was measured on
+one line only. Lines that differ in belts, load or condition may respond less, or not at all.
+
+| Option B case | Benefit / yr | Year-1 cost | Year-1 net | ROI |
+|---|---:|---:|---:|---:|
+{b_cases}
+
+**Quote {weak["roi"]:.1f}x, not {b["roi"]:.1f}x, until other lines have their own results.**
+The conservative case reruns the simulation at the weak end of {i["line"]}'s 95% interval
+({abs(i["did_pct_ci"][1]):.0f}% to {abs(i["did_pct_ci"][0]):.0f}%). That interval does not bound another
+line's response: if nothing carries over, B loses its {money(b["first_year_cost"])}. It breaks even if about
+{100 * cons["breakeven_share_of_benefit"]:.1f}% of the simulated benefit appears (assuming proportional
+scaling).
+
 ## Assumptions (edit `analysis/assumptions.csv`, rerun)
 | Assumption | Value | Unit |
 |---|---:|---|
@@ -303,8 +358,6 @@ All {n:,} combinations of every varied assumption at -30% and +30%, including th
 ($0.00 means the idle-labor saving alone covers the cost).
 
 ## Risks
-- **Transfer risk (B):** the effect was measured on one line, with a 95% interval of
-  {abs(i["did_pct_ci"][1]):.0f}% to {abs(i["did_pct_ci"][0]):.0f}%. Other lines may respond less.
 - **Causation (A):** short-staffed shifts and slow repairs move together in the data; that is not proof.
 - **Diagnosis (C):** rising jams point at the {t["worst_line"]} gearbox but do not confirm it. The model also
   ignores the cost of an unplanned failure, which would favour acting sooner.
@@ -351,14 +404,16 @@ def main() -> None:
         .to_dict()
     )
     headline["days"] = int(headline["days"])
+    cons = conservative_b(assumptions, values, sim, results["B"])
     (ROOT / "docs" / "RECOMMENDATION_MEMO.md").write_text(
-        memo(results, sens, plan, assumptions, headline, stats, sim)
+        memo(results, sens, plan, assumptions, headline, stats, sim, cons)
     )
     payload = {
         "headline": headline,
         "options": {o: {"name": OPTIONS[o], "verdict": verdict(o, r, sens), **r} for o, r in results.items()},
         "sensitivity": sens,
         "measurement_plan": plan,
+        "b_conservative": cons,
     }
     (ROOT / "analysis" / "roi_results.json").write_text(json.dumps(payload, indent=2, default=float) + "\n")
     for o, r in results.items():
@@ -369,6 +424,8 @@ def main() -> None:
             f"1st net {sens['share_best_net'][o]:.0%}  1st roi {sens['share_best_roi'][o]:.0%}"
         )
     print(plan)
+    for key in ("weak_transfer", "weak_transfer_adverse_costs"):
+        print(f"B {key}: net {money(cons[key]['first_year_net'])}  roi {cons[key]['roi']:.1f}x")
 
 
 if __name__ == "__main__":

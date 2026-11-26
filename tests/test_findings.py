@@ -1,4 +1,7 @@
-"""Did the analysis recover the planted effects? Compares stats output with GROUND_TRUTH.md.
+"""Did the analysis recover the planted effects?
+
+Two comparisons: stats output against the planted ranges in GROUND_TRUTH.md, and against the effect actually
+realized in this seed's raw data (tests/realized.py).
 
 Requires the pipeline to have run (analysis/stats_results.json).
 """
@@ -9,7 +12,22 @@ from pathlib import Path
 
 import pytest
 
+from tests import realized
+
 ROOT = Path(__file__).resolve().parent.parent
+REALIZED_KEYS = [
+    "mttr_raw",
+    "mttr_mechanism",
+    "l4_jams",
+    "l4_minor_stops",
+    "pe_dust_lift",
+    "pe_share",
+    "l3_effect",
+    "tp_volume",
+    "tp_hc",
+    "tp_hc2",
+    "tp_downtime",
+]
 
 
 @pytest.fixture(scope="module")
@@ -85,3 +103,22 @@ def test_analysis_code_never_reads_ground_truth():
             if path.suffix in {".py", ".sql"}:
                 source = path.read_text()
                 assert "GROUND_TRUTH" not in source and "generator." not in source, path
+
+
+@pytest.fixture(scope="module")
+def realized_checks() -> dict:
+    return {c.key: c for c in realized.checks()}
+
+
+@pytest.mark.parametrize("key", REALIZED_KEYS)
+def test_estimate_matches_effect_realized_in_raw_data(realized_checks, key, record_property):
+    c = realized_checks[key]
+    record_property("realized", c.realized)
+    record_property("estimate", c.estimate)
+    report = f"{c.effect}: realized {c.realized:.4f}, estimate {c.estimate:.4f}, tolerance {c.tolerance}"
+    print(report)  # shown with `pytest -s`; the full table is docs/FINDINGS_CHECK.md
+    assert c.passed, report
+
+
+def test_every_realized_check_is_tested(realized_checks):
+    assert set(realized_checks) == set(REALIZED_KEYS)

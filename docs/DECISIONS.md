@@ -61,3 +61,22 @@
   site, so the page makes no external requests.
 - CI runs the whole pipeline with 30 simulation replications. The Pages workflow runs only after CI succeeds
   on `main`, and rebuilds with the full 300 so the published numbers match the committed memo.
+
+## Follow-up: estimates against realized effects
+- `tests/realized.py` measures each effect in the raw parquet files with its own code, and
+  `tests/test_findings.py` compares the analysis estimate with it. Both numbers, the planted setting and the
+  tolerance are written to `docs/FINDINGS_CHECK.md`. The original planted-range tests remain.
+- Rows are labelled. "Same calculation, independent code" rows only check the pipeline (the throughput
+  regression is the same model refitted, so near-exact agreement is expected). "Different method" rows
+  (Night/Day multiplier as drawn, Line 4 relative trend, Line 3 volume-adjusted change) are the real evidence.
+- Tolerances were chosen before the first run and have not been changed.
+- Night/Day: the observed gap in this seed is 45.4%, marginally above the 35-45% planted range, while the
+  planted multiplier on the techs actually drawn gives 40.5%. The difference is repair-duration noise. Quote
+  the estimate with its confidence interval.
+
+## Follow-up: Option B conservative case
+- B's ROI assumes the Line 3 effect transfers. The memo now says so and reports a conservative case: the
+  simulation rerun at the weak end of the Line 3 95% interval, and the same with every cost and value
+  assumption 30% against B (the effect multiplier is held at 1 to avoid counting effect uncertainty twice).
+- The interval measures uncertainty on Line 3 only, so the memo also states the zero-transfer loss and the
+  break-even share.
