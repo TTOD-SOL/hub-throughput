@@ -37,3 +37,16 @@
   expected level had it moved like the controls.
 - The planted maintenance-response factor was tuned (7.5 to 6.8) so the Night/Day gap sits in the specified
   35-45% range.
+
+## Phase 4: simulation
+- One model, run once per sort. Night is shown in detail; all sorts are run so costs can be annualised.
+- SimPy runs failures, response, the technician queue and a per-minute monitor. Package flow is evaluated on
+  those traces (failures do not depend on queue length), which keeps calibration fast.
+- Two calibrated numbers per sort, fitted on typical days: a capacity factor (throughput) and a stop-impact
+  share (marginal packages lost per downtime minute, matched to the regression). Peak days are held out.
+- Two earlier designs were rejected: (1) a stopped line losing all capacity pushed calibration to its limit;
+  (2) using observed hourly induction as freight arrivals let the queue recover nearly every stop.
+- Freight is assumed to be staged over the first 180 minutes of a sort. This is an assumption, not data.
+- Scenarios compare against today's condition (last 30 days for the Line 4 gearbox, post-change for Line 3),
+  using common random numbers.
+- Scenario B covers induction lines only; the sorter is unchanged.
