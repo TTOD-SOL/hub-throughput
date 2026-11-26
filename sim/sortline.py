@@ -28,6 +28,7 @@ SORT_MIN = 300
 PEAK_THRESHOLD = 1.15  # planned volume vs the sort's median
 JAM_RELATED = ("JAM", "BELT_TRACK")
 RECENT_DAYS = 30
+CALIBRATION_REPS = 200  # fixed, so quick runs (--reps 30) calibrate exactly like full runs
 ARRIVAL_MIN = 180  # staged freight is all on the dock by this minute (assumption)
 
 
@@ -79,7 +80,7 @@ def fit_response(events: pd.DataFrame, by_sort: bool) -> float:
 
 
 def fit_model(db: str, stats_path: Path) -> tuple[Model, dict]:
-    con = duckdb.connect(db, read_only=True)
+    con = duckdb.connect(db, read_only=True, config={"threads": 1})
     events = con.execute("select * from fct_downtime where is_failure order by event_id").df()
     kpis = con.execute("select * from mart_sort_kpis order by sort_name, sort_date").df()
     hourly = con.execute(
@@ -606,7 +607,7 @@ def main() -> None:
     model, extra = fit_model(
         os.environ.get("HUB_DB", "warehouse/hub.duckdb"), ROOT / "analysis" / "stats_results.json"
     )
-    factors, impacts = calibrate(model, max(40, min(args.reps, 200)), args.seed)
+    factors, impacts = calibrate(model, CALIBRATION_REPS, args.seed)
     model = replace(model, calibration=factors, impact=impacts)
     for sort in SORTS:
         print(f"  {sort:9s} capacity factor {factors[sort]:.3f}, stop impact {impacts[sort]:.3f}")

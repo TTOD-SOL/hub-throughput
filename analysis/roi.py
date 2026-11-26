@@ -334,7 +334,9 @@ def main() -> None:
     values = {**assumptions.value.to_dict(), "pm_visit_min": sim["fit"]["pm_visit_min"]}
     results = evaluate(values, sim["scenarios"])
     sens = sensitivity(assumptions, values, sim["scenarios"])
-    con = duckdb.connect(os.environ.get("HUB_DB", "warehouse/hub.duckdb"), read_only=True)
+    con = duckdb.connect(
+        os.environ.get("HUB_DB", "warehouse/hub.duckdb"), read_only=True, config={"threads": 1}
+    )
     plan = measurement_plan(con, sim, stats)
     headline = (
         con.execute(

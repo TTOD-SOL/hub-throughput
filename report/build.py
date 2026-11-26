@@ -191,7 +191,11 @@ def scenario_chart(sim: dict) -> str:
 
 
 def build() -> Path:
-    con = duckdb.connect(os.environ.get("HUB_DB", str(ROOT / "warehouse" / "hub.duckdb")), read_only=True)
+    con = duckdb.connect(
+        os.environ.get("HUB_DB", str(ROOT / "warehouse" / "hub.duckdb")),
+        read_only=True,
+        config={"threads": 1},
+    )
     kpis = con.execute("select * from mart_sort_kpis order by sort_date, sort_name").df()
     pareto = con.execute("select * from mart_pareto_causes order by rank_by_minutes").df()
     assets = con.execute("select * from mart_equipment_reliability order by downtime_min desc limit 10").df()

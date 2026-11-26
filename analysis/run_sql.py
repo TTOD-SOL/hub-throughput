@@ -14,7 +14,9 @@ SQL_DIR = Path(__file__).parent / "sql"
 def main() -> None:
     results = SQL_DIR / "results"
     results.mkdir(exist_ok=True)
-    con = duckdb.connect(os.environ.get("HUB_DB", "warehouse/hub.duckdb"), read_only=True)
+    con = duckdb.connect(
+        os.environ.get("HUB_DB", "warehouse/hub.duckdb"), read_only=True, config={"threads": 1}
+    )
     for path in sorted(SQL_DIR.glob("*.sql")):
         df = con.execute(path.read_text()).df()
         if df.empty:

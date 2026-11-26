@@ -37,7 +37,9 @@ N_BOOT = 4000
 
 
 def load() -> dict[str, pd.DataFrame]:
-    con = duckdb.connect(os.environ.get("HUB_DB", "warehouse/hub.duckdb"), read_only=True)
+    con = duckdb.connect(
+        os.environ.get("HUB_DB", "warehouse/hub.duckdb"), read_only=True, config={"threads": 1}
+    )
     queries = {
         "downtime": "select * from fct_downtime where is_failure order by event_id",
         "sorts": "select * from mart_sort_kpis order by sort_date, sort_name",

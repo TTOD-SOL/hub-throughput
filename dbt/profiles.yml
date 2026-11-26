@@ -5,4 +5,6 @@ hub_throughput:
     dev:
       type: duckdb
       path: "{{ env_var('HUB_DB', 'warehouse/hub.duckdb') }}"
-      threads: 4
+      threads: 1
+      settings:
+        threads: 1  # float sums are then identical on every run

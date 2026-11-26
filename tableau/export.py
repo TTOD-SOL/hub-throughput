@@ -71,7 +71,9 @@ def main() -> None:
     stats = json.loads((ROOT / "analysis" / "stats_results.json").read_text())
     i, t = stats["intervention"], stats["trend"]
     OUT.mkdir(exist_ok=True)
-    con = duckdb.connect(os.environ.get("HUB_DB", "warehouse/hub.duckdb"), read_only=True)
+    con = duckdb.connect(
+        os.environ.get("HUB_DB", "warehouse/hub.duckdb"), read_only=True, config={"threads": 1}
+    )
     sql = queries(i["change_date"], i["line"], i["controls"], t["worst_line"], round(t["u_bar"], 6))
     for name, query in sql.items():
         df = con.execute(query).df()

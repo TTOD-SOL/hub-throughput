@@ -89,49 +89,49 @@
     "r_squared": 0.9905023951034344,
     "adj_r_squared": 0.9903615407935277,
     "coef": {
-      "planned_packages": 0.9014733170517031,
-      "hc_c": 185.13738668342893,
-      "hc_c2": -7.751134236932479,
-      "downtime_min": -11.913453840961765
+      "planned_packages": 0.9014733170517026,
+      "hc_c": 185.13738668342904,
+      "hc_c2": -7.751134236932497,
+      "downtime_min": -11.913453840961667
     },
     "ci": {
       "planned_packages": [
-        0.8871151746942788,
-        0.9158314594091274
+        0.887115174694278,
+        0.9158314594091272
       ],
       "hc_c": [
-        163.45485358675066,
-        206.8199197801072
+        163.45485358675083,
+        206.81991978010726
       ],
       "hc_c2": [
-        -9.731102101835601,
-        -5.771166372029357
+        -9.731102101835624,
+        -5.77116637202937
       ],
       "downtime_min": [
-        -12.887512558399324,
-        -10.939395123524205
+        -12.887512558399228,
+        -10.939395123524106
       ]
     },
     "all_params": {
-      "Intercept": 6177.879872733441,
-      "C(sort_name)[T.Night]": -570.0017945526386,
-      "C(sort_name)[T.Preload]": -865.1306731622153,
-      "C(sort_name)[T.Twilight]": -808.3429440166583,
-      "planned_packages": 0.9014733170517031,
-      "hc_c": 185.13738668342893,
-      "hc_c2": -7.751134236932479,
-      "downtime_min": -11.913453840961765
+      "Intercept": 6177.879872733423,
+      "C(sort_name)[T.Night]": -570.0017945526224,
+      "C(sort_name)[T.Preload]": -865.130673162199,
+      "C(sort_name)[T.Twilight]": -808.3429440166365,
+      "planned_packages": 0.9014733170517026,
+      "hc_c": 185.13738668342904,
+      "hc_c2": -7.751134236932497,
+      "downtime_min": -11.913453840961667
     },
-    "marginal_per_sort_at_ref": 185.13738668342893,
-    "marginal_per_hour_at_ref": 37.027477336685784,
+    "marginal_per_sort_at_ref": 185.13738668342904,
+    "marginal_per_hour_at_ref": 37.027477336685806,
     "marginal_per_hour_ci": [
-      32.69097071735013,
-      41.36398395602144
+      32.69097071735017,
+      41.36398395602145
     ],
-    "saturation_hc": 35.942599690848425,
+    "saturation_hc": 35.942599690848404,
     "saturation_hc_ci": [
-      32.75793858100393,
-      41.23375633930702
+      32.75793858100391,
+      41.233756339306986
     ],
     "observed_hc_range": [
       10,
@@ -140,17 +140,17 @@
     "hc_ref": 24,
     "vif": {
       "C(sort_name)[T.Night]": 2.0375075674345804,
-      "C(sort_name)[T.Preload]": 2.401998778255121,
-      "C(sort_name)[T.Twilight]": 2.9497847869584057,
-      "planned_packages": 2.90410514777071,
+      "C(sort_name)[T.Preload]": 2.4019987782551198,
+      "C(sort_name)[T.Twilight]": 2.949784786958405,
+      "planned_packages": 2.9041051477707107,
       "hc_c": 2.452257421080373,
       "hc_c2": 1.2499065906665723,
-      "downtime_min": 1.4735502907761833
+      "downtime_min": 1.473550290776183
     },
-    "breusch_pagan_p": 5.314910105147003e-07,
-    "durbin_watson": 1.998832385262966,
-    "residual_normality_p": 0.041124376760003696,
-    "quadratic_term_p": 9.814994590729415e-16,
+    "breusch_pagan_p": 5.314910105147146e-07,
+    "durbin_watson": 1.9988323852629668,
+    "residual_normality_p": 0.041124376760002364,
+    "quadratic_term_p": 9.814994590727908e-16,
     "residual_sd": 814.8860547644268
   },
   "intervention": {
@@ -174,23 +174,23 @@
       -0.41940440473020146
     ],
     "welch_p": 0.040801926971717625,
-    "did_minutes": -24.043500000000005,
+    "did_minutes": -24.04350000000001,
     "did_ci": [
       -35.23923464144126,
-      -12.847765358558757
+      -12.847765358558762
     ],
-    "did_p": 4.274124156745289e-05,
-    "did_ols_p_clustered": 2.0992109805746643e-05,
+    "did_p": 4.274124156745265e-05,
+    "did_ols_p_clustered": 2.099210980574652e-05,
     "did_pct": -28.282422319942427,
     "did_pct_ci": [
       -37.027766385863316,
-      -17.277828458014817
+      -17.27782845801483
     ],
     "parallel_trend_p": 0.9747775169683219,
-    "placebo_p": 0.5833617186975579,
+    "placebo_p": 0.5833617186975583,
     "other_line_placebo_p": {
-      "L5": 0.1039600127493327,
-      "L6": 0.7251716879027826
+      "L5": 0.10396001274933257,
+      "L6": 0.7251716879027824
     }
   },
   "trend": {
@@ -309,56 +309,56 @@
       {
         "cause_code": "JAM",
         "events": 8472,
-        "downtime_min": 50056.55000000014,
-        "avg_duration_min": 5.9084690745986945,
+        "downtime_min": 50056.55000000007,
+        "avg_duration_min": 5.908469074598686,
         "rank_by_minutes": 1,
         "rank_by_count": 2
       },
       {
         "cause_code": "PHOTO_EYE",
         "events": 15484,
-        "downtime_min": 46335.5166666665,
-        "avg_duration_min": 2.9924771807457056,
+        "downtime_min": 46335.516666666554,
+        "avg_duration_min": 2.9924771807457087,
         "rank_by_minutes": 2,
         "rank_by_count": 1
       },
       {
         "cause_code": "BELT_TRACK",
         "events": 1842,
-        "downtime_min": 17474.416666666693,
-        "avg_duration_min": 9.486653999276164,
+        "downtime_min": 17474.416666666675,
+        "avg_duration_min": 9.486653999276154,
         "rank_by_minutes": 3,
         "rank_by_count": 3
       },
       {
         "cause_code": "VFD_FAULT",
         "events": 611,
-        "downtime_min": 13760.86666666666,
-        "avg_duration_min": 22.521876704855416,
+        "downtime_min": 13760.866666666663,
+        "avg_duration_min": 22.521876704855423,
         "rank_by_minutes": 4,
         "rank_by_count": 8
       },
       {
         "cause_code": "MERGE_FAULT",
         "events": 1109,
-        "downtime_min": 9113.666666666668,
-        "avg_duration_min": 8.217914036669674,
+        "downtime_min": 9113.66666666667,
+        "avg_duration_min": 8.217914036669676,
         "rank_by_minutes": 5,
         "rank_by_count": 5
       },
       {
         "cause_code": "SCANNER",
         "events": 1371,
-        "downtime_min": 8228.46666666667,
-        "avg_duration_min": 6.0017991733527865,
+        "downtime_min": 8228.466666666665,
+        "avg_duration_min": 6.001799173352783,
         "rank_by_minutes": 6,
         "rank_by_count": 4
       },
       {
         "cause_code": "GEARBOX",
         "events": 189,
-        "downtime_min": 6397.116666666671,
-        "avg_duration_min": 33.84717813051149,
+        "downtime_min": 6397.116666666669,
+        "avg_duration_min": 33.84717813051147,
         "rank_by_minutes": 7,
         "rank_by_count": 10
       },
@@ -373,22 +373,22 @@
       {
         "cause_code": "E_STOP",
         "events": 1028,
-        "downtime_min": 3607.5166666666673,
-        "avg_duration_min": 3.5092574578469526,
+        "downtime_min": 3607.5166666666705,
+        "avg_duration_min": 3.5092574578469558,
         "rank_by_minutes": 9,
         "rank_by_count": 6
       },
       {
         "cause_code": "UNKNOWN",
         "events": 375,
-        "downtime_min": 1922.1000000000001,
-        "avg_duration_min": 5.1256,
+        "downtime_min": 1922.1000000000004,
+        "avg_duration_min": 5.125600000000001,
         "rank_by_minutes": 10,
         "rank_by_count": 9
       }
     ],
     "top_count_share_events": 49.5155255668191,
-    "top_count_share_minutes": 28.831900517622202,
+    "top_count_share_minutes": 28.83190051762224,
     "dust_correlation": 0.8711169611320417,
     "dust_correlation_p": 3.015540796403571e-38,
     "dust_spearman": 0.6629319104542966,
