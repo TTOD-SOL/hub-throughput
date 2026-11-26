@@ -55,3 +55,9 @@
 - Five separate CSV data sources (no joins) so aggregations cannot fan out.
 - A string parameter drives the sort filter, which works across data sources without blending.
 - The Pareto uses cumulative-share labels instead of a second axis.
+
+## Phase 7: report and CI/CD
+- Report is a Python + Jinja + Plotly script (no Quarto install on CI). `plotly.min.js` is shipped with the
+  site, so the page makes no external requests.
+- CI runs the whole pipeline with 30 simulation replications. The Pages workflow runs only after CI succeeds
+  on `main`, and rebuilds with the full 300 so the published numbers match the committed memo.

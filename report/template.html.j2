@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hub Throughput &amp; Downtime Report</title>
+<meta name="description" content="Parcel sort hub throughput and downtime analytics on synthetic data.">
+<link rel="icon" href="data:,">
+<script src="plotly.min.js"></script>
+<style>
+  :root { --ink:#191919; --soft:#666; --line:#e6e6e6; --bg:#f6f7f9; --card:#fff; --accent:#1b64be; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); line-height:1.55;
+         font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+  header { background: var(--card); border-bottom: 1px solid var(--line); padding: 28px 0 14px; }
+  h1 { margin: 0 0 6px; font-size: clamp(1.5rem, 4vw, 2.1rem); line-height: 1.2; }
+  h2 { margin: 40px 0 8px; font-size: 1.35rem; }
+  h3 { margin: 0 0 6px; font-size: 1.02rem; }
+  p { margin: 6px 0 10px; }
+  a { color: var(--accent); }
+  .note { background:#fff6df; border:1px solid #f0d58a; border-radius:8px; padding:10px 14px; font-size:.92rem; }
+  nav { display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:12px; font-size:.92rem; }
+  .tiles { display:grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap:12px; margin-top:20px; }
+  .tile, .card { background:var(--card); border:1px solid var(--line); border-radius:10px; }
+  .tile { padding:14px 16px; }
+  .tile .v { font-size:1.75rem; font-weight:700; }
+  .tile .l { font-size:.88rem; }
+  .tile .s, .muted { color:var(--soft); font-size:.85rem; }
+  .card { padding:16px; margin:14px 0; min-width:0; }
+  .grid2, .pair { display:grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap:14px; }
+  .pair > div { min-width:0; }
+  .wide-first td:first-child { white-space:normal; min-width:150px; }
+  .grid2 .card { margin:0; }
+  .scroll { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:.9rem; }
+  th, td { padding:7px 10px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; }
+  th { color:var(--soft); font-weight:600; }
+  .big { font-size:1.5rem; font-weight:700; color:var(--accent); }
+  .call { font-weight:600; }
+  footer { margin:48px 0 32px; color:var(--soft); font-size:.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>What does downtime cost a parcel sort hub, and what is fixing it worth?</h1>
+    <p class="muted">{{ start }} to {{ end }} &middot; 4 sorts &middot; 6 induction lines and 1 sorter &middot; 42 assets</p>
+    <div class="note"><strong>All data is synthetic.</strong> It describes a generic regional parcel sort hub
+      invented for this portfolio project. No employer data, names, sites or metrics are used.</div>
+    <nav>
+      <a href="#recommendation">Recommendation</a><a href="#operations">Operations</a>
+      <a href="#equipment">Equipment</a><a href="#statistics">Statistics</a>
+      <a href="#scenarios">Scenarios</a><a href="{{ repo_url }}">Code on GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="tiles">
+    {% for label, value, sub in tiles %}
+    <div class="tile"><div class="l">{{ label }}</div><div class="v">{{ value }}</div><div class="s">{{ sub }}</div></div>
+    {% endfor %}
+  </div>
+
+  <h2 id="recommendation">Recommendation</h2>
+  <div class="card scroll">
+    <table class="wide-first">
+      <tr><th>Option</th><th>Call</th><th>Year-1 cost</th><th>Benefit / yr</th><th>Year-1 net</th><th>ROI</th><th>Still pays at &plusmn;30%</th></tr>
+      {% for key, o in roi.options.items() %}
+      <tr><td><strong>{{ key }}</strong> {{ o.name }}</td><td class="call">{{ o.verdict }}</td>
+        <td>${{ "{:,.0f}".format(o.first_year_cost) }}</td><td>${{ "{:,.0f}".format(o.benefit) }}</td>
+        <td>{{ "-" if o.first_year_net < 0 }}${{ "{:,.0f}".format(o.first_year_net|abs) }}</td>
+        <td>{{ "%.1f"|format(o.roi) }}x</td>
+        <td>{{ "%.0f"|format(100 * roi.sensitivity.share_positive[key]) }}% of cases</td></tr>
+      {% endfor %}
+    </table>
+    <p class="muted">Dollar figures rest on editable assumptions (cost per unsorted package, wage rates, parts).
+      Options relieve the same constraint, so their benefits do not add.
+      <a href="{{ repo_url }}/blob/main/docs/RECOMMENDATION_MEMO.md">Read the full memo</a>.</p>
+  </div>
+
+  <h2 id="operations">Operations</h2>
+  <div class="card"><h3>Packages per day by sort, weekly average</h3>{{ charts.throughput|safe }}</div>
+  <div class="card"><h3>"Most frequent" is not "most costly"</h3>
+    <p>{{ stats.pareto.top_by_count }} causes the most stops
+      ({{ "%.0f"|format(stats.pareto.top_count_share_events) }}%), but {{ stats.pareto.top_by_minutes }} costs the most
+      minutes. Photo-eye stops track the dust index (r = {{ "%.2f"|format(stats.pareto.dust_correlation) }}).</p>
+    <div class="pair"><div><p class="muted">Share of downtime minutes</p>{{ charts.pareto_minutes|safe }}</div>
+      <div><p class="muted">Share of stops</p>{{ charts.pareto_stops|safe }}</div></div></div>
+
+  <h2 id="equipment">Equipment reliability</h2>
+  <div class="card"><h3>{{ stats.trend.worst_line }} jam rate is out of statistical control</h3>
+    <p>u-chart with limits frozen from the first 30 days. {{ stats.trend.points_above_ucl }} days sit above the upper
+      limit; a run rule would have flagged it on {{ stats.trend.first_run_signal }}.</p>
+    {{ charts.control|safe }}</div>
+  <div class="card scroll"><h3>Ten assets with the most downtime</h3>
+    <table>
+      <tr><th>Asset</th><th>Failures</th><th>Downtime min</th><th>MTBF h</th><th>MTTR min</th><th>Availability</th><th>Failure trend / 30 d</th></tr>
+      {% for a in assets %}
+      <tr><td>{{ a.asset_id }}</td><td>{{ "{:,.0f}".format(a.failure_events) }}</td>
+        <td>{{ "{:,.0f}".format(a.downtime_min) }}</td><td>{{ "%.2f"|format(a.mtbf_hours) }}</td>
+        <td>{{ "%.1f"|format(a.mttr_min) }}</td><td>{{ "%.2f"|format(a.availability_pct) }}%</td>
+        <td>{{ "%+.1f"|format(a.trend_pct_per_30d) }}%</td></tr>
+      {% endfor %}
+    </table>
+  </div>
+
+  <h2 id="statistics">Statistical findings</h2>
+  <div class="grid2">
+    <div class="card"><h3>1. Night repairs take longer</h3>
+      <div class="big">+{{ "%.0f"|format(100 * (stats.mttr.night_day_ratio - 1)) }}% vs Day</div>
+      <p>95% CI {{ "%.0f"|format(100 * (stats.mttr.night_day_ratio_ci[0] - 1)) }}% to
+        {{ "%.0f"|format(100 * (stats.mttr.night_day_ratio_ci[1] - 1)) }}%. Welch ANOVA and Kruskal-Wallis both
+        significant; Tukey HSD on log duration confirms Night against every other sort.</p></div>
+    <div class="card"><h3>2. Staffing has diminishing returns</h3>
+      <div class="big">+{{ "%.0f"|format(stats.regression.marginal_per_hour_at_ref) }} packages/hour</div>
+      <p>per extra inductor at {{ stats.regression.hc_ref }}, flattening near
+        {{ "%.0f"|format(stats.regression.saturation_hc) }}. Each downtime minute costs
+        {{ "%.1f"|format(-stats.regression.coef.downtime_min) }} packages.
+        R&sup2; {{ "%.3f"|format(stats.regression.r_squared) }}, n = {{ stats.regression.n }}.</p></div>
+    <div class="card"><h3>3. The {{ stats.intervention.line }} PM change worked</h3>
+      <div class="big">{{ "%.0f"|format(stats.intervention.did_pct) }}% jam downtime</div>
+      <p>Difference-in-differences against unchanged lines: {{ "%.0f"|format(stats.intervention.did_minutes) }}
+        min/day (95% CI {{ "%.0f"|format(stats.intervention.did_ci[0]) }} to
+        {{ "%.0f"|format(stats.intervention.did_ci[1]) }}). Before/after alone shows only
+        {{ "%.0f"|format(stats.intervention.welch_diff) }}.</p></div>
+    <div class="card"><h3>4. {{ stats.trend.worst_line }} is degrading</h3>
+      <div class="big">{{ "%.1f"|format(stats.trend.by_line[stats.trend.worst_line].end_to_start_ratio) }}&times; jam rate</div>
+      <p>Only rising line (Mann-Kendall, Bonferroni-adjusted). Gearbox minor stops went from
+        {{ stats.trend.gearbox_minor_stops_first30 }} to {{ stats.trend.gearbox_minor_stops_last30 }} per 30 days.</p></div>
+  </div>
+  <div class="card"><h3>Mean repair time by sort</h3>{{ charts.mttr|safe }}</div>
+  <div class="card"><h3>{{ stats.intervention.line }} before and after, against control lines</h3>{{ charts.intervention|safe }}</div>
+  <p><a href="{{ repo_url }}/blob/main/analysis/STATS_REPORT.md">Full statistics report with assumption checks</a></p>
+
+  <h2 id="scenarios">Test before spending: simulation</h2>
+  <div class="card"><h3>Night sort: unsorted packages avoided per sort</h3>
+    <p>SimPy model, {{ sim.reps }} replications, 95% intervals. A: +1 tech. B: Line {{ sim.changed_line[1:] }} PM
+      cadence everywhere. C: new Line {{ sim.worst_line[1:] }} gearbox. D: +2 inductors (peak days).
+      Largest validation error on non-calibrated checks: {{ "%.1f"|format(max_check_error) }}%.</p>
+    {{ charts.scenarios|safe }}</div>
+  <div class="card scroll">
+    <table>
+      <tr><th>Scenario / demand</th><th>Packages / sort</th><th>Downtime min</th><th>Backlog</th><th>Labor hours</th></tr>
+      {% for r in night %}
+      <tr><td>{{ r.scenario }} &middot; {{ r.demand }}</td><td>{{ "{:,.0f}".format(r.packages.mean) }}</td>
+        <td>{{ "{:,.0f}".format(r.downtime.mean) }}</td><td>{{ "{:,.0f}".format(r.backlog.mean) }}</td>
+        <td>{{ "{:,.1f}".format(r.labor_hours) }}</td></tr>
+      {% endfor %}
+    </table>
+  </div>
+
+  <h2>Data quality</h2>
+  <div class="card scroll">
+    <table>
+      <tr><th>Rule</th><th>Records</th><th>Action</th></tr>
+      {% for c in cleaning %}<tr><td>{{ c.rule }}</td><td>{{ "{:,.0f}".format(c.records) }}</td><td>{{ c.action }}</td></tr>{% endfor %}
+    </table>
+  </div>
+  <footer>Built from code with Python, dbt, DuckDB, statsmodels, SimPy and Plotly.
+    <a href="{{ repo_url }}">Source</a>. Synthetic data; no tracking.</footer>
+</main>
+</body>
+</html>

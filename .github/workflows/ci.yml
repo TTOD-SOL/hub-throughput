@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.0
+        with:
+          enable-cache: true
+      - name: Install dependencies
+        run: uv sync --frozen
+      - name: Lint
+        run: make lint
+      - name: Generator tests
+        run: uv run pytest tests/test_generator.py
+      - name: Generate data
+        run: make data
+      - name: Build and test the warehouse
+        run: make warehouse sql
+      - name: Statistics
+        run: make stats
+      - name: Simulation (reduced replications)
+        run: make sim REPS=30
+      - name: ROI, Tableau extracts and report
+        run: make roi tableau report
+      - name: All tests (determinism, metric math, findings, simulation)
+        run: make test
