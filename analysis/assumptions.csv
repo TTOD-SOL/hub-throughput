@@ -1,0 +1,16 @@
+key,label,value,unit,vary_in_sensitivity
+tech_rate,Loaded maintenance tech cost,55,$ per hour,yes
+handler_rate,Loaded package handler cost,32,$ per hour,yes
+late_package_cost,Cost of a package left unsorted at end of sort (rehandle and service failure),1.25,$ per package,yes
+idle_handlers,Handlers idled by each downtime minute,4,people,yes
+operating_days,Operating days per year,360,days,no
+peak_days,Peak days per year,24,days,yes
+tech_paid_hours,Paid hours per night for the added tech,8,hours,yes
+tech_onboarding,One-time hiring and training for the added tech,8000,$,yes
+pm_parts,Yearly parts and consumables for the added belt tracking visits (5 lines),1500,$ per year,yes
+pm_setup,One-time procedure writing and training for the PM change,1500,$,yes
+gearbox_parts,Line 4 gearbox and parts,9500,$,yes
+gearbox_labor_hours,Labor to replace the gearbox,16,hours,yes
+gearbox_life_years,Years of benefit credited to a new gearbox,5,years,no
+inductor_paid_hours,Paid hours per added inductor per peak sort,5.5,hours,yes
+effect_multiplier,Simulated operational benefit (1.0 = as simulated),1.0,x,yes

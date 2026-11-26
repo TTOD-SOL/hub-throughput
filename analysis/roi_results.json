@@ -1,0 +1,444 @@
+{
+  "headline": {
+    "days": 120,
+    "downtime_per_day": 1339.2433333333327,
+    "unsorted_per_day": 8271.416666666666,
+    "attainment": 93.63468693846507
+  },
+  "options": {
+    "A": {
+      "name": "Add 1 maintenance tech on Night",
+      "verdict": "Pilot first",
+      "packages_per_year": 279456.695969193,
+      "downtime_min_per_year": 25253.480734063767,
+      "benefit_late": 349320.86996149126,
+      "benefit_idle_labor": 53874.09223266937,
+      "benefit": 403194.9621941606,
+      "one_time": 8000.0,
+      "recurring": 158400.0,
+      "first_year_cost": 166400.0,
+      "first_year_net": 236794.96219416062,
+      "roi": 1.423046647801446,
+      "payback_months": 0.3921649332140137,
+      "breakeven_late_cost": 0.4026595511589937
+    },
+    "B": {
+      "name": "Twice-weekly belt tracking on Lines 1, 2, 4, 5, 6",
+      "verdict": "Do now",
+      "packages_per_year": 264444.19530596957,
+      "downtime_min_per_year": 39765.45271864474,
+      "benefit_late": 330555.24413246196,
+      "benefit_idle_labor": 84832.96579977544,
+      "benefit": 415388.2099322374,
+      "one_time": 1500.0,
+      "recurring": 8810.825892857145,
+      "first_year_cost": 10310.825892857145,
+      "first_year_net": 405077.38403938024,
+      "roi": 39.28660887582233,
+      "payback_months": 0.04427201488968348,
+      "breakeven_late_cost": 0.0
+    },
+    "C": {
+      "name": "Replace the Line 4 gearbox",
+      "verdict": "Do now",
+      "packages_per_year": 92256.02509114915,
+      "downtime_min_per_year": 14012.412828872713,
+      "benefit_late": 115320.03136393643,
+      "benefit_idle_labor": 29893.147368261787,
+      "benefit": 145213.17873219823,
+      "one_time": 10380.0,
+      "recurring": 0.0,
+      "first_year_cost": 10380.0,
+      "first_year_net": 134833.17873219823,
+      "roi": 12.989708933737786,
+      "payback_months": 0.8577733859108837,
+      "breakeven_late_cost": 0.0,
+      "multi_year_net": 715685.8936609911
+    },
+    "D": {
+      "name": "Add 2 inductors per sort on peak days",
+      "verdict": "Do not fund",
+      "packages_per_year": 21051.854708147515,
+      "downtime_min_per_year": 0.0,
+      "benefit_late": 26314.818385184393,
+      "benefit_idle_labor": 0.0,
+      "benefit": 26314.818385184393,
+      "one_time": 0.0,
+      "recurring": 33792.0,
+      "first_year_cost": 33792.0,
+      "first_year_net": -7477.181614815607,
+      "roi": -0.2212707627490414,
+      "payback_months": null,
+      "breakeven_late_cost": 1.6051792333015569
+    }
+  },
+  "sensitivity": {
+    "keys": [
+      "tech_rate",
+      "handler_rate",
+      "late_package_cost",
+      "idle_handlers",
+      "peak_days",
+      "tech_paid_hours",
+      "tech_onboarding",
+      "pm_parts",
+      "pm_setup",
+      "gearbox_parts",
+      "gearbox_labor_hours",
+      "inductor_paid_hours",
+      "effect_multiplier"
+    ],
+    "one_at_a_time": [
+      {
+        "key": "tech_rate",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 284314.9621941606,
+          "B": 407270.6318072374,
+          "C": 135097.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "tech_rate",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 189274.96219416062,
+          "B": 402884.13627152314,
+          "C": 134569.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "handler_rate",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 220632.7345243598,
+          "B": 379627.49429944763,
+          "C": 125865.23452171969,
+          "D": 2660.4183851843954
+        }
+      },
+      {
+        "key": "handler_rate",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 252957.18986396142,
+          "B": 430527.27377931285,
+          "C": 143801.12294267677,
+          "D": -17614.781614815613
+        }
+      },
+      {
+        "key": "late_package_cost",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 131998.70120571327,
+          "B": 305910.81079964165,
+          "C": 100237.1693230173,
+          "D": -15371.627130370925
+        }
+      },
+      {
+        "key": "late_package_cost",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 341591.223182608,
+          "B": 504243.9572791188,
+          "C": 169429.18814137916,
+          "D": 417.2639007397156
+        }
+      },
+      {
+        "key": "idle_handlers",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 220632.7345243598,
+          "B": 379627.49429944763,
+          "C": 125865.23452171969,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "idle_handlers",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 252957.18986396142,
+          "B": 430527.27377931285,
+          "C": 143801.12294267677,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "peak_days",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 233317.20019018382,
+          "B": 397807.9360190147,
+          "C": 132827.03703449044,
+          "D": -5234.027130370923
+        }
+      },
+      {
+        "key": "peak_days",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 240272.72419813747,
+          "B": 412346.8320597458,
+          "C": 136839.32042990602,
+          "D": -9720.33609926029
+        }
+      },
+      {
+        "key": "tech_paid_hours",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 284314.9621941606,
+          "B": 405077.38403938024,
+          "C": 134833.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "tech_paid_hours",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 189274.96219416062,
+          "B": 405077.38403938024,
+          "C": 134833.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "tech_onboarding",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 239194.96219416062,
+          "B": 405077.38403938024,
+          "C": 134833.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "tech_onboarding",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 234394.96219416062,
+          "B": 405077.38403938024,
+          "C": 134833.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "pm_parts",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 236794.96219416062,
+          "B": 405527.38403938024,
+          "C": 134833.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "pm_parts",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 236794.96219416062,
+          "B": 404627.38403938024,
+          "C": 134833.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "pm_setup",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 236794.96219416062,
+          "B": 405527.38403938024,
+          "C": 134833.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "pm_setup",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 236794.96219416062,
+          "B": 404627.38403938024,
+          "C": 134833.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "gearbox_parts",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 236794.96219416062,
+          "B": 405077.38403938024,
+          "C": 137683.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "gearbox_parts",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 236794.96219416062,
+          "B": 405077.38403938024,
+          "C": 131983.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "gearbox_labor_hours",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 236794.96219416062,
+          "B": 405077.38403938024,
+          "C": 135097.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "gearbox_labor_hours",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 236794.96219416062,
+          "B": 405077.38403938024,
+          "C": 134569.17873219823,
+          "D": -7477.181614815607
+        }
+      },
+      {
+        "key": "inductor_paid_hours",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 236794.96219416062,
+          "B": 405077.38403938024,
+          "C": 134833.17873219823,
+          "D": 2660.4183851843954
+        }
+      },
+      {
+        "key": "inductor_paid_hours",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 236794.96219416062,
+          "B": 405077.38403938024,
+          "C": 134833.17873219823,
+          "D": -17614.781614815613
+        }
+      },
+      {
+        "key": "effect_multiplier",
+        "factor": 0.7,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 115836.4735359124,
+          "B": 280460.921059709,
+          "C": 91269.22511253876,
+          "D": -15371.627130370925
+        }
+      },
+      {
+        "key": "effect_multiplier",
+        "factor": 1.3,
+        "best_net": "B",
+        "best_roi": "B",
+        "net": {
+          "A": 357753.45085240883,
+          "B": 529693.8470190514,
+          "C": 178397.13235185767,
+          "D": 417.2639007397156
+        }
+      }
+    ],
+    "corners": 8192,
+    "share_best_net": {
+      "A": 0.0,
+      "B": 1.0,
+      "C": 0.0,
+      "D": 0.0
+    },
+    "share_best_roi": {
+      "A": 0.0,
+      "B": 1.0,
+      "C": 0.0,
+      "D": 0.0
+    },
+    "share_positive": {
+      "A": 0.9375,
+      "B": 1.0,
+      "C": 1.0,
+      "D": 0.3125
+    },
+    "net_low": {
+      "A": -90140.6093101204,
+      "B": 174190.931123511,
+      "C": 51962.510948716415,
+      "D": -57478.484688637545
+    },
+    "net_high": {
+      "A": 631421.4717624636,
+      "B": 750385.1265361155,
+      "C": 256953.07058054884,
+      "D": 36288.15199225013
+    }
+  },
+  "measurement_plan": {
+    "pm_days_per_period": 31,
+    "pm_detectable_min": 21.015826287189693,
+    "night_nights_per_arm": 18,
+    "night_expected_cut_pct": 18.107714662542552,
+    "night_mttr": 6.240723052045535
+  }
+}
