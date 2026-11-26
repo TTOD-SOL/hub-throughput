@@ -1,0 +1,18 @@
+version: 2
+models:
+  - name: int_downtime_enriched
+    description: Downtime events joined to equipment and the maintenance headcount on shift.
+    columns:
+      - name: event_id
+        data_tests: [unique, not_null]
+      - name: line
+        data_tests: [not_null]
+      - name: maintenance_hc
+        data_tests: [not_null]
+  - name: int_throughput_hourly_staffed
+    description: Hourly line throughput with sort staffing and plan.
+    columns:
+      - name: induct_hc
+        data_tests: [not_null]
+      - name: sort_planned_packages
+        data_tests: [not_null]

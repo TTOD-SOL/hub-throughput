@@ -1,0 +1,62 @@
+version: 2
+models:
+  - name: fct_downtime
+    description: One row per cleaned downtime event, with cause hierarchy and MTTR inputs.
+    columns:
+      - name: event_id
+        data_tests: [unique, not_null]
+      - name: asset_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_equipment')
+                field: asset_id
+      - name: duration_min
+        data_tests: [not_null]
+      - name: cause_category
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [Package flow, Mechanical, Electrical / controls, Sensing, Safety stop, Planned,
+                         Unknown]
+  - name: fct_throughput_daily
+    description: One row per sort date, sort and induction line.
+    columns:
+      - name: throughput_key
+        data_tests: [unique, not_null]
+      - name: packages_sorted
+        data_tests: [not_null]
+  - name: mart_equipment_reliability
+    description: MTBF, MTTR, availability and trend per asset.
+    columns:
+      - name: asset_id
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_equipment')
+                field: asset_id
+      - name: mtbf_hours
+        data_tests: [not_null]
+      - name: mttr_min
+        data_tests: [not_null]
+  - name: mart_sort_kpis
+    description: Daily KPIs per sort.
+    columns:
+      - name: sort_key
+        data_tests: [unique, not_null]
+      - name: pplh
+        data_tests: [not_null]
+      - name: plan_attainment_pct
+        data_tests: [not_null]
+  - name: mart_pareto_causes
+    description: Unplanned downtime causes ranked by minutes and by count.
+    columns:
+      - name: cause_code
+        data_tests: [unique, not_null]
+      - name: rank_by_minutes
+        data_tests: [unique, not_null]
+      - name: rank_by_count
+        data_tests: [unique, not_null]

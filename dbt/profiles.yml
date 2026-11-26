@@ -1,0 +1,8 @@
+# Paths are relative to the repo root: run dbt with --project-dir dbt --profiles-dir dbt
+hub_throughput:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('HUB_DB', 'warehouse/hub.duckdb') }}"
+      threads: 4

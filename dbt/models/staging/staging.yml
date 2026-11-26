@@ -1,0 +1,97 @@
+version: 2
+models:
+  - name: stg_equipment
+    description: One row per asset.
+    columns:
+      - name: asset_id
+        data_tests: [unique, not_null]
+      - name: asset_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [belt_conveyor, induction_merge, photo_eye_array, vfd_drive, gearbox, scanner_tunnel]
+      - name: line
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [L1, L2, L3, L4, L5, L6, SORTER]
+      - name: criticality
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [High, Medium, Low]
+  - name: stg_downtime_events
+    description: Deduplicated downtime events with repaired timestamps and no null causes.
+    columns:
+      - name: event_id
+        data_tests: [unique, not_null]
+      - name: asset_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_equipment')
+                field: asset_id
+      - name: sort_name
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [Preload, Day, Twilight, Night]
+      - name: cause_code
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [PHOTO_EYE, JAM, BELT_TRACK, E_STOP, MERGE_FAULT, VFD_FAULT, GEARBOX, MINOR_STOP,
+                         SCANNER, PM, UNKNOWN]
+      - name: start_ts
+        data_tests: [not_null]
+      - name: end_ts
+        data_tests: [not_null]
+  - name: stg_downtime_events_flagged
+    description: Raw downtime rows with repair flags and duplicate numbering.
+  - name: stg_cleaning_log
+    description: How many records each cleaning rule touched, and why.
+    columns:
+      - name: rule
+        data_tests: [unique, not_null]
+  - name: stg_pm_log
+    columns:
+      - name: asset_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_equipment')
+                field: asset_id
+  - name: stg_staffing
+    columns:
+      - name: sort_date
+        data_tests: [not_null]
+      - name: area
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [induct, sort, load, maintenance]
+  - name: stg_throughput_hourly
+    columns:
+      - name: ts_hour
+        data_tests: [not_null]
+      - name: line
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [L1, L2, L3, L4, L5, L6]
+      - name: sort_name
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [Preload, Day, Twilight, Night]
+  - name: stg_volume_plan
+    columns:
+      - name: planned_packages
+        data_tests: [not_null]
+  - name: stg_env_daily
+    columns:
+      - name: sort_date
+        data_tests: [unique, not_null]

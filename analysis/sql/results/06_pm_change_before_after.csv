@@ -1,0 +1,7 @@
+line,changed_line,change_date,pm_status,before_min_per_day,after_min_per_day,pct_change
+L1,L3,2025-11-17,unchanged,75.8000,87.2000,15.0000
+L2,L3,2025-11-17,unchanged,75.6000,92.7000,22.6000
+L3,L3,2025-11-17,changed,71.4000,60.9000,-14.8000
+L4,L3,2025-11-17,unchanged,87.0000,129.4000,48.8000
+L5,L3,2025-11-17,unchanged,77.2000,80.8000,4.7000
+L6,L3,2025-11-17,unchanged,71.0000,83.4000,17.4000

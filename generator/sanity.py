@@ -11,8 +11,10 @@ QUERIES = {
         from e where not was_planned and end_ts > start_ts group by 1 order by 2 desc""",
     "Line 4 jams per 1,000 packages by 30-day block": """
         select date_diff('day', date '2025-09-08', cast(ts_hour as date)) // 30 as block,
-               round(1000 * sum(jams) filter (line = 'L4') / sum(packages_inducted) filter (line = 'L4'), 2) as l4,
-               round(1000 * sum(jams) filter (line = 'L1') / sum(packages_inducted) filter (line = 'L1'), 2) as l1
+               round(1000 * sum(jams) filter (line = 'L4')
+                     / sum(packages_inducted) filter (line = 'L4'), 2) as l4,
+               round(1000 * sum(jams) filter (line = 'L1')
+                     / sum(packages_inducted) filter (line = 'L1'), 2) as l1
         from t group by 1 order by 1""",
     "Causes by count vs minutes": """
         select cause_code, count(*) as events,

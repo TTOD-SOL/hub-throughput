@@ -1,0 +1,23 @@
+name: hub_throughput
+version: "1.0.0"
+profile: hub_throughput
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: target
+clean-targets: ["target"]
+
+models:
+  hub_throughput:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table
+
+on-run-end:
+  - "{{ log_cleaning_summary() }}"
+
+flags:
+  send_anonymous_usage_stats: false

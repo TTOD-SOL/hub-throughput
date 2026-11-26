@@ -1,0 +1,15 @@
+version: 2
+sources:
+  - name: raw
+    description: Synthetic files written by generator/generate.py (not real company data).
+    config:
+      meta:
+        external_location: "{{ env_var('HUB_RAW', 'data/raw') }}/{name}.parquet"
+    tables:
+      - name: dim_equipment
+      - name: staffing
+      - name: volume_plan
+      - name: throughput_hourly
+      - name: downtime_events
+      - name: pm_log
+      - name: env_daily

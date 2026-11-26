@@ -17,3 +17,13 @@
 - MTTR depends on maintenance techs actually on shift, so the simulation can later fit that relationship.
 - Dirty data: exact duplicates, re-logged duplicates (new `event_id`), swapped start/end, null cause codes.
 - Determinism is checked on CSV checksums (`data/raw/manifest.json`).
+
+## Phase 2: warehouse
+- All repairs happen in `stg_downtime_events_flagged`; nothing is silently dropped. `stg_cleaning_log` counts
+  every rule and a singular test checks raw = clean + removed.
+- Duplicates are defined as same asset, start and end (after un-swapping timestamps).
+- Null cause codes become `UNKNOWN`; they are not guessed from the asset type.
+- MTBF and availability use scheduled sort time (every sort in the volume plan, 5 hours). Planned PM is
+  excluded from MTBF, MTTR, availability and Pareto.
+- Sort-level availability is the average across all 42 assets.
+- Lineage screenshot is taken with headless Chromium through Playwright (`docs/screenshot.py`), run on demand.
