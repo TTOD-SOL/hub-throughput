@@ -1,6 +1,6 @@
 """Export small, tidy, Tableau-ready CSVs from the marts.
 
-    uv run python -m tableau.export
+uv run python -m tableau.export
 """
 
 import json

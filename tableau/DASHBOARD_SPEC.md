@@ -1,6 +1,6 @@
 # Tableau Public build guide (Mac)
 
-Two dashboards, nine sheet types, about two to three hours the first time. All data is synthetic.
+Two dashboards, eleven sheets plus one small text sheet, about two to three hours the first time. All data is synthetic.
 
 ## 0. Setup
 
@@ -144,12 +144,12 @@ IF [Line] = "L4" THEN "Line 4" ELSE "Other" END
 1000 * SUM([Jams]) / SUM([Packages Inducted])
 ```
 
-- **Filters:** `Line` = `L4`. Right-click it > **Add to Context** (needed for the calculation below).
+- **Filters:** `Line` = `L4`.
 - Calculated field `Baseline Jams per 1000 (first 30 days)`:
 
 ```
-1000 * { FIXED [Line] : SUM(IF INT(STR([Day Number])) < 30 THEN [Jams] END) }
-     / { FIXED [Line] : SUM(IF INT(STR([Day Number])) < 30 THEN [Packages Inducted] END) }
+1000 * { FIXED [Line] : SUM(IF [Day Number] < 30 THEN [Jams] END) }
+     / { FIXED [Line] : SUM(IF [Day Number] < 30 THEN [Packages Inducted] END) }
 ```
 
 - Drag it to **Detail** and set its aggregation to **Minimum**. Then **Analytics pane > Reference Line > Table**,
@@ -237,7 +237,7 @@ With `Select Sort = All` unless noted. If yours differ, check filters and aggreg
 | Parameter changes nothing | `Sort Filter` is missing from that sheet's Filters, or was created in the other data source. |
 | Cumulative % restarts or reads 100% on each bar | Table calculation direction: set **Compute Using > Table (Across)**, or **Specific Dimensions > Cause**. |
 | "Cannot mix aggregate and non-aggregate" | Wrap the dimension in `ATTR()` or `MIN()`, or aggregate every term. |
-| `Day Number` formula errors | If `Day Number` is already a number, plain `[Day Number] < 30` also works. |
+| `Day Number` formula errors | Check its type is **Number (whole)**; being a Dimension is fine. |
 | Baseline line is missing | The field must be on **Detail** before it appears in the Reference Line list. |
 | Control chart lines are stacked or huge | **Analysis > Stack Marks > Off**, and confirm one shared axis. |
 | Dashboard looks cramped | Hide sheet titles and legends you do not need; use Layout > Outer Padding 8. |
