@@ -32,7 +32,8 @@ def report(page) -> None:
     page.wait_for_timeout(3000)
     page.screenshot(path=IMG / "report_overview.png")
     for anchor, name in (("equipment", "report_equipment"), ("scenarios", "report_scenarios")):
-        page.locator(f"#{anchor}").screenshot(path=IMG / f"{name}.png")
+        # the first card under the section heading
+        page.locator(f"#{anchor} + .card").screenshot(path=IMG / f"{name}.png")
 
 
 def main() -> None:

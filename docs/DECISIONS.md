@@ -80,3 +80,7 @@
   assumption 30% against B (the effect multiplier is held at 1 to avoid counting effect uncertainty twice).
 - The interval measures uncertainty on Line 3 only, so the memo also states the zero-transfer loss and the
   break-even share.
+
+## Phase 8: documentation
+- Resume bullets and the walkthrough say "synthetic" and "simulated" so results are not mistaken for employer
+  outcomes.
